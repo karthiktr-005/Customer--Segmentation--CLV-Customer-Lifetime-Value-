@@ -1,0 +1,2501 @@
+order_id,order_date,customer_id,customer_name,product,category,quantity,sales,region,payment_method
+O10000,2023-04-13,C324,Deepak Rao,Headphones,Accessories,1,61227,East,Cash
+O10001,2024-03-11,C233,Sneha Martin,Tablet,Electronics,4,47546,South,UPI
+O10002,2023-09-28,C350,Neha Taylor,Mouse,Accessories,3,15317,South,Cash
+O10003,2023-04-17,C318,Robert Taylor,Mobile,Accessories,2,10259,North,UPI
+O10004,2023-03-13,C506,Arjun Harris,Mobile,Accessories,2,48932,West,UPI
+O10005,2023-01-21,C542,Vijay Anderson,Mouse,Electronics,2,6912,North,Cash
+O10006,2023-05-02,C190,Karthik Sharma,Keyboard,Accessories,1,58257,South,Credit Card
+O10007,2024-04-11,C453,Meena Malhotra,Keyboard,Accessories,3,21004,North,Debit Card
+O10008,2023-08-03,C475,Daniel Smith,Mobile,Electronics,5,9007,North,Credit Card
+O10009,2023-11-27,C145,Rohan Rao,Laptop,Electronics,2,21550,East,Credit Card
+O10010,2024-04-03,C137,James Menon,Headphones,Electronics,3,5320,North,Debit Card
+O10011,2023-03-29,C241,Rahul Gupta,Keyboard,Electronics,4,8335,South,Net Banking
+O10012,2024-01-08,C199,Aarav Smith,Laptop,Accessories,1,14087,North,Credit Card
+O10013,2023-04-10,C427,Ananya White,Headphones,Electronics,3,58232,West,Credit Card
+O10014,2023-05-11,C289,Olivia Kumar,Mobile,Accessories,3,52421,East,Credit Card
+O10015,2023-11-05,C134,John Agarwal,Tablet,Accessories,5,45999,South,Net Banking
+O10016,2023-12-10,C246,Emma Sharma,Monitor,Accessories,3,7340,North,UPI
+O10017,2024-05-06,C129,Isabella Mehta,Monitor,Accessories,5,65577,West,Cash
+O10018,2024-02-18,C433,Lakshmi Johnson,Mobile,Accessories,1,31940,South,Cash
+O10019,2024-01-21,C183,John White,Keyboard,Electronics,1,35683,North,Net Banking
+O10020,2023-07-11,C468,Daniel Martin,Laptop,Accessories,4,2889,East,Credit Card
+O10021,2023-10-04,C380,Rohan Naidu,Tablet,Accessories,5,55576,North,Cash
+O10022,2023-06-10,C523,Michael Singh,Mouse,Accessories,5,66799,South,Net Banking
+O10023,2024-04-04,C443,Pooja Kumar,Headphones,Electronics,2,39523,South,Debit Card
+O10024,2023-11-10,C369,Priya Harris,Mobile,Accessories,2,50529,South,Cash
+O10025,2023-01-22,C253,Joseph Kumar,Tablet,Accessories,4,40441,West,Debit Card
+O10026,2023-09-10,C201,Chris Nair,Tablet,Electronics,1,54450,North,Credit Card
+O10027,2024-07-14,C314,Vijay Johnson,Keyboard,Accessories,2,76554,North,Cash
+O10028,2024-04-19,C249,Grace Singh,Headphones,Accessories,3,65863,North,Net Banking
+O10029,2023-02-28,C531,Anil Menon,Tablet,Electronics,1,62242,East,UPI
+O10030,2024-05-25,C182,Michael Johnson,Keyboard,Accessories,3,45715,West,Cash
+O10031,2024-04-20,C209,David Kapoor,Laptop,Accessories,5,48357,West,Cash
+O10032,2023-07-09,C534,Ananya Harris,Keyboard,Accessories,1,55976,East,Cash
+O10033,2024-07-16,C486,Ava Ghosh,Laptop,Accessories,4,28673,West,Cash
+O10034,2024-07-20,C525,Arjun Verma,Laptop,Accessories,5,9895,East,Net Banking
+O10035,2023-09-01,C374,Joseph Sharma,Mouse,Electronics,5,60268,South,Net Banking
+O10036,2024-05-19,C300,Emily Reddy,Mouse,Electronics,3,46729,South,UPI
+O10037,2023-05-11,C383,Aishwarya Nair,Tablet,Electronics,5,27139,West,Net Banking
+O10038,2024-04-29,C567,Daniel Iyer,Keyboard,Accessories,2,63083,South,Net Banking
+O10039,2023-01-21,C272,Olivia Anderson,Mouse,Accessories,1,29424,South,Credit Card
+O10040,2023-06-16,C426,Anil Jackson,Laptop,Accessories,2,73469,South,Credit Card
+O10041,2023-10-01,C305,Pooja Verma,Mouse,Electronics,3,30604,North,Debit Card
+O10042,2024-01-23,C162,Chris Smith,Headphones,Accessories,3,38094,South,UPI
+O10043,2023-11-12,C172,Lakshmi Martin,Tablet,Accessories,1,4164,North,Credit Card
+O10044,2023-01-14,C350,Charlotte Banerjee,Keyboard,Accessories,5,11028,East,UPI
+O10045,2023-08-30,C223,Rohan Smith,Keyboard,Electronics,4,28690,East,UPI
+O10046,2023-12-12,C474,Lakshmi Das,Monitor,Electronics,3,66533,East,Cash
+O10047,2024-07-18,C220,Rahul White,Keyboard,Accessories,1,61661,East,UPI
+O10048,2023-12-06,C374,Grace Mehta,Tablet,Accessories,4,73677,East,Cash
+O10049,2023-04-02,C530,Divya Taylor,Headphones,Accessories,5,70679,South,Debit Card
+O10050,2024-01-02,C599,Lakshmi Johnson,Keyboard,Electronics,3,71092,South,Debit Card
+O10051,2024-03-30,C497,Michael Banerjee,Monitor,Electronics,1,33399,South,Debit Card
+O10052,2024-03-03,C219,Anil Verma,Tablet,Electronics,1,71479,East,Cash
+O10053,2024-05-23,C521,Thomas Jackson,Laptop,Accessories,1,17741,East,Cash
+O10054,2023-02-04,C536,Vijay Sharma,Mobile,Electronics,3,46711,North,Debit Card
+O10055,2023-07-25,C416,Kavya Anderson,Mobile,Accessories,4,63972,West,Cash
+O10056,2023-03-22,C263,Michael Anderson,Laptop,Accessories,1,74748,South,Net Banking
+O10057,2024-07-15,C523,Arjun Brown,Mouse,Electronics,5,74257,West,Net Banking
+O10058,2024-01-23,C564,Rahul Kapoor,Keyboard,Accessories,1,31846,East,Cash
+O10059,2023-01-02,C385,John Nair,Mobile,Electronics,4,77624,East,Cash
+O10060,2024-01-25,C364,William Das,Mouse,Accessories,3,42720,East,Credit Card
+O10061,2024-07-19,C419,John Sharma,Mobile,Accessories,1,18442,West,Credit Card
+O10062,2023-04-16,C260,Kavya Taylor,Laptop,Electronics,1,49667,North,UPI
+O10063,2024-04-21,C475,Emily Nair,Keyboard,Accessories,5,36873,East,UPI
+O10064,2024-02-06,C407,Meena Harris,Keyboard,Accessories,5,67643,North,UPI
+O10065,2024-07-09,C188,Charlotte Harris,Mouse,Accessories,1,2516,North,Debit Card
+O10066,2023-06-11,C241,Mia Smith,Laptop,Accessories,1,69610,South,Net Banking
+O10067,2023-07-21,C302,Priya Kapoor,Mouse,Accessories,5,46809,West,Debit Card
+O10068,2023-09-27,C408,Isabella Mehta,Keyboard,Accessories,4,7774,East,Cash
+O10069,2023-09-28,C326,Arjun Rao,Keyboard,Accessories,2,16248,North,Credit Card
+O10070,2024-03-31,C588,Divya Kumar,Tablet,Accessories,2,20675,West,Cash
+O10071,2024-04-06,C542,Divya Kumar,Mouse,Electronics,1,12326,West,Cash
+O10072,2023-09-09,C433,Ananya White,Tablet,Electronics,5,34629,East,Credit Card
+O10073,2023-10-23,C321,Meena Rao,Laptop,Accessories,3,70509,South,Cash
+O10074,2023-12-04,C140,Ananya Malhotra,Headphones,Accessories,3,23990,South,UPI
+O10075,2023-02-22,C295,Michael Nair,Mobile,Electronics,2,41935,North,Credit Card
+O10076,2023-08-05,C167,Priya Mehta,Tablet,Accessories,4,75517,South,Cash
+O10077,2023-07-07,C575,Grace Nair,Mobile,Electronics,2,9020,South,UPI
+O10078,2024-01-15,C363,Vijay Mehta,Monitor,Electronics,1,62377,South,UPI
+O10079,2024-05-07,C101,Ava Patel,Laptop,Electronics,4,20298,West,Net Banking
+O10080,2023-02-10,C460,Ananya Menon,Headphones,Accessories,3,55138,East,UPI
+O10081,2023-06-06,C224,Chris Naidu,Monitor,Accessories,5,69572,West,Debit Card
+O10082,2023-01-15,C209,Emma Jackson,Monitor,Accessories,5,67809,West,Credit Card
+O10083,2023-03-06,C185,Emily Kumar,Keyboard,Electronics,1,30394,East,Credit Card
+O10084,2024-06-04,C524,Divya Brown,Monitor,Electronics,2,63463,West,Credit Card
+O10085,2023-12-10,C219,Lakshmi Kumar,Laptop,Electronics,1,55067,North,Cash
+O10086,2023-05-09,C226,Kavya Sharma,Tablet,Accessories,5,35826,North,Cash
+O10087,2024-04-16,C354,Rahul Gupta,Laptop,Electronics,3,55559,West,Debit Card
+O10088,2023-03-04,C282,Lakshmi Nair,Tablet,Electronics,5,5579,South,UPI
+O10089,2023-05-19,C115,Pooja Menon,Monitor,Accessories,4,26338,West,Cash
+O10090,2024-05-13,C576,Meena Naidu,Monitor,Electronics,5,47609,South,UPI
+O10091,2024-08-15,C161,Rohan Iyer,Headphones,Electronics,5,26094,West,UPI
+O10092,2024-01-27,C468,Priya Agarwal,Tablet,Accessories,4,43249,North,Cash
+O10093,2024-02-23,C531,Amit Brown,Monitor,Accessories,2,36792,South,Cash
+O10094,2023-10-16,C257,Deepak Kapoor,Keyboard,Electronics,5,75034,North,Debit Card
+O10095,2024-01-14,C367,David Rao,Mobile,Accessories,1,79733,West,Net Banking
+O10096,2024-05-04,C134,David Banerjee,Headphones,Electronics,5,52318,East,Credit Card
+O10097,2023-08-19,C366,Suresh Johnson,Laptop,Accessories,1,13929,South,Cash
+O10098,2023-02-10,C163,Rahul Nair,Headphones,Electronics,4,58248,South,Cash
+O10099,2023-01-28,C593,William Gupta,Mobile,Accessories,5,49307,West,UPI
+O10100,2023-05-15,C149,Chris Verma,Tablet,Electronics,4,7640,West,Net Banking
+O10101,2023-07-20,C568,Sophia Patel,Laptop,Accessories,4,63726,South,Cash
+O10102,2023-02-02,C354,Charlotte Chatterjee,Laptop,Accessories,2,15401,East,Net Banking
+O10103,2023-02-17,C248,Ava Thomas,Tablet,Accessories,5,29025,West,Credit Card
+O10104,2024-05-17,C424,Divya Ghosh,Mouse,Accessories,1,20991,West,UPI
+O10105,2024-02-11,C403,Chris Gupta,Mouse,Accessories,1,69316,West,Debit Card
+O10106,2024-07-27,C375,James Reddy,Headphones,Accessories,5,35480,East,Credit Card
+O10107,2023-04-09,C456,William Singh,Monitor,Accessories,2,8578,South,Net Banking
+O10108,2024-06-30,C550,Sophia Das,Mouse,Electronics,2,49204,North,Net Banking
+O10109,2024-04-06,C271,Kavya Gupta,Headphones,Electronics,2,17497,West,Credit Card
+O10110,2023-01-05,C516,Ava Taylor,Mouse,Accessories,1,1368,East,Net Banking
+O10111,2023-08-06,C300,Rohan Kumar,Mobile,Accessories,4,26898,South,Debit Card
+O10112,2024-05-17,C544,David Taylor,Keyboard,Electronics,2,21746,South,Debit Card
+O10113,2024-02-02,C492,Thomas Verma,Monitor,Electronics,1,21061,East,Net Banking
+O10114,2024-01-28,C423,Amit Thomas,Headphones,Accessories,1,16754,West,Net Banking
+O10115,2023-07-26,C134,Meena Banerjee,Keyboard,Electronics,4,35012,North,Debit Card
+O10116,2023-01-15,C564,Priya Smith,Keyboard,Electronics,5,77895,West,Net Banking
+O10117,2024-07-07,C581,Suresh Jackson,Mouse,Accessories,5,58365,South,Cash
+O10118,2024-04-05,C315,Joseph Harris,Tablet,Accessories,2,24080,North,UPI
+O10119,2024-07-28,C579,Meena Reddy,Mobile,Accessories,2,71459,West,Cash
+O10120,2023-08-29,C164,Deepak Naidu,Mobile,Electronics,4,72644,North,Net Banking
+O10121,2024-07-17,C107,Robert Jackson,Mobile,Accessories,2,42985,East,Net Banking
+O10122,2023-04-06,C400,Lakshmi Banerjee,Monitor,Accessories,4,51121,West,UPI
+O10123,2024-04-29,C442,William Banerjee,Laptop,Electronics,1,51165,South,Net Banking
+O10124,2024-02-11,C530,Karthik Jackson,Monitor,Accessories,2,70912,South,UPI
+O10125,2023-08-19,C523,Chris Harris,Headphones,Electronics,1,51103,North,Debit Card
+O10126,2023-06-20,C431,Divya Menon,Keyboard,Electronics,3,21538,East,UPI
+O10127,2024-06-24,C537,Mia Rao,Keyboard,Electronics,4,14825,West,UPI
+O10128,2023-02-05,C175,Meena Kapoor,Laptop,Electronics,3,36392,East,Cash
+O10129,2024-06-08,C273,Arjun Mehta,Headphones,Electronics,2,2253,East,Net Banking
+O10130,2023-06-09,C146,Pooja Martin,Laptop,Electronics,1,18496,North,Debit Card
+O10131,2023-08-31,C114,Pooja Thomas,Keyboard,Accessories,2,69311,North,Credit Card
+O10132,2023-03-27,C460,Sneha Mehta,Mouse,Accessories,3,74783,West,UPI
+O10133,2024-07-31,C246,Anil Ghosh,Monitor,Accessories,2,45711,South,Credit Card
+O10134,2024-07-10,C125,Rahul Chatterjee,Mobile,Electronics,5,63320,West,Net Banking
+O10135,2024-07-27,C407,Robert Nair,Keyboard,Accessories,3,1324,East,UPI
+O10136,2023-01-28,C192,Daniel Ghosh,Tablet,Electronics,2,14380,North,Credit Card
+O10137,2024-07-09,C505,Karthik Martin,Mobile,Accessories,1,67117,East,Cash
+O10138,2023-12-06,C331,Ananya Iyer,Keyboard,Electronics,2,12017,North,Credit Card
+O10139,2023-11-27,C120,Suresh Thomas,Monitor,Accessories,1,22183,South,Cash
+O10140,2024-05-20,C406,Divya Singh,Laptop,Electronics,5,17376,East,Debit Card
+O10141,2023-12-14,C137,Vijay White,Mouse,Accessories,2,56854,North,Net Banking
+O10142,2024-04-17,C375,Divya Menon,Mouse,Electronics,5,74302,West,Credit Card
+O10143,2023-08-19,C256,Pooja Harris,Mobile,Accessories,3,77219,West,UPI
+O10144,2023-07-09,C278,Aishwarya Gupta,Monitor,Electronics,1,78913,West,Net Banking
+O10145,2023-08-13,C231,Kavya Johnson,Mouse,Accessories,3,10482,East,Credit Card
+O10146,2024-01-20,C410,David Naidu,Mouse,Accessories,1,75004,North,UPI
+O10147,2024-01-12,C554,Grace Agarwal,Headphones,Accessories,5,27098,North,UPI
+O10148,2023-10-10,C447,Grace Thomas,Tablet,Electronics,4,15139,North,UPI
+O10149,2023-09-16,C127,Neha Rao,Mobile,Electronics,2,70710,East,UPI
+O10150,2023-12-25,C359,Lakshmi Brown,Laptop,Electronics,5,70352,North,Credit Card
+O10151,2024-03-31,C505,James Banerjee,Mouse,Electronics,1,10195,South,Debit Card
+O10152,2024-02-15,C175,Ava Reddy,Headphones,Electronics,1,49082,East,Cash
+O10153,2023-11-14,C528,Suresh White,Monitor,Accessories,1,31594,South,Cash
+O10154,2023-08-13,C166,Sneha Gupta,Mouse,Electronics,1,61135,South,Cash
+O10155,2023-08-22,C441,Lakshmi Sharma,Tablet,Accessories,2,22687,West,Debit Card
+O10156,2024-01-09,C591,Joseph Ghosh,Laptop,Accessories,3,1714,East,UPI
+O10157,2024-04-16,C293,David Jackson,Monitor,Electronics,4,24440,North,UPI
+O10158,2023-08-21,C571,Aishwarya Iyer,Monitor,Accessories,2,44906,South,Net Banking
+O10159,2023-04-23,C261,Divya Agarwal,Mobile,Electronics,1,43981,East,Cash
+O10160,2024-05-11,C446,Michael Singh,Mouse,Electronics,2,16477,North,Cash
+O10161,2024-03-17,C538,Priya Thomas,Mobile,Electronics,5,45339,West,UPI
+O10162,2024-07-17,C460,Ananya Singh,Laptop,Accessories,1,58374,East,Cash
+O10163,2023-09-25,C356,Olivia Kumar,Mouse,Electronics,4,58914,East,UPI
+O10164,2024-05-24,C171,Daniel Sharma,Keyboard,Electronics,1,26038,East,UPI
+O10165,2024-01-21,C186,Isabella Brown,Mouse,Electronics,4,56741,North,UPI
+O10166,2024-01-22,C521,Rahul Thomas,Keyboard,Accessories,4,74001,South,Credit Card
+O10167,2023-04-23,C361,Daniel Mehta,Monitor,Electronics,3,75633,South,Credit Card
+O10168,2023-03-22,C313,Daniel Mehta,Mobile,Accessories,3,60981,East,Credit Card
+O10169,2023-04-23,C252,Robert Jackson,Tablet,Accessories,2,28240,East,Credit Card
+O10170,2023-01-02,C309,Rohan Jackson,Mouse,Electronics,2,63828,North,Debit Card
+O10171,2023-08-08,C500,Aarav Verma,Tablet,Accessories,4,72605,West,Net Banking
+O10172,2024-07-19,C160,Michael Smith,Mouse,Accessories,1,51143,East,Net Banking
+O10173,2023-08-13,C367,Robert Naidu,Monitor,Electronics,5,12381,East,UPI
+O10174,2024-01-20,C361,Sophia Reddy,Mobile,Electronics,5,37496,West,Cash
+O10175,2024-02-07,C317,Charlotte Verma,Laptop,Electronics,1,32677,East,Credit Card
+O10176,2023-05-10,C382,Meena Naidu,Laptop,Accessories,1,37677,South,Net Banking
+O10177,2023-02-22,C235,Sneha Thomas,Laptop,Electronics,3,66626,East,Net Banking
+O10178,2024-02-20,C566,William Reddy,Mouse,Accessories,5,57031,South,Credit Card
+O10179,2023-09-04,C479,Aishwarya Taylor,Mouse,Accessories,4,26619,North,Debit Card
+O10180,2024-03-14,C461,Chris Sharma,Tablet,Accessories,2,28415,North,Debit Card
+O10181,2023-07-22,C548,William Sharma,Mobile,Accessories,3,3208,South,Net Banking
+O10182,2023-07-03,C540,Chris Patel,Mouse,Accessories,5,39249,South,Debit Card
+O10183,2023-05-03,C192,John Johnson,Mobile,Electronics,1,45489,West,Credit Card
+O10184,2024-02-05,C208,Karthik Johnson,Tablet,Electronics,5,22606,South,Net Banking
+O10185,2023-10-21,C340,Joseph Rao,Mouse,Accessories,4,17631,South,Credit Card
+O10186,2023-10-07,C454,Grace Sharma,Laptop,Accessories,3,47053,East,Debit Card
+O10187,2023-07-17,C523,Charlotte Anderson,Laptop,Electronics,1,58644,West,Credit Card
+O10188,2024-05-25,C241,Rahul Iyer,Monitor,Electronics,4,7053,South,Debit Card
+O10189,2023-05-24,C390,Mia Das,Keyboard,Accessories,2,18381,South,Debit Card
+O10190,2023-07-20,C531,Isabella Singh,Headphones,Accessories,3,1879,South,Credit Card
+O10191,2023-05-04,C336,Meena Taylor,Keyboard,Electronics,4,69806,East,Debit Card
+O10192,2023-07-06,C439,Aishwarya Rao,Mouse,Electronics,4,20226,East,UPI
+O10193,2023-11-22,C411,James Brown,Mobile,Accessories,1,9588,East,Credit Card
+O10194,2024-04-08,C276,Robert Jackson,Mouse,Electronics,2,34814,North,UPI
+O10195,2023-12-15,C240,James Smith,Mobile,Electronics,4,55541,East,Credit Card
+O10196,2024-02-07,C288,Meena Martin,Mobile,Accessories,3,16850,South,Debit Card
+O10197,2023-12-12,C585,Emma Malhotra,Keyboard,Accessories,4,18269,East,Debit Card
+O10198,2024-05-25,C148,Ananya Banerjee,Headphones,Accessories,5,47749,East,Net Banking
+O10199,2023-05-27,C401,Divya Nair,Monitor,Electronics,3,46865,West,Net Banking
+O10200,2023-05-28,C468,Anil Ghosh,Keyboard,Accessories,3,50685,South,UPI
+O10201,2024-05-03,C289,Rohan Reddy,Headphones,Electronics,4,3286,East,Debit Card
+O10202,2024-07-04,C235,Anil Rao,Laptop,Accessories,1,2120,North,Net Banking
+O10203,2023-12-04,C142,Vijay Brown,Laptop,Accessories,3,36803,West,Debit Card
+O10204,2024-04-17,C503,Chris Kapoor,Mobile,Electronics,5,20089,East,Credit Card
+O10205,2023-05-31,C479,Thomas Singh,Tablet,Electronics,1,3382,West,Net Banking
+O10206,2024-02-19,C452,Ava Menon,Mouse,Accessories,1,62748,West,UPI
+O10207,2023-10-25,C189,Thomas Smith,Mouse,Accessories,1,49822,North,Net Banking
+O10208,2023-09-20,C394,Daniel Singh,Mobile,Electronics,3,25024,North,Debit Card
+O10209,2023-05-24,C440,Daniel Jackson,Tablet,Accessories,1,10245,North,Cash
+O10210,2023-12-12,C344,Mia Mehta,Headphones,Electronics,4,16361,South,Cash
+O10211,2024-07-25,C532,Karthik Gupta,Laptop,Electronics,1,54761,West,Debit Card
+O10212,2023-01-02,C291,Anil Naidu,Mouse,Accessories,5,3337,East,Credit Card
+O10213,2023-10-31,C417,Daniel Banerjee,Keyboard,Electronics,2,74635,North,Net Banking
+O10214,2023-09-11,C205,Amelia Menon,Tablet,Electronics,5,54880,North,Cash
+O10215,2024-03-28,C462,Grace Jackson,Headphones,Electronics,3,50331,West,Credit Card
+O10216,2023-02-06,C409,Thomas Jackson,Laptop,Accessories,1,38755,West,Debit Card
+O10217,2023-06-09,C481,Joseph Singh,Keyboard,Electronics,1,30020,West,Credit Card
+O10218,2023-01-09,C332,Neha Agarwal,Tablet,Accessories,4,30041,East,Debit Card
+O10219,2023-08-21,C364,Pooja Reddy,Mobile,Accessories,1,66272,South,Net Banking
+O10220,2023-04-09,C443,William Reddy,Mobile,Accessories,5,27850,South,Credit Card
+O10221,2023-07-27,C136,Kavya Ghosh,Mobile,Electronics,3,44897,North,Net Banking
+O10222,2023-05-11,C404,Neha Mehta,Mouse,Electronics,2,77585,South,Credit Card
+O10223,2024-02-08,C140,Michael Sharma,Headphones,Accessories,1,64365,East,Debit Card
+O10224,2023-06-01,C116,Priya Brown,Mobile,Accessories,2,56456,South,Debit Card
+O10225,2023-02-23,C443,Olivia Chatterjee,Mouse,Electronics,1,27953,East,Credit Card
+O10226,2023-04-30,C376,Sneha Gupta,Monitor,Accessories,3,62845,North,Debit Card
+O10227,2024-08-09,C406,John Thomas,Mouse,Accessories,5,13406,West,UPI
+O10228,2024-02-24,C158,Lakshmi Das,Laptop,Electronics,3,15488,East,UPI
+O10229,2024-02-26,C522,James Smith,Mouse,Accessories,2,28223,West,Net Banking
+O10230,2023-04-14,C282,Ava Brown,Headphones,Electronics,1,34300,North,UPI
+O10231,2023-09-11,C140,Neha Chatterjee,Keyboard,Electronics,2,39607,East,UPI
+O10232,2023-08-15,C138,Chris Das,Mouse,Accessories,5,27930,East,Cash
+O10233,2023-04-22,C496,Amelia Rao,Mobile,Electronics,3,33035,South,Cash
+O10234,2024-05-24,C291,Aarav Kumar,Laptop,Electronics,2,68976,East,Cash
+O10235,2024-04-17,C366,Anil Gupta,Tablet,Electronics,2,78298,North,Cash
+O10236,2023-04-09,C593,Michael Nair,Mobile,Accessories,5,52784,West,Debit Card
+O10237,2023-06-02,C246,William Johnson,Laptop,Accessories,1,56732,East,Net Banking
+O10238,2023-12-04,C494,Chris Sharma,Monitor,Accessories,2,44920,North,Net Banking
+O10239,2023-06-12,C432,Emma Naidu,Tablet,Electronics,5,38210,North,UPI
+O10240,2023-06-10,C226,Aarav Johnson,Monitor,Electronics,1,72997,East,Net Banking
+O10241,2024-08-02,C145,Divya Rao,Keyboard,Accessories,1,40998,South,UPI
+O10242,2024-02-02,C144,Grace Ghosh,Laptop,Accessories,3,31783,East,Net Banking
+O10243,2023-10-04,C100,John Reddy,Monitor,Electronics,5,66669,East,Credit Card
+O10244,2024-05-18,C267,Olivia Gupta,Keyboard,Accessories,1,72858,South,Credit Card
+O10245,2024-01-27,C207,Suresh Harris,Laptop,Accessories,3,62957,North,Net Banking
+O10246,2023-05-15,C118,Isabella Sharma,Laptop,Accessories,4,26468,East,Debit Card
+O10247,2023-07-14,C431,Lakshmi Johnson,Monitor,Accessories,5,63008,South,UPI
+O10248,2024-02-05,C171,Sophia Verma,Laptop,Accessories,4,63720,West,Net Banking
+O10249,2023-02-02,C555,Ava White,Mobile,Electronics,1,6238,West,UPI
+O10250,2024-04-04,C544,Aarav Harris,Laptop,Accessories,5,3598,South,Cash
+O10251,2024-04-14,C208,Sneha Malhotra,Headphones,Accessories,3,74133,North,Net Banking
+O10252,2024-01-10,C367,Meena Sharma,Keyboard,Electronics,1,79172,South,Debit Card
+O10253,2023-01-22,C544,Mia Reddy,Laptop,Electronics,5,38744,North,Cash
+O10254,2023-02-07,C339,Ananya Patel,Headphones,Electronics,5,8753,West,Net Banking
+O10255,2023-08-18,C516,John Smith,Laptop,Electronics,4,54833,East,Credit Card
+O10256,2023-12-31,C400,David Taylor,Laptop,Accessories,1,51469,South,Net Banking
+O10257,2024-07-16,C189,Grace Iyer,Monitor,Accessories,3,70923,West,Credit Card
+O10258,2024-03-13,C202,Joseph Das,Mobile,Accessories,3,44911,East,Credit Card
+O10259,2023-10-10,C575,Amit Singh,Keyboard,Accessories,1,75528,West,Net Banking
+O10260,2023-01-27,C349,William Reddy,Mobile,Electronics,1,35921,South,Net Banking
+O10261,2023-08-14,C552,Meena Menon,Tablet,Electronics,2,1954,South,Credit Card
+O10262,2023-10-04,C107,Charlotte Iyer,Monitor,Accessories,4,18022,East,UPI
+O10263,2023-10-11,C252,Sneha Kapoor,Monitor,Accessories,1,39075,South,Cash
+O10264,2024-04-25,C446,Anil Iyer,Mobile,Accessories,1,3692,West,Debit Card
+O10265,2024-03-28,C273,Thomas Harris,Mouse,Accessories,2,55768,East,Net Banking
+O10266,2024-05-30,C442,James Anderson,Monitor,Electronics,2,10902,East,Cash
+O10267,2024-06-30,C257,Rohan Mehta,Mobile,Accessories,5,79110,West,Cash
+O10268,2023-07-11,C592,Charlotte Das,Monitor,Electronics,3,37027,North,UPI
+O10269,2023-02-18,C530,Lakshmi Jackson,Laptop,Electronics,4,52681,East,Cash
+O10270,2024-05-26,C314,Arjun Verma,Mobile,Electronics,5,27502,North,Net Banking
+O10271,2023-01-17,C276,Neha Rao,Mobile,Electronics,1,12960,West,Cash
+O10272,2023-06-21,C274,John Johnson,Headphones,Accessories,2,30982,West,Net Banking
+O10273,2023-08-08,C439,Rohan Rao,Monitor,Accessories,3,16947,East,Net Banking
+O10274,2023-06-07,C437,Mia Johnson,Monitor,Accessories,5,48728,South,Credit Card
+O10275,2024-04-21,C245,Emily Rao,Mobile,Accessories,3,50626,East,UPI
+O10276,2023-02-15,C549,Divya Jackson,Laptop,Electronics,2,21045,South,Debit Card
+O10277,2024-01-08,C423,Aarav Rao,Laptop,Electronics,5,55614,North,Credit Card
+O10278,2024-06-01,C577,Thomas Kumar,Keyboard,Electronics,5,75850,South,Debit Card
+O10279,2023-04-09,C260,Ananya Harris,Laptop,Accessories,3,58301,East,Net Banking
+O10280,2023-02-06,C226,Emily Anderson,Monitor,Electronics,2,14390,South,Credit Card
+O10281,2023-10-07,C519,Thomas Gupta,Mouse,Electronics,1,52982,West,Cash
+O10282,2023-12-15,C181,Sneha Verma,Headphones,Electronics,5,63897,North,Cash
+O10283,2024-05-11,C584,Olivia Ghosh,Mobile,Electronics,1,2240,West,Debit Card
+O10284,2023-10-29,C246,Arjun Nair,Tablet,Accessories,2,30621,West,Net Banking
+O10285,2023-06-30,C338,Emily Kumar,Headphones,Electronics,5,11718,West,Debit Card
+O10286,2023-04-09,C511,William Anderson,Mouse,Electronics,5,72091,West,UPI
+O10287,2023-04-26,C523,Neha Smith,Tablet,Accessories,1,35222,South,Cash
+O10288,2023-07-10,C183,Neha Malhotra,Headphones,Accessories,4,49931,West,Credit Card
+O10289,2023-09-10,C212,Joseph Anderson,Laptop,Accessories,1,52043,South,Credit Card
+O10290,2023-06-10,C324,Suresh Martin,Monitor,Electronics,1,42500,West,Credit Card
+O10291,2023-09-13,C431,Emma Naidu,Mouse,Electronics,4,72475,East,Cash
+O10292,2023-11-19,C477,Aishwarya Johnson,Tablet,Electronics,2,31421,West,Net Banking
+O10293,2023-05-08,C342,Olivia Reddy,Mouse,Electronics,2,31114,East,Cash
+O10294,2023-01-18,C242,Olivia Brown,Headphones,Accessories,5,61689,South,Cash
+O10295,2024-07-19,C140,Ananya Chatterjee,Monitor,Electronics,3,18101,North,Credit Card
+O10296,2024-07-23,C522,Thomas Banerjee,Mouse,Electronics,3,72043,South,Cash
+O10297,2023-11-19,C357,Amelia Kapoor,Tablet,Accessories,5,21014,North,Credit Card
+O10298,2023-10-15,C546,Pooja White,Mobile,Accessories,3,68112,North,Net Banking
+O10299,2023-06-04,C384,David Patel,Headphones,Accessories,1,16792,West,UPI
+O10300,2024-05-04,C204,Emily Martin,Mobile,Electronics,1,32010,North,Credit Card
+O10301,2024-01-21,C301,Michael Johnson,Laptop,Electronics,4,28500,South,Debit Card
+O10302,2023-04-14,C549,Kavya Anderson,Mobile,Electronics,4,30883,West,UPI
+O10303,2024-01-28,C406,Isabella Reddy,Mobile,Electronics,5,12285,North,Net Banking
+O10304,2023-09-03,C430,Arjun Menon,Keyboard,Electronics,5,41410,South,UPI
+O10305,2023-06-25,C560,Lakshmi Jackson,Headphones,Accessories,5,39528,North,Credit Card
+O10306,2023-02-08,C365,Isabella Martin,Laptop,Accessories,1,25355,North,Net Banking
+O10307,2024-04-21,C497,Aishwarya Das,Mobile,Electronics,3,24781,West,Debit Card
+O10308,2024-06-21,C309,William Singh,Monitor,Electronics,5,5341,West,Credit Card
+O10309,2024-02-12,C150,Mia Iyer,Tablet,Electronics,5,60655,South,Credit Card
+O10310,2024-06-08,C217,Karthik Rao,Mobile,Electronics,1,27418,West,Net Banking
+O10311,2024-05-20,C300,Charlotte Patel,Laptop,Electronics,1,56813,West,Net Banking
+O10312,2023-02-05,C476,Neha Chatterjee,Mobile,Accessories,1,17943,East,UPI
+O10313,2023-01-20,C138,Anil Kumar,Tablet,Accessories,3,32750,East,Debit Card
+O10314,2023-11-17,C127,Aishwarya White,Laptop,Accessories,5,2422,South,UPI
+O10315,2024-05-26,C358,Vijay Singh,Headphones,Electronics,2,32476,West,UPI
+O10316,2024-02-04,C183,Aishwarya White,Laptop,Electronics,2,12491,South,Credit Card
+O10317,2024-04-15,C553,Amelia Brown,Headphones,Accessories,5,54244,East,Net Banking
+O10318,2023-05-23,C254,Anil Taylor,Laptop,Accessories,5,23233,East,Credit Card
+O10319,2023-04-02,C216,Daniel Agarwal,Mouse,Electronics,5,2973,East,Debit Card
+O10320,2023-12-20,C101,Lakshmi Agarwal,Tablet,Accessories,5,8608,South,UPI
+O10321,2023-02-20,C192,Neha Brown,Tablet,Accessories,3,29215,West,Debit Card
+O10322,2024-07-28,C265,Emma Brown,Laptop,Electronics,2,32710,North,Net Banking
+O10323,2023-07-09,C486,Mia Singh,Mouse,Accessories,4,37817,West,Net Banking
+O10324,2023-05-05,C499,Emma Harris,Mobile,Accessories,2,66016,South,Cash
+O10325,2023-05-30,C449,Sophia White,Tablet,Accessories,2,33862,East,Debit Card
+O10326,2023-11-10,C395,Suresh Naidu,Headphones,Electronics,1,55104,North,Credit Card
+O10327,2024-07-23,C357,Chris Kapoor,Headphones,Accessories,5,5389,South,Debit Card
+O10328,2023-12-08,C180,Kavya Jackson,Monitor,Accessories,5,74248,East,UPI
+O10329,2023-11-01,C524,Rohan Smith,Keyboard,Accessories,5,32471,South,Net Banking
+O10330,2023-02-23,C367,William Thomas,Mouse,Electronics,1,51051,North,Net Banking
+O10331,2024-03-19,C518,Thomas Banerjee,Keyboard,Electronics,3,3701,East,Debit Card
+O10332,2023-09-21,C334,Amit Verma,Keyboard,Accessories,3,38458,West,Debit Card
+O10333,2023-02-22,C420,Arjun Agarwal,Headphones,Electronics,4,79751,South,Debit Card
+O10334,2024-07-25,C410,John Kapoor,Monitor,Accessories,3,6181,North,UPI
+O10335,2023-01-05,C400,Pooja Smith,Keyboard,Electronics,3,47370,West,UPI
+O10336,2023-04-13,C562,Olivia Nair,Keyboard,Electronics,5,67703,North,Credit Card
+O10337,2023-07-15,C573,James Taylor,Laptop,Accessories,2,28652,South,Debit Card
+O10338,2023-12-16,C456,Kavya Taylor,Laptop,Accessories,3,50561,North,Credit Card
+O10339,2023-02-16,C312,Neha Naidu,Laptop,Accessories,3,58119,East,Cash
+O10340,2023-09-26,C161,Meena Anderson,Mobile,Electronics,1,58735,North,UPI
+O10341,2024-01-05,C148,Daniel Smith,Keyboard,Accessories,4,74240,South,Net Banking
+O10342,2023-04-16,C226,Karthik Nair,Mobile,Electronics,1,38390,East,Cash
+O10343,2023-04-30,C322,Priya Kapoor,Monitor,Electronics,5,61901,North,Net Banking
+O10344,2023-02-27,C508,Karthik Patel,Mouse,Accessories,2,11717,North,Cash
+O10345,2023-12-12,C378,Olivia Ghosh,Headphones,Electronics,4,48851,East,Credit Card
+O10346,2024-04-18,C507,Suresh Agarwal,Keyboard,Accessories,1,34241,West,Credit Card
+O10347,2023-04-27,C393,Deepak Brown,Headphones,Electronics,3,21154,West,UPI
+O10348,2023-05-07,C383,Aishwarya Gupta,Mouse,Accessories,3,61814,East,Net Banking
+O10349,2024-01-28,C376,James Agarwal,Laptop,Electronics,4,1908,North,Cash
+O10350,2023-02-27,C537,Suresh Patel,Keyboard,Electronics,3,43403,West,Debit Card
+O10351,2024-05-27,C206,Joseph Menon,Tablet,Accessories,1,1718,East,Debit Card
+O10352,2023-04-06,C245,Olivia Thomas,Mobile,Electronics,1,51072,South,UPI
+O10353,2023-04-28,C519,Aarav Brown,Mobile,Accessories,3,59298,North,Net Banking
+O10354,2024-07-13,C198,Neha Naidu,Keyboard,Electronics,3,30605,South,Debit Card
+O10355,2024-05-02,C528,Amit Nair,Mouse,Electronics,5,70134,North,UPI
+O10356,2023-08-25,C474,Robert Malhotra,Laptop,Electronics,2,65563,West,UPI
+O10357,2023-09-29,C172,Divya Iyer,Mobile,Accessories,4,8119,South,Net Banking
+O10358,2023-07-08,C536,Divya Smith,Laptop,Accessories,1,12439,South,Debit Card
+O10359,2024-03-22,C585,Suresh Naidu,Monitor,Accessories,4,18726,East,Debit Card
+O10360,2024-08-03,C221,Pooja Rao,Headphones,Accessories,5,25822,West,Debit Card
+O10361,2023-09-04,C129,Charlotte Brown,Mouse,Accessories,1,58715,West,Credit Card
+O10362,2023-03-17,C287,Deepak Harris,Tablet,Electronics,5,17378,North,Debit Card
+O10363,2023-06-03,C463,Emily Naidu,Headphones,Electronics,5,7060,East,Cash
+O10364,2024-03-10,C453,Emma White,Headphones,Accessories,3,38778,East,Credit Card
+O10365,2023-03-27,C387,Grace Jackson,Monitor,Electronics,4,36712,North,Credit Card
+O10366,2023-10-12,C550,Olivia Thomas,Mobile,Electronics,4,73579,South,Credit Card
+O10367,2023-08-08,C294,Ava Brown,Tablet,Electronics,3,24446,North,Credit Card
+O10368,2023-03-10,C255,Mia Kapoor,Mobile,Electronics,4,32240,North,UPI
+O10369,2023-02-16,C271,Amelia Verma,Keyboard,Accessories,3,7753,North,Cash
+O10370,2023-04-04,C434,Sneha White,Headphones,Electronics,1,79811,East,Net Banking
+O10371,2024-03-28,C140,John Das,Keyboard,Accessories,5,33313,North,Debit Card
+O10372,2023-07-23,C162,Isabella Agarwal,Laptop,Accessories,5,64831,North,Credit Card
+O10373,2023-08-06,C122,Chris Anderson,Headphones,Electronics,4,28132,North,Net Banking
+O10374,2024-04-18,C459,Priya Martin,Mobile,Accessories,2,48865,West,UPI
+O10375,2024-03-07,C174,Emily Thomas,Headphones,Electronics,5,68093,South,Net Banking
+O10376,2023-12-07,C147,Anil Harris,Laptop,Electronics,3,33931,South,Credit Card
+O10377,2024-07-04,C259,Emily White,Monitor,Electronics,2,37936,South,Cash
+O10378,2023-10-16,C412,Robert Jackson,Keyboard,Accessories,2,18913,South,Net Banking
+O10379,2023-09-11,C217,David Brown,Keyboard,Accessories,5,38985,East,Credit Card
+O10380,2023-12-23,C199,Priya Chatterjee,Mobile,Accessories,5,68732,East,Credit Card
+O10381,2023-01-23,C479,Arjun Singh,Headphones,Electronics,5,16601,North,Debit Card
+O10382,2024-06-05,C516,Charlotte Johnson,Mobile,Electronics,3,9331,East,Debit Card
+O10383,2023-04-10,C507,Aarav Das,Monitor,Electronics,2,52397,South,Cash
+O10384,2023-06-29,C266,Anil Singh,Headphones,Accessories,4,5504,West,Debit Card
+O10385,2023-08-11,C389,Lakshmi Chatterjee,Headphones,Electronics,3,46424,North,Cash
+O10386,2024-03-17,C539,Rohan Anderson,Mobile,Electronics,1,22009,North,UPI
+O10387,2023-11-21,C255,Amelia Reddy,Mobile,Accessories,5,37670,South,UPI
+O10388,2024-05-30,C520,Amit Reddy,Laptop,Accessories,2,44055,South,Debit Card
+O10389,2023-01-16,C106,James Nair,Mouse,Accessories,3,15162,South,UPI
+O10390,2023-12-02,C295,Kavya Chatterjee,Mouse,Electronics,1,66430,East,Net Banking
+O10391,2023-09-15,C520,Robert Taylor,Monitor,Electronics,3,47903,North,Net Banking
+O10392,2024-05-11,C155,Daniel Jackson,Mouse,Electronics,3,36865,South,Net Banking
+O10393,2023-06-09,C420,Amit Martin,Laptop,Accessories,4,62688,West,UPI
+O10394,2024-04-19,C292,Michael Mehta,Keyboard,Accessories,4,76560,North,Net Banking
+O10395,2024-01-15,C146,Rohan Kumar,Headphones,Accessories,3,27173,North,Cash
+O10396,2024-06-28,C247,Kavya Agarwal,Mobile,Accessories,1,63971,East,Credit Card
+O10397,2024-03-02,C374,Priya Das,Headphones,Electronics,2,17656,North,Debit Card
+O10398,2023-09-25,C256,Arjun Agarwal,Headphones,Electronics,2,57787,South,Cash
+O10399,2024-07-30,C301,Lakshmi Agarwal,Tablet,Electronics,5,2145,South,Net Banking
+O10400,2024-02-21,C543,Sophia Singh,Keyboard,Electronics,5,59576,West,Credit Card
+O10401,2023-06-17,C501,Divya Agarwal,Tablet,Electronics,2,75851,North,Debit Card
+O10402,2023-02-12,C575,Kavya Menon,Mouse,Electronics,3,50651,North,Cash
+O10403,2024-07-09,C518,Sneha Johnson,Headphones,Electronics,3,67884,East,Debit Card
+O10404,2023-10-12,C526,Vijay Agarwal,Mobile,Electronics,4,34041,South,UPI
+O10405,2024-02-01,C594,Daniel Martin,Headphones,Accessories,4,73347,West,Net Banking
+O10406,2023-01-12,C578,Aarav Naidu,Keyboard,Accessories,5,51455,South,Cash
+O10407,2023-10-29,C574,Arjun Verma,Tablet,Electronics,2,9790,North,Cash
+O10408,2023-09-10,C225,Meena Iyer,Mobile,Accessories,3,59442,North,Credit Card
+O10409,2024-05-13,C494,Rahul Verma,Headphones,Electronics,2,30643,West,Credit Card
+O10410,2023-02-04,C404,William Patel,Monitor,Electronics,1,25009,North,Credit Card
+O10411,2023-03-31,C468,Emma Ghosh,Keyboard,Accessories,2,37241,West,Debit Card
+O10412,2024-02-22,C393,Arjun Smith,Keyboard,Electronics,1,27398,West,Net Banking
+O10413,2023-04-25,C163,Suresh Johnson,Monitor,Electronics,4,63448,South,Debit Card
+O10414,2023-07-15,C424,Michael Naidu,Headphones,Electronics,4,62268,West,Net Banking
+O10415,2024-05-15,C491,Pooja Reddy,Keyboard,Electronics,5,43762,North,Cash
+O10416,2024-05-07,C517,Arjun Reddy,Mobile,Electronics,2,6006,East,Debit Card
+O10417,2023-03-16,C275,Anil Brown,Headphones,Electronics,2,21105,East,Debit Card
+O10418,2024-02-17,C215,Anil Verma,Headphones,Electronics,1,79090,North,Debit Card
+O10419,2024-01-11,C539,Olivia Johnson,Tablet,Accessories,4,28731,East,UPI
+O10420,2024-02-24,C303,Karthik Smith,Keyboard,Accessories,1,79897,East,Net Banking
+O10421,2023-10-04,C585,Emily Johnson,Keyboard,Electronics,4,77623,West,Net Banking
+O10422,2024-01-29,C420,William Kumar,Monitor,Accessories,1,14015,East,Debit Card
+O10423,2024-04-01,C130,Ananya White,Tablet,Electronics,4,39122,East,UPI
+O10424,2023-07-11,C487,Amit Mehta,Mouse,Electronics,1,17100,East,Debit Card
+O10425,2023-04-09,C212,Amit Johnson,Tablet,Electronics,4,28392,South,Net Banking
+O10426,2024-07-01,C464,Isabella Anderson,Keyboard,Electronics,1,69810,North,Cash
+O10427,2023-04-06,C533,Pooja Das,Headphones,Accessories,2,22301,West,UPI
+O10428,2023-07-09,C424,Pooja Jackson,Tablet,Accessories,5,38195,East,UPI
+O10429,2023-02-06,C513,David Iyer,Monitor,Accessories,1,29353,North,Debit Card
+O10430,2024-01-04,C475,Thomas Rao,Tablet,Accessories,5,4929,East,Cash
+O10431,2024-06-08,C443,Rohan Iyer,Monitor,Electronics,2,5106,South,Net Banking
+O10432,2023-10-06,C542,Rohan Nair,Mouse,Accessories,2,4978,South,Credit Card
+O10433,2023-08-05,C166,Karthik White,Tablet,Electronics,4,40634,East,Net Banking
+O10434,2023-09-30,C174,Joseph Patel,Monitor,Electronics,5,70463,East,Net Banking
+O10435,2023-03-03,C144,Rohan Jackson,Tablet,Accessories,3,71397,East,Cash
+O10436,2024-08-18,C359,Karthik Banerjee,Mouse,Electronics,4,25975,South,UPI
+O10437,2023-12-08,C253,John Brown,Tablet,Accessories,5,66677,South,Net Banking
+O10438,2024-02-01,C254,Robert Kapoor,Mobile,Accessories,1,22230,North,UPI
+O10439,2023-01-19,C529,Deepak Mehta,Monitor,Accessories,1,21613,West,Cash
+O10440,2023-06-26,C462,Ananya Das,Mouse,Accessories,2,20511,West,Cash
+O10441,2024-01-31,C547,Sneha Patel,Monitor,Accessories,3,56246,South,Debit Card
+O10442,2024-03-20,C574,Arjun Patel,Monitor,Electronics,1,43353,West,Credit Card
+O10443,2023-08-21,C333,Vijay Singh,Laptop,Accessories,5,37318,East,Cash
+O10444,2023-03-17,C150,Emily Anderson,Mouse,Accessories,5,37821,North,Cash
+O10445,2023-09-22,C405,Charlotte Reddy,Tablet,Electronics,1,21809,South,UPI
+O10446,2024-03-30,C361,Mia Johnson,Monitor,Accessories,5,19188,South,Cash
+O10447,2024-01-19,C414,Ava Nair,Keyboard,Accessories,5,28676,West,Net Banking
+O10448,2024-07-17,C224,David Patel,Laptop,Electronics,2,69379,East,Debit Card
+O10449,2024-05-20,C498,Arjun Gupta,Mobile,Electronics,3,68092,North,Debit Card
+O10450,2024-01-02,C344,Amit Iyer,Monitor,Accessories,2,9916,West,Net Banking
+O10451,2023-05-24,C129,Aishwarya Verma,Monitor,Electronics,3,40494,South,Cash
+O10452,2023-03-10,C525,Aishwarya Harris,Laptop,Accessories,5,66922,South,Credit Card
+O10453,2023-04-09,C584,David Chatterjee,Tablet,Electronics,3,9084,West,Cash
+O10454,2024-01-31,C221,Rahul Taylor,Keyboard,Accessories,5,19330,East,Debit Card
+O10455,2023-01-25,C224,David Malhotra,Mobile,Accessories,5,77566,North,Credit Card
+O10456,2024-04-13,C136,Divya Rao,Monitor,Accessories,2,4091,North,UPI
+O10457,2024-04-28,C269,John Rao,Tablet,Electronics,2,21895,North,UPI
+O10458,2024-07-18,C223,Anil Menon,Mouse,Accessories,4,54682,North,Cash
+O10459,2023-05-31,C456,Chris Chatterjee,Keyboard,Electronics,1,17238,East,Cash
+O10460,2023-05-24,C134,Mia Kapoor,Mouse,Accessories,4,3131,South,Credit Card
+O10461,2024-07-22,C186,Joseph Thomas,Keyboard,Accessories,4,18405,South,Credit Card
+O10462,2023-02-08,C233,Isabella Nair,Mobile,Accessories,3,19556,North,Cash
+O10463,2023-04-19,C295,Mia Kapoor,Headphones,Accessories,5,35947,North,Debit Card
+O10464,2023-02-11,C373,Suresh Das,Keyboard,Accessories,5,54918,North,UPI
+O10465,2023-07-05,C300,Sophia Mehta,Headphones,Electronics,5,37690,West,Credit Card
+O10466,2024-02-02,C468,Vijay Menon,Mouse,Electronics,1,26514,West,Debit Card
+O10467,2023-08-11,C384,Ananya Verma,Keyboard,Electronics,3,73499,South,Cash
+O10468,2023-05-13,C176,William Reddy,Mobile,Accessories,3,50778,South,Net Banking
+O10469,2023-06-12,C158,Emma Smith,Laptop,Accessories,5,2280,North,Credit Card
+O10470,2023-08-03,C530,John Naidu,Mobile,Electronics,4,59758,West,Net Banking
+O10471,2023-08-23,C225,Kavya Banerjee,Mobile,Accessories,1,42692,East,Debit Card
+O10472,2024-08-10,C599,David Reddy,Laptop,Accessories,4,59800,West,UPI
+O10473,2023-01-09,C500,Emily Nair,Laptop,Accessories,2,44423,South,Debit Card
+O10474,2023-03-15,C208,Isabella Agarwal,Tablet,Electronics,3,2895,West,UPI
+O10475,2024-05-06,C323,Emily Johnson,Keyboard,Electronics,3,16279,South,Debit Card
+O10476,2023-09-10,C595,Deepak Menon,Mouse,Electronics,4,71528,North,Credit Card
+O10477,2023-08-18,C377,Pooja Das,Tablet,Electronics,1,30222,East,Credit Card
+O10478,2024-06-02,C167,David Singh,Laptop,Electronics,3,7611,North,Net Banking
+O10479,2023-06-23,C168,Karthik Agarwal,Headphones,Accessories,4,10484,North,Debit Card
+O10480,2023-06-17,C264,Lakshmi Banerjee,Mouse,Accessories,1,72828,East,Debit Card
+O10481,2023-06-19,C588,Emma Sharma,Headphones,Accessories,4,27424,East,Net Banking
+O10482,2024-01-28,C404,Sneha Johnson,Mobile,Accessories,1,53203,East,Cash
+O10483,2023-07-13,C496,Amelia Mehta,Monitor,Electronics,5,33077,South,Debit Card
+O10484,2024-05-31,C261,Suresh Singh,Mobile,Electronics,1,8211,North,Debit Card
+O10485,2023-01-29,C464,Joseph Patel,Mobile,Accessories,2,4596,South,Debit Card
+O10486,2023-06-14,C441,Lakshmi Smith,Monitor,Electronics,5,67055,East,Cash
+O10487,2024-02-26,C408,Neha Mehta,Keyboard,Accessories,4,75512,South,Credit Card
+O10488,2023-12-05,C478,Mia Das,Laptop,Accessories,5,8754,East,Net Banking
+O10489,2024-05-10,C442,William Naidu,Headphones,Accessories,5,77620,West,Cash
+O10490,2023-12-31,C534,Amelia Agarwal,Mobile,Accessories,4,6465,East,UPI
+O10491,2023-12-08,C486,Neha Menon,Monitor,Electronics,4,77500,North,UPI
+O10492,2024-05-14,C141,Ananya Das,Tablet,Accessories,2,78475,North,Cash
+O10493,2024-05-25,C453,Rahul Nair,Mobile,Electronics,4,58487,North,Cash
+O10494,2023-11-23,C515,Arjun Smith,Headphones,Accessories,3,33463,South,Credit Card
+O10495,2023-08-05,C208,Ananya Patel,Laptop,Accessories,3,3773,North,UPI
+O10496,2023-10-28,C150,Joseph Anderson,Mobile,Accessories,2,15830,East,Net Banking
+O10497,2023-05-12,C349,Aishwarya Ghosh,Mobile,Accessories,1,21994,West,Debit Card
+O10498,2023-03-11,C596,Divya Menon,Keyboard,Electronics,1,76922,North,Debit Card
+O10499,2023-09-09,C440,Chris Sharma,Monitor,Accessories,3,3712,South,Credit Card
+O10500,2024-02-19,C529,Vijay Reddy,Tablet,Electronics,4,1580,West,Credit Card
+O10501,2024-03-20,C482,Olivia Kumar,Tablet,Accessories,2,33175,North,UPI
+O10502,2023-07-01,C591,John Verma,Mouse,Accessories,1,22507,North,Net Banking
+O10503,2023-06-16,C120,Daniel Verma,Laptop,Accessories,1,47315,West,Net Banking
+O10504,2023-04-01,C399,Vijay Johnson,Mouse,Electronics,5,1139,North,Cash
+O10505,2024-06-14,C238,Grace Das,Headphones,Accessories,3,64093,South,Credit Card
+O10506,2023-02-08,C458,Emma Kumar,Laptop,Accessories,4,78538,East,Debit Card
+O10507,2023-05-06,C423,Amelia Malhotra,Mobile,Accessories,2,4236,East,Debit Card
+O10508,2024-03-26,C598,Daniel Rao,Mobile,Accessories,1,16973,West,UPI
+O10509,2023-06-22,C484,Sophia Jackson,Tablet,Accessories,5,34519,East,Debit Card
+O10510,2023-08-08,C191,Neha Chatterjee,Headphones,Electronics,3,37320,North,Net Banking
+O10511,2023-02-27,C546,Thomas Menon,Monitor,Electronics,3,58089,North,Net Banking
+O10512,2024-04-20,C379,Daniel Chatterjee,Headphones,Accessories,2,66307,South,Credit Card
+O10513,2024-03-31,C224,Rohan Reddy,Mobile,Accessories,1,18914,East,UPI
+O10514,2023-12-27,C582,Lakshmi Agarwal,Monitor,Electronics,2,24720,West,Debit Card
+O10515,2023-01-01,C496,William Banerjee,Headphones,Accessories,2,61031,North,Credit Card
+O10516,2024-01-22,C210,Ava Verma,Headphones,Electronics,5,42925,West,Cash
+O10517,2023-12-14,C453,Ananya Jackson,Monitor,Accessories,3,9887,North,Cash
+O10518,2023-07-09,C238,Aarav White,Mobile,Accessories,4,77315,North,Debit Card
+O10519,2024-05-19,C583,Emma Gupta,Headphones,Electronics,3,28084,South,Debit Card
+O10520,2023-07-10,C534,Emma Gupta,Monitor,Accessories,3,45283,East,Debit Card
+O10521,2024-05-22,C372,Chris Patel,Keyboard,Electronics,5,40309,South,Net Banking
+O10522,2024-01-04,C198,Meena Rao,Keyboard,Electronics,4,54827,East,Debit Card
+O10523,2024-02-13,C351,Neha Naidu,Mobile,Electronics,1,11357,West,Cash
+O10524,2023-04-27,C437,Aishwarya Patel,Monitor,Accessories,4,42761,East,Debit Card
+O10525,2023-05-14,C203,Ava Banerjee,Keyboard,Electronics,1,74088,West,UPI
+O10526,2023-02-27,C313,James Taylor,Monitor,Electronics,4,17495,North,Cash
+O10527,2024-07-09,C348,Neha Banerjee,Headphones,Accessories,2,14080,West,UPI
+O10528,2023-06-22,C251,James Gupta,Mobile,Accessories,4,18740,West,Cash
+O10529,2023-05-29,C349,James Verma,Keyboard,Accessories,5,76252,North,Credit Card
+O10530,2023-03-21,C374,Daniel Chatterjee,Mouse,Accessories,1,46611,West,Cash
+O10531,2023-08-01,C264,Ava Brown,Headphones,Accessories,3,35366,West,Cash
+O10532,2023-07-22,C586,Thomas Kumar,Mouse,Accessories,5,73901,North,UPI
+O10533,2023-08-17,C440,Emily Kapoor,Mouse,Electronics,1,12711,North,UPI
+O10534,2023-08-15,C107,Sneha Harris,Laptop,Accessories,1,59485,North,Cash
+O10535,2024-06-15,C383,Thomas Kumar,Laptop,Electronics,3,33768,East,Cash
+O10536,2024-03-16,C104,Vijay Gupta,Mobile,Accessories,2,4146,North,Net Banking
+O10537,2024-02-06,C244,Neha Agarwal,Keyboard,Electronics,5,55871,North,Credit Card
+O10538,2023-02-16,C200,James Sharma,Keyboard,Electronics,3,43316,West,Credit Card
+O10539,2023-08-21,C263,Divya Harris,Keyboard,Accessories,3,44612,South,Debit Card
+O10540,2023-11-01,C473,William Rao,Monitor,Accessories,2,51548,South,Cash
+O10541,2024-06-09,C246,Thomas Thomas,Headphones,Electronics,5,55411,East,Cash
+O10542,2023-05-23,C163,Robert Mehta,Keyboard,Accessories,3,75946,East,Cash
+O10543,2024-02-19,C190,James Johnson,Headphones,Accessories,2,2278,South,Cash
+O10544,2024-05-27,C216,Charlotte Nair,Mobile,Electronics,5,46252,South,Credit Card
+O10545,2024-01-08,C453,Sophia Taylor,Mouse,Electronics,4,71226,North,UPI
+O10546,2024-07-19,C366,Daniel Brown,Keyboard,Electronics,1,27789,West,Net Banking
+O10547,2023-09-16,C409,William Kumar,Mobile,Accessories,2,45288,North,UPI
+O10548,2024-04-15,C272,John Gupta,Keyboard,Accessories,1,5247,East,UPI
+O10549,2023-01-12,C146,Amelia White,Laptop,Accessories,4,75322,South,Credit Card
+O10550,2023-11-26,C239,Joseph Kumar,Tablet,Accessories,3,545,East,Net Banking
+O10551,2023-12-24,C345,Amit Verma,Mobile,Electronics,3,8258,North,Cash
+O10552,2024-02-12,C248,David Ghosh,Keyboard,Accessories,5,23937,East,Credit Card
+O10553,2024-01-08,C345,Joseph Smith,Tablet,Electronics,2,20085,East,Credit Card
+O10554,2023-01-08,C494,Divya Iyer,Mobile,Accessories,2,10354,West,Net Banking
+O10555,2023-05-02,C586,Isabella Martin,Monitor,Accessories,5,52576,East,Debit Card
+O10556,2023-12-14,C575,Joseph Nair,Keyboard,Electronics,1,57450,North,Credit Card
+O10557,2023-03-31,C104,Olivia White,Monitor,Accessories,3,17849,West,UPI
+O10558,2023-11-12,C564,John Brown,Laptop,Accessories,3,21848,East,UPI
+O10559,2023-06-27,C283,Meena Anderson,Keyboard,Electronics,2,34796,North,Cash
+O10560,2024-06-23,C119,Sophia Singh,Mouse,Accessories,2,19955,South,Credit Card
+O10561,2023-02-10,C524,William Reddy,Laptop,Electronics,5,79324,West,Cash
+O10562,2024-05-16,C145,Meena Johnson,Tablet,Electronics,4,54521,East,Credit Card
+O10563,2023-05-25,C111,Suresh Gupta,Mobile,Electronics,1,72423,East,Net Banking
+O10564,2023-07-20,C169,Thomas Jackson,Headphones,Electronics,4,39793,West,Credit Card
+O10565,2024-04-05,C116,Priya Anderson,Laptop,Accessories,4,46616,North,Debit Card
+O10566,2024-07-11,C470,Divya Kapoor,Headphones,Accessories,2,40984,East,UPI
+O10567,2024-06-30,C246,Daniel Das,Headphones,Accessories,2,30715,North,Net Banking
+O10568,2023-09-10,C253,Arjun Martin,Mobile,Electronics,2,3904,West,UPI
+O10569,2024-01-25,C403,Amit Gupta,Tablet,Accessories,4,37760,East,Cash
+O10570,2024-08-16,C207,Chris Patel,Mobile,Accessories,1,66142,South,Net Banking
+O10571,2023-09-13,C335,Deepak Smith,Keyboard,Accessories,2,46509,South,Debit Card
+O10572,2024-03-25,C407,Joseph Gupta,Laptop,Accessories,3,30105,South,UPI
+O10573,2023-01-10,C451,Grace Agarwal,Headphones,Electronics,1,53705,West,Credit Card
+O10574,2023-08-30,C169,Deepak Harris,Mobile,Electronics,3,38069,East,Credit Card
+O10575,2023-09-08,C282,Grace Chatterjee,Mobile,Accessories,1,6080,West,Credit Card
+O10576,2023-01-05,C349,Thomas Smith,Mobile,Electronics,2,5900,East,Net Banking
+O10577,2023-04-29,C327,William Malhotra,Laptop,Accessories,5,40143,South,Debit Card
+O10578,2024-01-09,C201,Ava Ghosh,Tablet,Accessories,2,39515,South,Debit Card
+O10579,2023-03-06,C174,Daniel Das,Mouse,Accessories,4,72213,North,Debit Card
+O10580,2023-05-26,C516,Sophia Jackson,Mobile,Electronics,4,73305,West,UPI
+O10581,2023-08-12,C545,Pooja Naidu,Laptop,Accessories,1,15474,West,Net Banking
+O10582,2023-08-27,C315,William Brown,Headphones,Electronics,4,14537,North,Credit Card
+O10583,2023-06-26,C506,Suresh White,Keyboard,Electronics,2,16667,South,UPI
+O10584,2023-10-09,C498,James Thomas,Mouse,Accessories,3,43648,South,Debit Card
+O10585,2023-03-04,C510,Neha Gupta,Monitor,Electronics,2,72653,West,Credit Card
+O10586,2023-08-05,C302,Arjun Taylor,Mouse,Electronics,1,22034,East,Net Banking
+O10587,2024-04-05,C291,Michael Kumar,Mouse,Accessories,4,57379,South,Cash
+O10588,2023-04-15,C348,Arjun Johnson,Laptop,Electronics,3,66339,North,Debit Card
+O10589,2023-04-09,C598,Amelia Nair,Monitor,Electronics,5,30256,North,Debit Card
+O10590,2024-05-25,C341,Rahul Kapoor,Mobile,Accessories,3,13183,North,Debit Card
+O10591,2024-01-20,C564,Charlotte Patel,Mobile,Accessories,3,49985,West,Debit Card
+O10592,2024-02-09,C278,Robert Rao,Mouse,Electronics,2,11525,West,Credit Card
+O10593,2024-06-01,C536,Olivia Johnson,Laptop,Accessories,5,19215,West,Net Banking
+O10594,2024-04-20,C561,Emma Brown,Monitor,Accessories,1,70597,West,UPI
+O10595,2024-03-12,C318,Aishwarya Banerjee,Mobile,Electronics,1,76205,North,Credit Card
+O10596,2023-01-23,C181,Daniel White,Headphones,Electronics,3,17616,North,Net Banking
+O10597,2024-07-18,C191,Lakshmi Nair,Tablet,Accessories,3,37244,West,UPI
+O10598,2024-04-02,C534,Anil Menon,Tablet,Electronics,4,2624,West,Debit Card
+O10599,2023-03-24,C274,Chris Taylor,Mobile,Accessories,5,38551,North,Net Banking
+O10600,2023-05-25,C338,Rohan Jackson,Monitor,Accessories,3,7676,West,Debit Card
+O10601,2023-03-26,C359,John White,Keyboard,Electronics,4,65318,West,Net Banking
+O10602,2023-03-19,C490,Aishwarya Harris,Mobile,Electronics,5,19176,West,Cash
+O10603,2024-04-01,C464,Aarav Kumar,Keyboard,Accessories,1,45677,West,Debit Card
+O10604,2023-01-01,C262,Thomas Smith,Keyboard,Accessories,4,1497,South,Debit Card
+O10605,2023-02-20,C147,Anil White,Monitor,Accessories,5,59830,West,Debit Card
+O10606,2024-03-21,C428,Divya Banerjee,Keyboard,Accessories,4,44269,North,Credit Card
+O10607,2024-03-24,C427,Priya Johnson,Headphones,Electronics,3,79153,North,UPI
+O10608,2024-05-02,C215,David Nair,Monitor,Accessories,2,11731,North,Debit Card
+O10609,2023-02-03,C528,Charlotte Taylor,Mobile,Electronics,1,73476,North,Debit Card
+O10610,2023-12-14,C436,Priya Naidu,Mouse,Electronics,3,56465,West,Credit Card
+O10611,2023-04-05,C436,Sophia Agarwal,Headphones,Accessories,3,62017,South,Credit Card
+O10612,2023-03-13,C468,Arjun Banerjee,Laptop,Electronics,5,27887,East,Cash
+O10613,2024-07-04,C324,Divya Sharma,Tablet,Electronics,4,4590,East,Net Banking
+O10614,2023-06-03,C451,Priya Kumar,Mobile,Accessories,1,25445,East,Debit Card
+O10615,2023-09-07,C427,Charlotte Brown,Mobile,Electronics,3,40739,East,Net Banking
+O10616,2024-03-13,C246,Rohan Das,Mobile,Electronics,5,4243,North,Credit Card
+O10617,2023-04-28,C162,Kavya Smith,Headphones,Accessories,1,31424,West,Credit Card
+O10618,2023-11-02,C393,Anil Naidu,Laptop,Accessories,4,10696,West,Cash
+O10619,2023-09-25,C422,Divya Naidu,Mouse,Accessories,3,69360,East,UPI
+O10620,2023-02-23,C542,Kavya Chatterjee,Monitor,Accessories,3,41900,East,Credit Card
+O10621,2023-08-24,C424,Amit Banerjee,Laptop,Accessories,3,49295,South,Debit Card
+O10622,2024-01-24,C112,Grace Nair,Headphones,Accessories,1,52053,South,Cash
+O10623,2024-02-05,C530,Anil Naidu,Mobile,Accessories,1,24611,South,UPI
+O10624,2023-10-30,C593,Priya Verma,Tablet,Electronics,1,63583,North,Cash
+O10625,2023-07-26,C288,Charlotte Martin,Mobile,Electronics,1,62100,West,Credit Card
+O10626,2023-08-17,C386,Joseph Das,Monitor,Accessories,5,50522,North,UPI
+O10627,2024-07-31,C307,Mia Taylor,Keyboard,Electronics,2,3699,North,Net Banking
+O10628,2023-03-16,C213,Olivia Taylor,Tablet,Electronics,5,51397,West,UPI
+O10629,2024-03-10,C579,Sophia Naidu,Mobile,Accessories,3,38538,South,Debit Card
+O10630,2023-04-13,C121,John Smith,Mouse,Electronics,5,55538,West,Net Banking
+O10631,2024-02-26,C448,Robert Jackson,Tablet,Accessories,4,8397,East,Net Banking
+O10632,2023-11-02,C313,Karthik Singh,Keyboard,Electronics,1,65041,South,Debit Card
+O10633,2023-04-08,C270,Thomas Banerjee,Laptop,Accessories,4,15392,West,Net Banking
+O10634,2023-12-01,C422,Charlotte Nair,Headphones,Electronics,4,8771,North,Credit Card
+O10635,2024-03-10,C153,Emma Johnson,Mobile,Electronics,3,25315,West,UPI
+O10636,2024-03-22,C493,Sophia Das,Monitor,Electronics,1,46112,South,UPI
+O10637,2023-11-04,C397,Charlotte Banerjee,Laptop,Accessories,4,33857,East,Debit Card
+O10638,2023-09-06,C419,Isabella Kumar,Mobile,Electronics,3,75588,North,Credit Card
+O10639,2023-06-15,C225,Robert Reddy,Laptop,Electronics,1,16767,East,Net Banking
+O10640,2024-04-25,C376,Michael Smith,Monitor,Accessories,2,18768,East,UPI
+O10641,2023-12-01,C563,Emma Sharma,Mobile,Accessories,3,14763,North,UPI
+O10642,2024-06-25,C303,Aishwarya Verma,Keyboard,Electronics,5,71435,West,UPI
+O10643,2023-04-16,C293,Aarav White,Keyboard,Electronics,1,60160,West,UPI
+O10644,2024-07-16,C268,Joseph Harris,Monitor,Electronics,4,66027,East,Cash
+O10645,2023-03-22,C251,William Jackson,Tablet,Electronics,4,63879,West,Debit Card
+O10646,2023-05-13,C134,Anil Reddy,Monitor,Accessories,5,41771,South,Net Banking
+O10647,2023-05-18,C283,Amit Mehta,Tablet,Electronics,5,67112,East,Net Banking
+O10648,2023-07-03,C385,John Sharma,Mobile,Electronics,4,7735,East,Debit Card
+O10649,2024-02-05,C156,Deepak Kumar,Tablet,Accessories,1,16917,East,Credit Card
+O10650,2023-11-26,C321,Rahul Nair,Mobile,Electronics,3,35109,South,Debit Card
+O10651,2024-05-22,C402,Deepak Nair,Mobile,Electronics,5,34402,East,UPI
+O10652,2023-03-10,C262,John Reddy,Mouse,Electronics,5,24145,West,UPI
+O10653,2024-06-29,C118,Ananya Verma,Headphones,Accessories,5,63373,West,Debit Card
+O10654,2023-02-22,C469,Rahul Das,Mobile,Accessories,2,65058,West,Debit Card
+O10655,2024-03-25,C363,Mia Kapoor,Tablet,Electronics,1,62733,West,Net Banking
+O10656,2023-07-24,C381,Aarav Taylor,Headphones,Electronics,1,23901,East,Net Banking
+O10657,2023-05-06,C212,Suresh Verma,Headphones,Accessories,1,8271,South,Cash
+O10658,2023-02-12,C587,William Jackson,Mobile,Electronics,1,41835,North,Cash
+O10659,2023-04-21,C426,Neha Reddy,Monitor,Electronics,1,74951,West,UPI
+O10660,2023-07-02,C129,Mia Malhotra,Monitor,Accessories,4,79934,North,Cash
+O10661,2023-04-05,C234,John Verma,Keyboard,Accessories,5,67949,North,Cash
+O10662,2024-01-09,C166,Suresh Naidu,Headphones,Accessories,4,2442,East,Credit Card
+O10663,2024-06-03,C164,Rahul Kapoor,Mobile,Electronics,2,20888,West,Debit Card
+O10664,2023-12-26,C391,Lakshmi Taylor,Mouse,Electronics,3,57542,West,Net Banking
+O10665,2023-10-08,C124,Mia Iyer,Monitor,Electronics,5,54240,West,Cash
+O10666,2023-07-14,C136,Emily Mehta,Mouse,Electronics,2,66373,North,Net Banking
+O10667,2023-07-14,C100,Michael Kapoor,Mobile,Accessories,4,47524,West,Cash
+O10668,2023-04-03,C498,Suresh White,Mobile,Electronics,3,23950,West,Cash
+O10669,2023-03-02,C136,Amelia Verma,Headphones,Electronics,2,57465,South,UPI
+O10670,2023-02-20,C240,Olivia Mehta,Mouse,Accessories,3,10557,East,Credit Card
+O10671,2024-02-07,C331,Michael Johnson,Keyboard,Accessories,2,9483,West,Debit Card
+O10672,2023-01-05,C235,Suresh Agarwal,Headphones,Electronics,4,20495,West,Debit Card
+O10673,2024-04-10,C488,Amelia Kumar,Laptop,Accessories,3,78181,East,UPI
+O10674,2024-06-17,C287,Mia Johnson,Mouse,Accessories,2,39386,East,UPI
+O10675,2024-02-09,C227,Suresh Anderson,Monitor,Electronics,4,3173,North,Debit Card
+O10676,2024-05-27,C300,Charlotte Jackson,Monitor,Electronics,5,35390,North,Debit Card
+O10677,2023-08-21,C226,Karthik Menon,Monitor,Electronics,4,78013,North,Credit Card
+O10678,2024-06-07,C356,Isabella Malhotra,Tablet,Electronics,4,23966,East,Cash
+O10679,2023-12-12,C263,Chris Rao,Mobile,Accessories,5,50906,South,Credit Card
+O10680,2023-02-15,C134,Sophia Jackson,Headphones,Accessories,4,4188,West,Debit Card
+O10681,2024-06-29,C293,Grace Johnson,Monitor,Electronics,5,69784,East,Cash
+O10682,2023-03-19,C290,Amelia Kapoor,Laptop,Electronics,5,14165,South,Debit Card
+O10683,2023-03-14,C203,David Smith,Monitor,Accessories,5,21141,East,Credit Card
+O10684,2023-09-06,C122,Mia Jackson,Keyboard,Electronics,2,33000,South,Credit Card
+O10685,2023-02-16,C364,Deepak Smith,Mobile,Electronics,3,36297,East,Credit Card
+O10686,2023-05-01,C389,Isabella Johnson,Mouse,Electronics,2,46450,East,Cash
+O10687,2023-08-02,C529,Thomas Agarwal,Mobile,Electronics,5,25546,South,Net Banking
+O10688,2023-08-27,C561,Priya Mehta,Mouse,Accessories,3,10138,South,Net Banking
+O10689,2023-02-25,C483,Meena Rao,Mouse,Electronics,3,21673,South,Debit Card
+O10690,2023-12-16,C359,Rahul Thomas,Headphones,Accessories,5,13722,South,Cash
+O10691,2023-04-17,C513,Chris Malhotra,Tablet,Electronics,3,50564,South,UPI
+O10692,2023-02-17,C578,John Gupta,Mouse,Electronics,3,37510,South,Net Banking
+O10693,2024-07-26,C457,Daniel Martin,Mouse,Accessories,2,18595,South,Cash
+O10694,2023-12-03,C174,Amit Smith,Headphones,Electronics,3,1939,South,Cash
+O10695,2023-01-26,C454,Ava Gupta,Monitor,Accessories,5,5875,East,Net Banking
+O10696,2023-09-14,C171,Rahul Rao,Keyboard,Electronics,1,21100,South,Cash
+O10697,2023-01-08,C358,Robert Verma,Laptop,Electronics,1,2966,South,Cash
+O10698,2023-09-10,C497,Kavya Iyer,Headphones,Electronics,1,45597,East,Net Banking
+O10699,2023-10-30,C287,Isabella Martin,Tablet,Electronics,5,53776,East,Credit Card
+O10700,2023-02-25,C560,Meena Mehta,Headphones,Electronics,1,50617,North,Debit Card
+O10701,2024-06-09,C272,Thomas Malhotra,Mobile,Accessories,2,47471,North,UPI
+O10702,2024-04-18,C579,John Iyer,Monitor,Accessories,5,7428,South,Debit Card
+O10703,2023-01-28,C389,Isabella Chatterjee,Monitor,Electronics,5,55809,South,Credit Card
+O10704,2023-03-19,C144,Sophia Gupta,Mouse,Electronics,5,75147,North,Credit Card
+O10705,2023-08-04,C160,Deepak Malhotra,Monitor,Accessories,3,41388,North,Cash
+O10706,2024-01-21,C182,Chris Brown,Monitor,Accessories,3,44332,West,Debit Card
+O10707,2023-12-31,C222,Vijay Ghosh,Monitor,Electronics,3,9904,West,Credit Card
+O10708,2024-06-09,C457,Charlotte Rao,Monitor,Electronics,4,34139,South,Debit Card
+O10709,2023-11-08,C115,Ava Agarwal,Laptop,Accessories,2,78618,West,Credit Card
+O10710,2023-01-07,C165,Charlotte Reddy,Tablet,Electronics,5,61098,North,UPI
+O10711,2023-01-03,C523,Vijay Iyer,Mouse,Accessories,5,66899,South,Credit Card
+O10712,2023-12-29,C244,Aarav Agarwal,Monitor,Electronics,3,28184,East,Debit Card
+O10713,2024-05-22,C474,Sneha Taylor,Mouse,Accessories,5,69091,East,Cash
+O10714,2023-10-01,C261,Grace Mehta,Tablet,Accessories,5,78222,North,Debit Card
+O10715,2024-05-20,C333,Rohan Chatterjee,Keyboard,Electronics,1,3182,West,Net Banking
+O10716,2023-01-15,C479,Amelia Mehta,Monitor,Accessories,5,38546,East,Debit Card
+O10717,2023-07-11,C243,Isabella Das,Mouse,Electronics,4,22332,West,UPI
+O10718,2024-04-29,C457,Chris Menon,Headphones,Electronics,3,17497,East,UPI
+O10719,2023-01-28,C287,Grace Patel,Mouse,Electronics,2,35140,West,UPI
+O10720,2023-02-08,C421,Amelia Patel,Monitor,Electronics,2,77382,East,Credit Card
+O10721,2023-09-30,C549,Neha Ghosh,Mobile,Accessories,1,40991,East,UPI
+O10722,2023-08-19,C573,Sneha Nair,Laptop,Electronics,2,63543,South,Debit Card
+O10723,2023-03-27,C112,Pooja Mehta,Headphones,Electronics,2,73225,South,Cash
+O10724,2024-04-18,C283,Suresh Mehta,Headphones,Electronics,3,46020,North,UPI
+O10725,2023-05-06,C210,Deepak Verma,Mobile,Electronics,3,63419,East,Debit Card
+O10726,2024-06-20,C514,Mia Agarwal,Monitor,Accessories,4,64942,West,Credit Card
+O10727,2023-05-25,C389,Lakshmi Iyer,Laptop,Electronics,1,22270,East,Credit Card
+O10728,2024-06-08,C394,Sophia Rao,Headphones,Accessories,2,47998,West,Cash
+O10729,2023-07-31,C550,Divya Reddy,Laptop,Accessories,4,61977,West,Cash
+O10730,2023-01-25,C491,Amelia Nair,Headphones,Accessories,1,744,East,Debit Card
+O10731,2024-08-02,C314,Meena Verma,Monitor,Electronics,2,33288,West,Cash
+O10732,2024-01-29,C561,Meena Mehta,Keyboard,Electronics,2,79953,North,Cash
+O10733,2023-03-08,C219,Lakshmi Banerjee,Headphones,Electronics,3,58237,South,Credit Card
+O10734,2023-08-21,C481,Rohan Brown,Keyboard,Electronics,5,46989,West,Debit Card
+O10735,2023-04-19,C154,Thomas Iyer,Headphones,Accessories,1,71803,East,Cash
+O10736,2023-05-26,C126,Vijay Reddy,Tablet,Accessories,2,28890,South,Debit Card
+O10737,2023-04-21,C217,Aishwarya Martin,Monitor,Electronics,1,10747,North,UPI
+O10738,2023-08-16,C320,Amit Kumar,Mobile,Electronics,4,69551,West,Credit Card
+O10739,2023-04-21,C330,Sneha Nair,Keyboard,Electronics,4,60219,West,Credit Card
+O10740,2024-04-14,C152,Ananya Johnson,Mobile,Electronics,5,35178,South,Credit Card
+O10741,2023-02-03,C394,Pooja Nair,Monitor,Electronics,2,76786,West,Net Banking
+O10742,2024-01-04,C420,Kavya Nair,Mouse,Electronics,3,30083,East,Debit Card
+O10743,2024-08-17,C500,Joseph Naidu,Mobile,Electronics,2,8576,South,UPI
+O10744,2024-07-07,C332,Robert Malhotra,Monitor,Accessories,1,18506,South,Cash
+O10745,2024-02-29,C257,Isabella Singh,Mobile,Accessories,4,15551,West,UPI
+O10746,2024-06-01,C536,Emma Reddy,Keyboard,Accessories,1,4814,North,Debit Card
+O10747,2023-10-09,C368,Chris Naidu,Tablet,Accessories,5,29170,North,Credit Card
+O10748,2023-11-16,C120,Emma Nair,Mobile,Electronics,4,68051,North,Net Banking
+O10749,2024-03-18,C502,Ava Harris,Keyboard,Electronics,3,10736,North,Debit Card
+O10750,2023-11-11,C152,Sophia Chatterjee,Headphones,Electronics,4,36068,South,Debit Card
+O10751,2024-01-12,C374,John Das,Monitor,Electronics,2,60814,South,Cash
+O10752,2023-10-16,C412,Anil Thomas,Laptop,Electronics,2,16852,West,UPI
+O10753,2024-03-12,C380,Lakshmi Smith,Mouse,Accessories,4,46150,North,UPI
+O10754,2023-10-04,C313,Priya Singh,Laptop,Electronics,5,10846,North,Cash
+O10755,2024-08-04,C130,Arjun Taylor,Monitor,Accessories,2,25656,West,Net Banking
+O10756,2024-05-17,C436,Meena Gupta,Tablet,Electronics,2,56404,West,Credit Card
+O10757,2024-05-30,C282,Sneha Kapoor,Mobile,Accessories,3,14535,West,Credit Card
+O10758,2023-12-16,C122,Joseph Mehta,Tablet,Electronics,4,16608,East,Net Banking
+O10759,2024-03-21,C131,Charlotte Banerjee,Laptop,Accessories,2,3353,West,Cash
+O10760,2023-12-16,C545,William Agarwal,Mouse,Electronics,5,4676,West,Debit Card
+O10761,2023-05-17,C173,Sophia Smith,Keyboard,Electronics,1,26420,East,UPI
+O10762,2023-08-31,C109,Aishwarya Harris,Mouse,Electronics,4,55350,North,Debit Card
+O10763,2024-06-26,C583,Meena Anderson,Monitor,Electronics,3,7329,South,UPI
+O10764,2023-02-09,C555,Priya Banerjee,Monitor,Accessories,2,74427,North,Debit Card
+O10765,2023-08-17,C153,Anil Patel,Tablet,Electronics,5,41167,South,Cash
+O10766,2024-07-01,C151,Charlotte Iyer,Keyboard,Accessories,4,66342,South,Cash
+O10767,2023-08-11,C247,Ananya Naidu,Tablet,Electronics,5,36343,West,Net Banking
+O10768,2023-01-06,C259,Rohan White,Mobile,Accessories,5,51308,West,Debit Card
+O10769,2023-11-18,C469,Mia Sharma,Headphones,Electronics,3,31043,East,Debit Card
+O10770,2024-04-12,C113,Mia Mehta,Keyboard,Electronics,4,73280,North,Net Banking
+O10771,2023-03-16,C277,Joseph Chatterjee,Headphones,Accessories,2,7111,North,Net Banking
+O10772,2023-01-04,C511,David Singh,Mouse,Electronics,3,47402,South,Cash
+O10773,2023-04-28,C465,Ananya Johnson,Mobile,Electronics,2,33543,West,Cash
+O10774,2024-05-18,C599,Vijay Johnson,Headphones,Accessories,1,5771,West,Debit Card
+O10775,2024-07-27,C152,Emma White,Laptop,Electronics,5,73367,North,Cash
+O10776,2024-03-16,C507,Anil Malhotra,Mouse,Accessories,1,77589,East,Cash
+O10777,2023-07-13,C434,Rahul Thomas,Headphones,Electronics,5,59245,West,Debit Card
+O10778,2024-01-27,C121,Amelia Banerjee,Mobile,Accessories,3,62577,East,Net Banking
+O10779,2023-01-26,C129,Emily Reddy,Headphones,Accessories,2,59619,North,Debit Card
+O10780,2024-03-10,C290,Sneha Kapoor,Monitor,Accessories,2,12073,North,Credit Card
+O10781,2023-06-22,C359,Michael Kumar,Tablet,Accessories,3,21909,East,Debit Card
+O10782,2023-10-27,C304,David Nair,Laptop,Electronics,4,24964,West,Credit Card
+O10783,2023-11-22,C158,Deepak Rao,Monitor,Electronics,1,43340,North,Debit Card
+O10784,2024-02-14,C570,Ananya Johnson,Monitor,Accessories,1,49285,South,Credit Card
+O10785,2023-04-28,C363,Suresh Mehta,Mobile,Electronics,2,21162,North,Credit Card
+O10786,2023-08-13,C565,Olivia Mehta,Tablet,Electronics,2,18728,West,Debit Card
+O10787,2024-06-15,C111,Kavya Singh,Tablet,Electronics,2,61221,South,Cash
+O10788,2023-04-23,C218,Emily Agarwal,Keyboard,Accessories,3,49723,North,UPI
+O10789,2023-05-20,C514,Amelia Verma,Mouse,Electronics,4,7886,West,Cash
+O10790,2024-07-12,C561,Deepak Banerjee,Laptop,Electronics,1,7362,West,Credit Card
+O10791,2023-01-01,C389,James Kumar,Mouse,Accessories,5,40608,North,Debit Card
+O10792,2023-03-31,C437,Sneha Iyer,Mobile,Electronics,3,75523,West,Debit Card
+O10793,2023-11-16,C347,Michael Gupta,Laptop,Accessories,1,27701,East,Debit Card
+O10794,2024-07-03,C453,Aishwarya Patel,Keyboard,Accessories,4,69078,South,Debit Card
+O10795,2023-05-19,C226,Rohan Martin,Headphones,Accessories,3,50466,East,UPI
+O10796,2024-05-25,C174,Grace Kumar,Monitor,Electronics,1,55274,North,Net Banking
+O10797,2023-09-16,C460,Priya Nair,Laptop,Electronics,3,10886,East,Credit Card
+O10798,2023-01-10,C303,Robert Martin,Mouse,Accessories,1,77728,North,UPI
+O10799,2023-09-18,C148,Daniel Agarwal,Monitor,Accessories,1,15725,North,Cash
+O10800,2023-06-21,C178,Rohan Gupta,Mobile,Accessories,4,17193,West,Net Banking
+O10801,2023-01-13,C540,Rohan Reddy,Mouse,Accessories,5,72697,West,Net Banking
+O10802,2023-06-17,C578,Anil Singh,Headphones,Accessories,4,43521,North,Debit Card
+O10803,2024-08-18,C340,Rahul Kapoor,Mobile,Accessories,1,18761,South,UPI
+O10804,2023-11-17,C448,Robert Rao,Headphones,Electronics,3,27878,South,Cash
+O10805,2023-11-15,C253,Divya Ghosh,Headphones,Accessories,4,12437,South,Debit Card
+O10806,2023-11-25,C373,Charlotte Thomas,Monitor,Accessories,5,66830,East,Debit Card
+O10807,2024-07-03,C195,Emma Johnson,Mobile,Accessories,1,47866,North,Credit Card
+O10808,2024-02-23,C313,John Brown,Mobile,Electronics,4,72822,West,Net Banking
+O10809,2023-04-05,C393,William Banerjee,Laptop,Electronics,4,40660,East,Cash
+O10810,2024-08-03,C308,Pooja Rao,Mouse,Electronics,4,45813,East,Net Banking
+O10811,2023-11-14,C442,Rahul Singh,Mobile,Electronics,4,27532,West,UPI
+O10812,2023-08-24,C187,Neha Anderson,Laptop,Accessories,3,17858,North,Credit Card
+O10813,2023-11-30,C405,Ananya Jackson,Tablet,Electronics,5,62210,East,Debit Card
+O10814,2024-01-11,C363,Sophia Naidu,Tablet,Accessories,5,49321,North,Credit Card
+O10815,2024-04-03,C524,Anil Anderson,Tablet,Accessories,1,28865,North,Debit Card
+O10816,2023-05-17,C489,Emily Verma,Keyboard,Accessories,2,13689,North,Credit Card
+O10817,2024-08-10,C424,Charlotte Kapoor,Mobile,Accessories,3,77249,West,Debit Card
+O10818,2024-06-30,C527,Aarav Jackson,Keyboard,Accessories,1,7748,North,Net Banking
+O10819,2024-05-27,C476,Isabella Smith,Mouse,Accessories,1,4869,East,Net Banking
+O10820,2023-10-23,C419,Daniel Johnson,Mobile,Electronics,4,64263,West,Net Banking
+O10821,2023-11-16,C256,Amit Banerjee,Laptop,Electronics,2,8550,West,Net Banking
+O10822,2024-07-25,C255,Robert Anderson,Keyboard,Electronics,2,29105,East,Credit Card
+O10823,2023-12-15,C238,Ava Taylor,Keyboard,Electronics,3,50116,West,Debit Card
+O10824,2023-08-17,C220,Amelia Naidu,Mouse,Electronics,2,54979,East,Net Banking
+O10825,2023-09-27,C164,Karthik Gupta,Keyboard,Accessories,1,41383,South,Credit Card
+O10826,2023-10-18,C206,Joseph Thomas,Headphones,Electronics,2,33555,East,Debit Card
+O10827,2023-06-14,C246,William Brown,Laptop,Electronics,2,69231,West,Credit Card
+O10828,2023-01-05,C236,Anil Naidu,Tablet,Electronics,5,7950,East,Net Banking
+O10829,2024-01-14,C510,Amelia Johnson,Laptop,Accessories,1,3425,South,UPI
+O10830,2023-03-19,C261,Ava Menon,Headphones,Accessories,2,50772,North,Credit Card
+O10831,2024-02-14,C527,Pooja Thomas,Mouse,Accessories,2,5810,North,Net Banking
+O10832,2024-07-27,C551,Isabella Reddy,Mouse,Electronics,4,32317,North,Cash
+O10833,2023-05-12,C199,James Malhotra,Mobile,Electronics,2,45028,West,Debit Card
+O10834,2023-02-11,C437,James Ghosh,Laptop,Electronics,2,56279,South,Net Banking
+O10835,2023-03-30,C498,Joseph Harris,Mouse,Electronics,5,76810,East,Cash
+O10836,2024-02-06,C406,Isabella Gupta,Keyboard,Electronics,1,15957,East,Credit Card
+O10837,2023-10-23,C240,Thomas Sharma,Mouse,Accessories,3,42811,East,Credit Card
+O10838,2023-10-22,C182,Ava Gupta,Mouse,Electronics,1,4480,East,Cash
+O10839,2024-06-09,C276,Lakshmi Taylor,Mouse,Accessories,4,21386,West,Cash
+O10840,2024-02-26,C297,Sophia Anderson,Mouse,Electronics,1,77612,West,Debit Card
+O10841,2023-01-23,C211,Karthik Iyer,Tablet,Accessories,2,51377,South,Credit Card
+O10842,2024-07-28,C155,Sophia Malhotra,Tablet,Accessories,4,36681,East,Cash
+O10843,2023-05-23,C559,Amelia Harris,Mobile,Accessories,1,33762,North,UPI
+O10844,2023-05-25,C278,Amit Singh,Mouse,Accessories,4,1447,West,UPI
+O10845,2023-08-13,C520,Ananya Martin,Laptop,Electronics,3,522,South,Cash
+O10846,2024-05-17,C500,Sneha Reddy,Headphones,Electronics,1,1628,South,Debit Card
+O10847,2023-04-14,C285,Ananya Harris,Mobile,Electronics,2,32822,West,Credit Card
+O10848,2023-02-08,C570,Divya Singh,Laptop,Accessories,4,49429,North,UPI
+O10849,2023-07-17,C317,Karthik Patel,Mouse,Electronics,5,10308,North,Cash
+O10850,2024-08-01,C512,William Anderson,Monitor,Electronics,4,53382,East,Cash
+O10851,2024-01-26,C516,Divya Harris,Mouse,Electronics,5,22225,West,Net Banking
+O10852,2023-06-28,C415,Emma Naidu,Tablet,Electronics,2,73034,North,Cash
+O10853,2024-07-07,C574,Anil Ghosh,Headphones,Accessories,3,40450,West,Debit Card
+O10854,2024-03-23,C316,Lakshmi Kapoor,Keyboard,Accessories,5,21057,South,UPI
+O10855,2024-05-14,C219,Thomas Brown,Headphones,Electronics,3,22325,South,Net Banking
+O10856,2023-01-15,C538,Michael Singh,Keyboard,Electronics,4,9498,South,UPI
+O10857,2023-10-16,C493,John Johnson,Headphones,Electronics,2,36580,West,UPI
+O10858,2024-04-22,C274,Aarav Brown,Tablet,Accessories,5,58297,East,Debit Card
+O10859,2023-08-19,C122,Lakshmi Kumar,Keyboard,Accessories,4,16302,East,Cash
+O10860,2024-02-24,C312,Emily Jackson,Laptop,Accessories,1,11667,North,Debit Card
+O10861,2023-06-06,C504,David Kumar,Keyboard,Electronics,4,42907,West,Cash
+O10862,2024-07-03,C334,Suresh Nair,Mobile,Accessories,3,13838,East,Net Banking
+O10863,2024-03-16,C112,Joseph Kumar,Laptop,Accessories,2,76789,West,Debit Card
+O10864,2023-04-07,C200,Deepak Jackson,Mobile,Accessories,2,72020,East,Debit Card
+O10865,2024-02-15,C516,Neha Rao,Mouse,Accessories,4,19395,South,Credit Card
+O10866,2023-10-16,C123,Priya Thomas,Headphones,Accessories,1,48410,South,Debit Card
+O10867,2023-09-11,C463,Priya Sharma,Laptop,Electronics,3,66398,North,Credit Card
+O10868,2023-07-15,C110,Rahul Nair,Headphones,Electronics,4,3954,South,Cash
+O10869,2024-08-20,C372,Daniel Malhotra,Mouse,Electronics,4,61297,East,Cash
+O10870,2024-06-05,C551,Sophia Thomas,Monitor,Electronics,2,51137,North,Cash
+O10871,2024-05-31,C530,Divya Taylor,Headphones,Accessories,3,5849,North,Credit Card
+O10872,2023-04-28,C380,Isabella Gupta,Mouse,Electronics,1,40463,South,Cash
+O10873,2023-06-08,C193,Aishwarya Martin,Headphones,Electronics,2,76083,West,UPI
+O10874,2023-08-16,C300,Amelia Harris,Mouse,Electronics,4,8250,South,Debit Card
+O10875,2023-08-04,C120,Michael Harris,Mobile,Accessories,2,22963,South,Credit Card
+O10876,2023-01-15,C439,John Johnson,Mouse,Electronics,2,75435,North,Cash
+O10877,2023-06-06,C566,Kavya Mehta,Keyboard,Accessories,5,59292,South,UPI
+O10878,2023-09-18,C310,Ava Menon,Monitor,Accessories,2,14186,East,Debit Card
+O10879,2023-06-06,C239,Arjun Singh,Headphones,Accessories,2,64028,North,Debit Card
+O10880,2023-02-16,C392,Arjun Kumar,Mouse,Electronics,3,23287,South,Cash
+O10881,2023-11-20,C397,Grace Das,Mouse,Accessories,2,15276,West,UPI
+O10882,2023-05-10,C500,Anil Brown,Headphones,Electronics,1,57927,East,Credit Card
+O10883,2024-02-15,C200,Robert Sharma,Monitor,Electronics,4,61586,West,Cash
+O10884,2023-04-05,C403,Kavya Smith,Monitor,Electronics,3,63808,East,Debit Card
+O10885,2023-10-19,C458,John Thomas,Mouse,Accessories,2,16297,West,Debit Card
+O10886,2023-10-10,C127,Sophia Iyer,Laptop,Accessories,1,5802,South,Debit Card
+O10887,2023-03-10,C140,Sneha Nair,Mobile,Electronics,4,63672,East,Cash
+O10888,2023-01-11,C454,Sophia Nair,Monitor,Accessories,3,38559,North,Net Banking
+O10889,2023-09-11,C402,Amelia Naidu,Monitor,Accessories,1,1408,North,Net Banking
+O10890,2024-07-03,C595,Mia Johnson,Tablet,Accessories,2,60752,West,Net Banking
+O10891,2023-05-14,C245,Lakshmi Anderson,Keyboard,Electronics,5,13377,West,UPI
+O10892,2023-01-23,C355,Thomas Mehta,Monitor,Accessories,5,14739,West,Cash
+O10893,2023-12-12,C561,Rohan Reddy,Mobile,Accessories,3,27813,East,Debit Card
+O10894,2023-10-29,C326,Ananya Banerjee,Keyboard,Electronics,1,42603,North,UPI
+O10895,2023-12-29,C335,James Patel,Keyboard,Accessories,4,48908,South,Net Banking
+O10896,2024-01-31,C460,David Das,Headphones,Electronics,1,11034,East,Credit Card
+O10897,2023-08-06,C479,Arjun White,Headphones,Accessories,5,43560,West,UPI
+O10898,2023-05-21,C554,Vijay Kapoor,Headphones,Accessories,3,17689,North,UPI
+O10899,2023-07-29,C588,Grace Sharma,Headphones,Accessories,2,11467,West,Cash
+O10900,2024-04-04,C112,Amit Kapoor,Tablet,Accessories,1,66063,South,UPI
+O10901,2023-12-22,C309,Chris Naidu,Monitor,Accessories,5,9160,South,Cash
+O10902,2023-11-20,C328,Lakshmi Chatterjee,Headphones,Accessories,4,40323,North,Credit Card
+O10903,2023-05-13,C496,William Agarwal,Mouse,Electronics,3,56342,East,Debit Card
+O10904,2023-05-07,C199,Deepak Chatterjee,Laptop,Accessories,2,10116,South,Debit Card
+O10905,2023-04-16,C130,David Sharma,Headphones,Accessories,1,76476,South,Net Banking
+O10906,2024-01-13,C485,David Naidu,Monitor,Accessories,4,49238,South,Net Banking
+O10907,2023-02-20,C115,Vijay Harris,Headphones,Electronics,2,13607,South,Credit Card
+O10908,2023-01-29,C236,Daniel Martin,Tablet,Electronics,5,61904,West,Debit Card
+O10909,2024-04-06,C428,Suresh Singh,Mobile,Electronics,5,16454,West,Net Banking
+O10910,2023-10-23,C265,Kavya Banerjee,Mobile,Accessories,4,17443,East,UPI
+O10911,2023-10-24,C558,Rahul Sharma,Monitor,Accessories,5,41225,North,Cash
+O10912,2024-02-11,C409,Michael Malhotra,Mouse,Electronics,3,45934,North,Net Banking
+O10913,2024-02-09,C539,Emily Patel,Mobile,Electronics,4,10610,North,Credit Card
+O10914,2023-12-12,C569,Lakshmi Nair,Mobile,Electronics,5,16962,South,Debit Card
+O10915,2024-02-24,C580,Priya Iyer,Laptop,Accessories,1,79732,West,Credit Card
+O10916,2023-07-01,C199,Neha Malhotra,Monitor,Electronics,5,54581,West,Cash
+O10917,2023-01-01,C208,John Kapoor,Mouse,Accessories,3,53299,East,Cash
+O10918,2024-07-20,C442,James Nair,Monitor,Accessories,2,67067,North,Credit Card
+O10919,2024-01-06,C272,Pooja Gupta,Mobile,Accessories,2,51724,West,Net Banking
+O10920,2024-03-06,C336,Daniel Jackson,Mobile,Electronics,5,56563,East,Net Banking
+O10921,2023-11-05,C261,David Verma,Mobile,Accessories,2,55740,North,Debit Card
+O10922,2023-05-17,C492,Robert Taylor,Keyboard,Electronics,5,18368,South,Debit Card
+O10923,2023-07-21,C315,Kavya Banerjee,Tablet,Electronics,3,76473,West,UPI
+O10924,2024-03-11,C363,Priya Brown,Headphones,Electronics,2,22722,West,UPI
+O10925,2023-11-09,C362,David Sharma,Tablet,Electronics,1,64424,North,Debit Card
+O10926,2023-04-27,C391,Kavya Naidu,Monitor,Accessories,5,79013,South,UPI
+O10927,2024-07-28,C373,Grace Jackson,Laptop,Accessories,2,55149,South,Credit Card
+O10928,2023-09-01,C102,Thomas Naidu,Headphones,Accessories,3,10723,West,Net Banking
+O10929,2024-06-20,C127,Vijay Brown,Laptop,Accessories,3,48666,North,UPI
+O10930,2023-03-16,C425,Lakshmi Malhotra,Mouse,Electronics,1,39869,East,UPI
+O10931,2024-01-21,C591,David Sharma,Keyboard,Electronics,3,69892,West,Credit Card
+O10932,2023-07-29,C527,Divya Gupta,Monitor,Electronics,3,60026,South,Cash
+O10933,2024-04-19,C248,Amit Iyer,Keyboard,Electronics,2,13161,East,Debit Card
+O10934,2024-02-22,C127,Pooja Rao,Monitor,Accessories,5,16091,North,Credit Card
+O10935,2023-12-13,C587,William Verma,Laptop,Electronics,4,72218,South,Cash
+O10936,2024-06-12,C409,Karthik Sharma,Laptop,Accessories,3,55735,East,Credit Card
+O10937,2023-06-28,C537,Vijay Naidu,Laptop,Electronics,3,8470,West,Net Banking
+O10938,2023-07-01,C164,Neha Menon,Monitor,Electronics,4,48422,South,Credit Card
+O10939,2023-01-25,C455,James Patel,Mobile,Electronics,3,31255,North,Credit Card
+O10940,2023-06-29,C120,Michael Brown,Laptop,Electronics,2,19916,South,Net Banking
+O10941,2024-05-15,C351,Neha Johnson,Keyboard,Accessories,2,14172,West,Debit Card
+O10942,2023-06-10,C334,Anil Johnson,Mouse,Accessories,4,47496,North,Cash
+O10943,2023-06-26,C326,Isabella Malhotra,Headphones,Accessories,3,74595,West,UPI
+O10944,2023-10-12,C112,Grace Das,Monitor,Accessories,3,564,East,Debit Card
+O10945,2023-03-04,C412,Emily Das,Keyboard,Electronics,5,69335,South,Credit Card
+O10946,2023-06-05,C148,Arjun Agarwal,Tablet,Electronics,3,70885,West,UPI
+O10947,2024-04-13,C217,Deepak Thomas,Mouse,Accessories,2,6139,East,Net Banking
+O10948,2023-02-18,C153,Divya Harris,Tablet,Accessories,1,11555,North,Debit Card
+O10949,2023-03-25,C237,Thomas Harris,Headphones,Electronics,1,59720,North,Cash
+O10950,2023-12-27,C152,John Martin,Mobile,Electronics,1,29927,East,Debit Card
+O10951,2023-05-28,C143,Emma Singh,Laptop,Accessories,1,65166,East,Debit Card
+O10952,2023-12-08,C402,James Malhotra,Monitor,Accessories,3,64774,North,UPI
+O10953,2024-04-20,C152,Aarav Kumar,Keyboard,Accessories,3,11366,West,Net Banking
+O10954,2023-03-04,C173,Vijay Jackson,Laptop,Electronics,5,4389,East,Net Banking
+O10955,2023-12-26,C145,Robert Nair,Keyboard,Accessories,3,48726,West,Debit Card
+O10956,2024-07-14,C112,Pooja Reddy,Monitor,Accessories,1,31835,North,Net Banking
+O10957,2023-11-23,C264,Aarav Sharma,Tablet,Accessories,4,51047,West,UPI
+O10958,2023-05-21,C201,Joseph White,Laptop,Accessories,4,26662,West,UPI
+O10959,2023-08-03,C379,Isabella Johnson,Headphones,Accessories,2,25187,East,Cash
+O10960,2024-03-10,C357,Vijay Singh,Mobile,Electronics,2,11495,West,Net Banking
+O10961,2023-11-14,C569,David Reddy,Headphones,Accessories,3,56988,West,Cash
+O10962,2023-02-01,C436,Lakshmi Verma,Mobile,Electronics,4,3131,West,Credit Card
+O10963,2023-10-12,C455,Deepak White,Mouse,Accessories,1,35454,North,UPI
+O10964,2023-11-01,C497,Rahul Verma,Keyboard,Accessories,1,6467,North,Debit Card
+O10965,2024-03-04,C237,Deepak Reddy,Laptop,Accessories,1,64971,South,UPI
+O10966,2024-04-21,C262,Ananya Agarwal,Laptop,Electronics,3,37616,North,Credit Card
+O10967,2023-10-13,C508,Sophia Reddy,Mouse,Electronics,3,34727,North,Debit Card
+O10968,2023-05-24,C486,Neha Harris,Mobile,Electronics,5,2442,South,Net Banking
+O10969,2024-02-28,C210,Vijay Mehta,Tablet,Accessories,1,48164,South,Net Banking
+O10970,2023-01-19,C201,Suresh Agarwal,Monitor,Accessories,1,28569,East,UPI
+O10971,2023-01-18,C116,Sophia Jackson,Headphones,Electronics,3,14907,East,Debit Card
+O10972,2024-08-12,C367,Aarav Kumar,Mouse,Electronics,3,59701,North,Debit Card
+O10973,2024-01-06,C281,Robert Mehta,Keyboard,Accessories,5,54848,West,Cash
+O10974,2023-06-24,C471,Rohan Nair,Mouse,Electronics,5,18378,East,Credit Card
+O10975,2023-07-13,C123,Daniel Kapoor,Headphones,Accessories,2,79129,East,Net Banking
+O10976,2024-05-16,C128,Thomas Agarwal,Headphones,Electronics,4,55920,North,UPI
+O10977,2023-04-23,C270,Emma Martin,Keyboard,Electronics,1,43668,West,Debit Card
+O10978,2023-04-24,C508,Emma Iyer,Keyboard,Electronics,1,55362,South,Net Banking
+O10979,2023-08-10,C327,Rahul Singh,Laptop,Accessories,5,28504,South,UPI
+O10980,2023-09-21,C477,John Reddy,Headphones,Accessories,5,20971,North,Net Banking
+O10981,2023-02-24,C287,Arjun Kapoor,Monitor,Electronics,2,60667,North,UPI
+O10982,2024-04-02,C445,Isabella Kumar,Monitor,Accessories,4,65808,West,Net Banking
+O10983,2023-06-11,C329,Pooja Banerjee,Mobile,Accessories,2,15068,North,Cash
+O10984,2024-01-15,C420,Isabella Nair,Mouse,Accessories,4,9966,North,Credit Card
+O10985,2023-03-28,C439,Charlotte Ghosh,Keyboard,Accessories,1,57824,North,Net Banking
+O10986,2023-02-24,C218,Suresh Harris,Laptop,Electronics,2,15967,West,Credit Card
+O10987,2024-04-20,C255,Sophia Ghosh,Monitor,Accessories,5,76455,North,Net Banking
+O10988,2023-06-27,C371,Sophia Malhotra,Tablet,Accessories,2,53448,East,Debit Card
+O10989,2024-01-26,C274,Karthik Taylor,Laptop,Electronics,2,17176,West,Cash
+O10990,2023-12-15,C564,Pooja Reddy,Laptop,Accessories,1,32014,East,Cash
+O10991,2023-01-08,C203,Priya Naidu,Monitor,Accessories,5,23150,West,Credit Card
+O10992,2023-11-09,C191,Anil Singh,Tablet,Accessories,5,78201,East,Debit Card
+O10993,2024-03-18,C285,Emily Jackson,Mobile,Electronics,3,11183,West,UPI
+O10994,2023-11-24,C559,John Singh,Monitor,Electronics,3,60319,South,Cash
+O10995,2023-02-23,C382,Emily Gupta,Tablet,Accessories,3,5360,North,Debit Card
+O10996,2023-08-27,C280,Robert White,Laptop,Accessories,1,4229,North,Debit Card
+O10997,2023-08-17,C269,Emily Johnson,Tablet,Electronics,2,31851,West,Credit Card
+O10998,2024-08-01,C286,Olivia Kumar,Laptop,Electronics,5,63244,East,Debit Card
+O10999,2023-02-20,C274,Amit Martin,Mouse,Electronics,5,24846,South,Debit Card
+O11000,2023-09-21,C321,Pooja Agarwal,Monitor,Accessories,2,74655,East,UPI
+O11001,2024-02-22,C332,Isabella Harris,Keyboard,Accessories,5,77200,North,Credit Card
+O11002,2023-04-06,C261,John Sharma,Monitor,Electronics,2,7455,North,Credit Card
+O11003,2023-03-29,C520,Vijay Jackson,Mouse,Accessories,1,66142,East,Debit Card
+O11004,2023-03-19,C233,Sophia Iyer,Headphones,Accessories,1,70790,West,UPI
+O11005,2023-10-15,C490,Aishwarya Mehta,Headphones,Accessories,1,44793,West,Net Banking
+O11006,2023-04-30,C579,Emily Singh,Headphones,Accessories,2,61836,East,Cash
+O11007,2024-05-05,C323,Sneha Harris,Monitor,Accessories,2,22162,North,Credit Card
+O11008,2024-03-27,C252,Rohan Kapoor,Mobile,Accessories,4,6908,East,UPI
+O11009,2024-05-14,C132,Deepak Mehta,Monitor,Accessories,5,40903,North,UPI
+O11010,2023-06-14,C154,David Iyer,Mouse,Electronics,5,1725,East,Debit Card
+O11011,2023-07-01,C541,Karthik Brown,Mouse,Electronics,4,12696,West,Cash
+O11012,2024-04-13,C106,James Chatterjee,Keyboard,Electronics,4,70286,South,Credit Card
+O11013,2023-01-07,C343,Pooja Kumar,Tablet,Electronics,1,15872,North,Net Banking
+O11014,2023-11-26,C412,Priya Jackson,Monitor,Electronics,4,17779,South,Debit Card
+O11015,2023-05-31,C225,Charlotte Nair,Monitor,Electronics,2,54740,West,Credit Card
+O11016,2023-03-26,C111,Rohan Patel,Laptop,Electronics,3,38687,East,Credit Card
+O11017,2023-05-27,C115,James Das,Mouse,Electronics,2,48981,West,UPI
+O11018,2024-01-16,C307,Suresh Ghosh,Laptop,Electronics,4,28975,South,Cash
+O11019,2024-07-01,C142,Charlotte Nair,Laptop,Accessories,5,45052,West,Net Banking
+O11020,2023-10-12,C472,Chris Naidu,Monitor,Accessories,2,68469,West,Cash
+O11021,2023-03-23,C583,Arjun Verma,Mobile,Electronics,5,77034,East,UPI
+O11022,2024-05-28,C560,Pooja Malhotra,Tablet,Accessories,2,7358,South,Net Banking
+O11023,2024-06-06,C234,Suresh Ghosh,Tablet,Accessories,5,74986,South,Net Banking
+O11024,2024-01-21,C327,William Naidu,Mouse,Electronics,2,74974,South,Debit Card
+O11025,2024-04-15,C210,Vijay Malhotra,Keyboard,Electronics,5,25668,North,Net Banking
+O11026,2023-04-29,C406,Michael Verma,Mouse,Electronics,3,32599,West,Credit Card
+O11027,2024-01-31,C556,Daniel Taylor,Mobile,Accessories,1,71680,South,Cash
+O11028,2024-06-15,C259,Pooja Singh,Mobile,Accessories,2,61955,West,Cash
+O11029,2023-09-18,C430,Deepak Iyer,Tablet,Electronics,3,54740,East,Debit Card
+O11030,2023-09-13,C363,Amit Malhotra,Headphones,Accessories,1,75296,East,Net Banking
+O11031,2023-08-14,C324,Divya Anderson,Laptop,Accessories,2,55092,North,UPI
+O11032,2023-02-22,C570,Olivia Patel,Laptop,Accessories,3,47958,North,Credit Card
+O11033,2024-05-14,C316,Arjun Iyer,Tablet,Electronics,3,58546,East,Debit Card
+O11034,2024-05-20,C555,Arjun Reddy,Mouse,Accessories,3,16988,South,Net Banking
+O11035,2023-12-30,C144,Amit Malhotra,Mobile,Accessories,4,59341,East,UPI
+O11036,2023-10-07,C313,John Das,Mouse,Accessories,5,895,West,Net Banking
+O11037,2024-08-15,C158,Deepak Ghosh,Keyboard,Accessories,1,53169,North,Debit Card
+O11038,2023-06-07,C231,Thomas White,Headphones,Accessories,5,11345,North,UPI
+O11039,2023-02-28,C203,Olivia Nair,Tablet,Accessories,5,36559,East,UPI
+O11040,2023-05-08,C294,James Rao,Laptop,Accessories,5,18894,South,UPI
+O11041,2023-04-25,C512,Divya Kumar,Monitor,Electronics,3,46406,South,UPI
+O11042,2023-07-28,C588,Priya Chatterjee,Mouse,Electronics,5,59832,West,Net Banking
+O11043,2024-06-09,C256,Sophia Anderson,Mobile,Accessories,4,37805,North,UPI
+O11044,2024-06-04,C197,Pooja Banerjee,Monitor,Electronics,2,43128,East,Net Banking
+O11045,2024-07-05,C325,Suresh Patel,Keyboard,Accessories,3,21852,East,UPI
+O11046,2023-08-25,C511,David Das,Tablet,Accessories,1,52493,North,UPI
+O11047,2023-10-08,C304,Deepak Anderson,Mouse,Accessories,2,39886,East,Debit Card
+O11048,2023-12-25,C178,Deepak Naidu,Laptop,Electronics,2,57124,North,Net Banking
+O11049,2023-07-20,C223,Amelia White,Mouse,Accessories,2,57565,South,Net Banking
+O11050,2023-10-05,C570,Amit Sharma,Headphones,Accessories,5,9039,South,Cash
+O11051,2023-08-23,C527,Robert Johnson,Monitor,Electronics,5,1763,East,Debit Card
+O11052,2024-05-08,C317,Michael Sharma,Headphones,Electronics,3,13805,South,Net Banking
+O11053,2023-01-04,C103,Amit White,Keyboard,Accessories,5,54317,South,Debit Card
+O11054,2024-03-17,C189,Kavya White,Laptop,Electronics,5,24898,West,Debit Card
+O11055,2023-01-29,C203,Olivia Iyer,Monitor,Electronics,5,76301,North,Debit Card
+O11056,2023-04-19,C492,Charlotte Anderson,Keyboard,Accessories,3,49607,North,Credit Card
+O11057,2023-03-16,C218,Meena Mehta,Headphones,Accessories,3,32652,East,Net Banking
+O11058,2023-05-26,C232,Rahul Gupta,Headphones,Accessories,4,31124,North,Debit Card
+O11059,2023-05-08,C411,Lakshmi Mehta,Monitor,Electronics,4,56632,West,Credit Card
+O11060,2023-02-11,C195,Robert Gupta,Laptop,Electronics,4,53479,East,Credit Card
+O11061,2023-12-22,C567,Sneha Gupta,Headphones,Electronics,4,58513,East,UPI
+O11062,2023-02-10,C533,Deepak Sharma,Tablet,Accessories,2,64297,North,UPI
+O11063,2023-02-03,C430,Vijay White,Keyboard,Electronics,2,52298,South,Net Banking
+O11064,2023-01-17,C242,Rohan Patel,Monitor,Electronics,4,17150,South,UPI
+O11065,2023-06-02,C387,James Agarwal,Mobile,Accessories,4,26514,South,Net Banking
+O11066,2024-01-13,C127,Pooja Verma,Mobile,Accessories,1,76921,South,Credit Card
+O11067,2024-08-10,C377,Kavya Chatterjee,Laptop,Accessories,2,7934,West,Credit Card
+O11068,2024-08-21,C332,Suresh Mehta,Tablet,Electronics,1,30528,East,Net Banking
+O11069,2023-12-08,C116,Meena Smith,Headphones,Accessories,1,67058,South,UPI
+O11070,2023-01-27,C158,Amit Ghosh,Mobile,Electronics,5,24831,West,UPI
+O11071,2023-10-14,C189,Mia Singh,Laptop,Electronics,3,68073,East,Net Banking
+O11072,2023-06-17,C591,Chris Naidu,Keyboard,Accessories,2,74792,North,Cash
+O11073,2023-09-25,C298,Anil Naidu,Tablet,Accessories,4,46826,North,UPI
+O11074,2024-03-30,C461,Lakshmi Singh,Tablet,Accessories,4,4623,West,Debit Card
+O11075,2024-02-05,C540,Anil Martin,Mouse,Accessories,3,17103,East,UPI
+O11076,2024-04-20,C125,Lakshmi Anderson,Laptop,Accessories,2,66441,South,Cash
+O11077,2024-07-11,C124,Vijay Kumar,Laptop,Electronics,4,43097,East,Credit Card
+O11078,2024-07-29,C493,Suresh Agarwal,Mouse,Electronics,4,63738,South,Credit Card
+O11079,2023-05-10,C400,Sophia Rao,Headphones,Electronics,5,43219,West,Credit Card
+O11080,2023-12-29,C438,Vijay Banerjee,Laptop,Accessories,1,42251,South,UPI
+O11081,2023-10-19,C366,Rohan Mehta,Mouse,Electronics,4,18193,West,Credit Card
+O11082,2024-01-06,C560,Thomas Jackson,Headphones,Accessories,2,38197,East,Cash
+O11083,2023-01-29,C280,Emma Taylor,Headphones,Accessories,3,30492,East,Cash
+O11084,2023-05-29,C555,Vijay Anderson,Monitor,Electronics,5,64325,South,UPI
+O11085,2023-10-23,C459,Rohan Brown,Tablet,Electronics,2,10022,East,Debit Card
+O11086,2023-01-11,C167,Emma Iyer,Keyboard,Accessories,5,45906,South,UPI
+O11087,2024-05-26,C594,William Reddy,Tablet,Electronics,1,12621,East,Credit Card
+O11088,2023-04-23,C450,Arjun Ghosh,Tablet,Accessories,4,14719,North,UPI
+O11089,2023-07-06,C511,Aishwarya Brown,Monitor,Electronics,2,2117,South,Cash
+O11090,2023-08-15,C558,Daniel Reddy,Headphones,Electronics,3,43516,West,UPI
+O11091,2023-11-06,C590,Sophia Anderson,Headphones,Electronics,1,51172,North,UPI
+O11092,2023-04-08,C420,Chris Kapoor,Laptop,Electronics,1,24776,West,Debit Card
+O11093,2023-02-24,C148,Sophia Singh,Monitor,Electronics,5,72740,East,Cash
+O11094,2024-02-10,C274,Ananya Smith,Laptop,Accessories,1,56235,North,Net Banking
+O11095,2023-03-10,C151,Anil Ghosh,Monitor,Electronics,2,18459,East,Net Banking
+O11096,2023-11-08,C201,Mia Jackson,Laptop,Electronics,5,29022,South,Cash
+O11097,2023-10-16,C315,Aishwarya Das,Mobile,Electronics,1,56587,West,Net Banking
+O11098,2024-07-01,C537,Neha Reddy,Mouse,Accessories,3,10453,East,Credit Card
+O11099,2023-05-28,C287,Thomas Harris,Tablet,Accessories,2,27067,West,Net Banking
+O11100,2024-04-11,C156,Karthik Das,Tablet,Accessories,3,61023,West,Credit Card
+O11101,2023-09-01,C146,Anil Banerjee,Keyboard,Accessories,3,63208,East,Cash
+O11102,2024-05-05,C258,Meena Taylor,Mouse,Accessories,5,23060,South,Net Banking
+O11103,2024-05-21,C588,Deepak Mehta,Headphones,Electronics,4,58890,West,Net Banking
+O11104,2023-12-31,C273,Deepak Smith,Keyboard,Electronics,5,68649,East,Credit Card
+O11105,2024-04-26,C341,Anil Johnson,Mobile,Electronics,2,37160,South,Credit Card
+O11106,2023-07-20,C381,Aarav Anderson,Keyboard,Accessories,2,45604,East,UPI
+O11107,2023-06-03,C340,Emily Anderson,Tablet,Accessories,5,58305,South,Debit Card
+O11108,2024-03-25,C469,Arjun Naidu,Headphones,Electronics,4,24996,West,Net Banking
+O11109,2024-05-15,C104,Isabella Naidu,Mobile,Accessories,5,4015,North,Debit Card
+O11110,2023-03-14,C183,Daniel Johnson,Tablet,Accessories,2,4954,East,Debit Card
+O11111,2023-10-23,C407,Meena Thomas,Mouse,Accessories,4,23373,West,Net Banking
+O11112,2023-01-17,C460,Karthik Johnson,Laptop,Electronics,2,74420,East,Credit Card
+O11113,2023-08-05,C558,Divya Kumar,Monitor,Electronics,4,14227,East,UPI
+O11114,2023-03-02,C347,Priya Taylor,Mobile,Accessories,4,69570,South,Cash
+O11115,2023-02-11,C153,Rahul White,Headphones,Accessories,5,50479,East,Net Banking
+O11116,2023-01-25,C260,Grace Martin,Keyboard,Accessories,5,25965,South,Net Banking
+O11117,2023-02-08,C533,Aishwarya Singh,Mouse,Accessories,5,54400,West,Cash
+O11118,2023-05-11,C521,William Brown,Keyboard,Electronics,4,60299,East,Debit Card
+O11119,2024-05-12,C510,Priya Verma,Mobile,Accessories,4,21830,West,UPI
+O11120,2023-08-17,C325,Aarav Johnson,Mouse,Electronics,2,8802,North,Debit Card
+O11121,2023-04-18,C114,William Reddy,Headphones,Electronics,3,78943,West,Cash
+O11122,2023-06-21,C323,David Harris,Mobile,Electronics,5,73217,East,Cash
+O11123,2024-03-10,C160,Sneha Chatterjee,Headphones,Accessories,2,13375,North,UPI
+O11124,2024-04-22,C221,Michael Jackson,Keyboard,Electronics,2,27719,South,Cash
+O11125,2023-04-12,C376,Emily Thomas,Tablet,Electronics,1,36682,North,Cash
+O11126,2024-06-07,C145,Michael Banerjee,Mouse,Accessories,5,42769,East,UPI
+O11127,2023-10-02,C552,Anil Gupta,Laptop,Accessories,2,6957,East,Net Banking
+O11128,2023-02-13,C489,Grace Naidu,Tablet,Accessories,1,7249,West,Debit Card
+O11129,2023-01-17,C393,Deepak Reddy,Laptop,Electronics,5,33564,South,Net Banking
+O11130,2023-11-26,C161,Emily Thomas,Keyboard,Accessories,4,10321,East,Net Banking
+O11131,2024-07-22,C185,Lakshmi Harris,Mouse,Electronics,1,79155,East,Debit Card
+O11132,2024-05-11,C545,Emily Naidu,Tablet,Electronics,4,8164,South,Net Banking
+O11133,2023-01-12,C309,Meena Mehta,Tablet,Accessories,3,29781,South,UPI
+O11134,2023-11-14,C177,Meena Das,Mobile,Electronics,3,32321,West,Debit Card
+O11135,2024-08-14,C301,Isabella Harris,Monitor,Electronics,3,25147,North,Credit Card
+O11136,2023-08-04,C401,Joseph Patel,Keyboard,Electronics,3,70418,South,Net Banking
+O11137,2023-12-05,C496,Chris Gupta,Headphones,Electronics,2,75444,East,Cash
+O11138,2023-03-22,C322,Ava Naidu,Keyboard,Accessories,3,28103,South,Debit Card
+O11139,2024-04-29,C321,Deepak Smith,Headphones,Electronics,2,46958,East,Credit Card
+O11140,2024-01-09,C102,Lakshmi Jackson,Mouse,Accessories,2,71105,West,Cash
+O11141,2023-07-19,C577,Vijay Johnson,Headphones,Electronics,5,20123,North,Credit Card
+O11142,2024-06-20,C105,Isabella Malhotra,Laptop,Electronics,2,44940,West,Net Banking
+O11143,2024-04-10,C192,Divya Malhotra,Headphones,Accessories,2,8204,South,Cash
+O11144,2023-03-30,C107,Pooja Reddy,Headphones,Electronics,3,27960,East,Net Banking
+O11145,2023-09-25,C527,Kavya Kapoor,Mobile,Electronics,2,74011,South,Cash
+O11146,2024-07-24,C592,Daniel Iyer,Tablet,Electronics,4,7065,South,Debit Card
+O11147,2024-05-03,C334,William Banerjee,Keyboard,Electronics,3,5370,South,UPI
+O11148,2024-06-21,C207,Kavya Patel,Keyboard,Electronics,1,19409,South,UPI
+O11149,2023-02-16,C260,Divya Reddy,Mouse,Electronics,3,9617,North,Credit Card
+O11150,2023-10-15,C308,Chris Johnson,Mouse,Accessories,2,67974,East,Cash
+O11151,2023-01-16,C339,Suresh White,Headphones,Accessories,4,44822,South,Net Banking
+O11152,2024-02-05,C430,Emily Kapoor,Monitor,Accessories,3,20628,East,Debit Card
+O11153,2023-03-27,C432,James Banerjee,Keyboard,Electronics,4,69501,North,Debit Card
+O11154,2023-09-07,C149,Vijay Taylor,Mouse,Electronics,1,940,East,Debit Card
+O11155,2024-01-26,C110,John Sharma,Headphones,Electronics,1,61455,East,UPI
+O11156,2023-12-01,C450,James Verma,Mouse,Accessories,5,50113,North,Net Banking
+O11157,2024-06-02,C255,Emma Mehta,Laptop,Electronics,5,71449,South,Debit Card
+O11158,2023-05-17,C591,Lakshmi Reddy,Laptop,Accessories,3,12163,East,Debit Card
+O11159,2024-05-12,C169,Rohan Banerjee,Mouse,Electronics,5,20047,West,Credit Card
+O11160,2024-04-21,C268,Pooja Banerjee,Laptop,Electronics,4,505,East,Cash
+O11161,2024-08-16,C371,Vijay Iyer,Mouse,Electronics,5,7538,South,Cash
+O11162,2023-08-11,C167,Amelia Nair,Headphones,Accessories,4,6914,West,Cash
+O11163,2024-01-07,C454,Olivia Martin,Mobile,Electronics,5,70006,South,Credit Card
+O11164,2024-02-06,C351,Robert Ghosh,Monitor,Accessories,5,77086,East,UPI
+O11165,2024-03-18,C147,Rahul Brown,Headphones,Electronics,5,3106,North,Credit Card
+O11166,2024-05-04,C283,Joseph Jackson,Mobile,Electronics,2,16982,South,Debit Card
+O11167,2023-09-30,C419,Michael Ghosh,Mobile,Accessories,2,72373,South,Net Banking
+O11168,2024-06-09,C286,Grace Smith,Keyboard,Electronics,5,34448,North,Debit Card
+O11169,2023-06-08,C189,Meena Naidu,Headphones,Electronics,4,21375,East,Debit Card
+O11170,2023-06-01,C545,Meena White,Headphones,Electronics,3,13557,South,Net Banking
+O11171,2023-07-07,C431,Rahul White,Mouse,Electronics,1,32900,East,Cash
+O11172,2023-04-08,C238,Emma Singh,Mobile,Accessories,2,71958,East,Credit Card
+O11173,2023-05-11,C456,Ava Anderson,Mobile,Accessories,5,69107,East,UPI
+O11174,2023-06-20,C188,Thomas Gupta,Mobile,Electronics,1,28003,North,Debit Card
+O11175,2023-07-02,C373,David Taylor,Mouse,Electronics,2,24265,East,Debit Card
+O11176,2023-12-30,C118,James Johnson,Keyboard,Accessories,3,47112,East,UPI
+O11177,2023-02-08,C570,Pooja Iyer,Headphones,Electronics,4,9928,West,Credit Card
+O11178,2024-06-10,C410,Suresh Brown,Mobile,Accessories,5,31919,West,Debit Card
+O11179,2024-05-11,C457,Charlotte Patel,Laptop,Electronics,3,65695,West,UPI
+O11180,2024-05-30,C473,Divya Patel,Headphones,Accessories,2,74195,South,Debit Card
+O11181,2023-12-15,C565,William Malhotra,Mouse,Accessories,5,39642,South,Cash
+O11182,2024-02-01,C253,Olivia Jackson,Keyboard,Accessories,1,72040,West,Cash
+O11183,2023-06-10,C489,Anil Anderson,Laptop,Accessories,4,38789,North,Debit Card
+O11184,2023-01-16,C359,Emily Brown,Mouse,Electronics,2,77448,North,Debit Card
+O11185,2024-05-07,C207,James Menon,Tablet,Electronics,4,59451,West,Cash
+O11186,2024-03-01,C470,Kavya Gupta,Headphones,Accessories,5,12255,South,Debit Card
+O11187,2023-04-18,C384,David Martin,Tablet,Accessories,3,4390,South,Credit Card
+O11188,2024-03-25,C158,Anil Singh,Mouse,Accessories,4,17675,North,Credit Card
+O11189,2023-11-07,C224,Aishwarya Agarwal,Mouse,Accessories,1,75227,East,Net Banking
+O11190,2023-06-19,C453,Neha Kapoor,Mouse,Electronics,2,66187,North,Credit Card
+O11191,2024-06-29,C372,Karthik Chatterjee,Mobile,Accessories,1,24788,East,Debit Card
+O11192,2024-02-18,C206,Amelia Jackson,Keyboard,Accessories,4,47129,South,Debit Card
+O11193,2023-09-08,C398,Rahul Naidu,Mobile,Accessories,3,48300,South,UPI
+O11194,2023-05-21,C344,Amit Singh,Keyboard,Accessories,3,37867,West,Credit Card
+O11195,2023-10-01,C435,Emma Thomas,Monitor,Accessories,1,78310,South,Cash
+O11196,2024-02-20,C549,Ananya Johnson,Mobile,Accessories,5,78254,East,Cash
+O11197,2023-02-08,C517,Aarav Agarwal,Tablet,Accessories,5,69013,North,Net Banking
+O11198,2023-01-29,C346,Emily Menon,Keyboard,Electronics,3,29522,West,UPI
+O11199,2024-04-21,C107,Michael Malhotra,Mobile,Accessories,1,69829,East,Cash
+O11200,2023-11-14,C240,Daniel Menon,Headphones,Accessories,1,59914,North,Net Banking
+O11201,2023-09-02,C461,Priya Rao,Mouse,Accessories,1,2159,North,Credit Card
+O11202,2023-09-29,C107,Aishwarya Thomas,Keyboard,Electronics,4,58441,North,UPI
+O11203,2024-03-15,C577,Deepak Taylor,Keyboard,Electronics,5,38430,South,UPI
+O11204,2023-08-27,C451,Lakshmi Smith,Mobile,Electronics,5,43973,North,Debit Card
+O11205,2024-01-12,C583,Joseph Kapoor,Monitor,Accessories,4,56098,South,Credit Card
+O11206,2023-09-23,C594,Mia Singh,Mobile,Accessories,2,16540,North,UPI
+O11207,2023-12-25,C193,Sneha Rao,Tablet,Accessories,4,70306,North,Net Banking
+O11208,2023-12-06,C420,Robert Jackson,Tablet,Electronics,1,13786,South,Cash
+O11209,2024-01-24,C526,William Naidu,Keyboard,Accessories,4,69639,South,Credit Card
+O11210,2024-07-30,C138,Pooja Smith,Keyboard,Electronics,1,56416,East,Credit Card
+O11211,2023-01-03,C180,Emma Rao,Mobile,Electronics,3,18100,North,UPI
+O11212,2024-03-04,C286,Aarav Anderson,Tablet,Electronics,1,2791,South,UPI
+O11213,2023-05-22,C183,Ava Jackson,Tablet,Electronics,5,13623,East,UPI
+O11214,2024-01-11,C187,Meena Banerjee,Monitor,Electronics,4,4311,East,Net Banking
+O11215,2023-11-20,C341,David White,Headphones,Accessories,1,79383,South,Debit Card
+O11216,2023-05-26,C441,Mia Martin,Monitor,Accessories,2,31776,North,UPI
+O11217,2023-10-20,C192,Suresh Rao,Laptop,Electronics,3,54645,East,Debit Card
+O11218,2024-03-07,C185,John Taylor,Mouse,Accessories,2,47119,North,Debit Card
+O11219,2024-08-07,C143,John Naidu,Monitor,Accessories,2,71178,North,Credit Card
+O11220,2024-02-03,C236,Suresh Gupta,Mobile,Electronics,2,27214,East,Cash
+O11221,2023-12-10,C520,Priya Iyer,Headphones,Electronics,3,56185,South,Cash
+O11222,2023-05-20,C173,Olivia Gupta,Mobile,Accessories,3,12694,North,Net Banking
+O11223,2023-07-06,C135,John Nair,Mouse,Accessories,3,73562,West,Net Banking
+O11224,2023-03-02,C200,Anil Kumar,Laptop,Accessories,3,64537,South,Cash
+O11225,2024-01-15,C575,Aishwarya Malhotra,Headphones,Accessories,2,19862,East,Cash
+O11226,2024-03-15,C255,Rahul Reddy,Keyboard,Electronics,5,54999,West,Credit Card
+O11227,2023-11-15,C525,William Naidu,Tablet,Accessories,5,46781,North,Credit Card
+O11228,2023-10-29,C354,Rahul White,Monitor,Electronics,3,63313,South,Cash
+O11229,2023-12-10,C270,Karthik Agarwal,Mobile,Electronics,4,45352,West,UPI
+O11230,2023-01-11,C568,Ananya Mehta,Laptop,Accessories,1,48336,South,UPI
+O11231,2023-03-03,C315,Amit Jackson,Tablet,Accessories,4,5095,North,Credit Card
+O11232,2023-08-14,C269,Mia White,Monitor,Accessories,4,15902,South,Debit Card
+O11233,2023-06-02,C351,Mia Das,Tablet,Electronics,4,65783,West,Cash
+O11234,2024-07-17,C459,David White,Monitor,Electronics,5,43223,South,Net Banking
+O11235,2024-07-24,C421,Joseph Chatterjee,Keyboard,Electronics,1,51822,East,UPI
+O11236,2024-08-06,C154,Deepak Singh,Headphones,Electronics,4,47264,East,Debit Card
+O11237,2024-07-28,C555,Emily Das,Tablet,Accessories,3,25411,West,UPI
+O11238,2023-11-06,C531,Mia Banerjee,Tablet,Electronics,5,19905,South,Debit Card
+O11239,2023-08-31,C190,Sophia Ghosh,Tablet,Electronics,3,58622,West,Cash
+O11240,2024-05-07,C377,Chris Harris,Headphones,Accessories,3,3947,South,Cash
+O11241,2024-01-01,C200,Thomas Das,Laptop,Electronics,4,53643,North,Cash
+O11242,2023-11-26,C254,Ava Anderson,Monitor,Electronics,3,63406,East,Credit Card
+O11243,2023-04-17,C476,Kavya Das,Keyboard,Accessories,1,11162,North,Debit Card
+O11244,2023-08-14,C448,Rahul Taylor,Tablet,Electronics,3,63501,South,Net Banking
+O11245,2023-08-06,C550,Thomas Martin,Mouse,Electronics,4,58782,North,Net Banking
+O11246,2024-05-20,C463,Ananya Menon,Headphones,Electronics,3,5399,West,Cash
+O11247,2023-09-16,C240,John Kumar,Laptop,Electronics,5,29082,West,Net Banking
+O11248,2024-05-31,C272,Chris Chatterjee,Monitor,Accessories,5,67971,South,UPI
+O11249,2023-02-23,C109,Anil Taylor,Headphones,Electronics,5,42713,East,Debit Card
+O11250,2023-02-16,C327,Aarav Agarwal,Keyboard,Accessories,2,76371,West,Debit Card
+O11251,2024-06-04,C364,Rohan Sharma,Keyboard,Electronics,5,74581,East,Debit Card
+O11252,2023-04-09,C537,William Harris,Monitor,Accessories,5,38330,South,UPI
+O11253,2023-01-20,C347,Isabella Harris,Tablet,Accessories,2,7566,East,Credit Card
+O11254,2024-07-26,C346,Meena Jackson,Keyboard,Accessories,5,11212,South,UPI
+O11255,2024-05-04,C254,Mia Banerjee,Laptop,Electronics,4,65865,North,Debit Card
+O11256,2024-02-23,C133,Charlotte Brown,Headphones,Electronics,5,31306,South,Debit Card
+O11257,2023-03-03,C598,Chris Iyer,Laptop,Electronics,5,12710,North,Debit Card
+O11258,2023-05-25,C228,Amit Thomas,Tablet,Accessories,2,37472,South,Net Banking
+O11259,2023-08-04,C259,Chris Chatterjee,Laptop,Electronics,4,34636,West,Credit Card
+O11260,2023-01-03,C188,Suresh Brown,Laptop,Electronics,3,44797,West,UPI
+O11261,2023-06-09,C192,Suresh Naidu,Mobile,Electronics,1,16445,East,Debit Card
+O11262,2023-04-30,C426,Robert Singh,Laptop,Electronics,4,42977,South,Cash
+O11263,2023-03-30,C340,Rahul Taylor,Monitor,Accessories,3,79680,South,Credit Card
+O11264,2023-11-25,C422,Neha Nair,Headphones,Accessories,4,70953,South,Cash
+O11265,2024-08-02,C567,Emma Singh,Mobile,Electronics,3,77913,East,Credit Card
+O11266,2023-12-23,C503,James Banerjee,Headphones,Electronics,3,13724,West,Debit Card
+O11267,2023-09-24,C216,Vijay Verma,Headphones,Electronics,4,3552,South,Credit Card
+O11268,2023-11-19,C193,Pooja Thomas,Tablet,Accessories,2,27772,East,Credit Card
+O11269,2024-06-24,C262,Emily Das,Tablet,Electronics,4,41650,South,Debit Card
+O11270,2023-07-14,C198,Vijay Chatterjee,Mobile,Accessories,4,17816,North,Cash
+O11271,2023-11-28,C212,Ava Verma,Keyboard,Accessories,3,53889,South,Cash
+O11272,2023-06-19,C458,Emily Thomas,Mouse,Electronics,1,63832,North,Net Banking
+O11273,2024-06-04,C190,Olivia Rao,Tablet,Electronics,3,7740,East,Cash
+O11274,2024-04-07,C445,Ava Taylor,Mouse,Electronics,5,69274,East,Cash
+O11275,2023-02-09,C305,Daniel Patel,Tablet,Accessories,4,43675,West,Credit Card
+O11276,2024-06-20,C116,Amit Jackson,Tablet,Accessories,4,1065,South,Net Banking
+O11277,2023-09-18,C373,Daniel Naidu,Headphones,Electronics,2,71594,East,Debit Card
+O11278,2024-01-30,C272,Lakshmi Smith,Mobile,Accessories,3,16875,West,Debit Card
+O11279,2023-08-14,C215,Sneha Malhotra,Headphones,Electronics,2,26210,South,UPI
+O11280,2023-05-04,C448,Deepak Agarwal,Monitor,Electronics,4,50395,East,Net Banking
+O11281,2023-02-07,C567,Amelia Brown,Headphones,Accessories,3,77139,North,Credit Card
+O11282,2023-11-24,C280,Sneha Kapoor,Mouse,Accessories,3,15674,East,UPI
+O11283,2023-09-08,C190,Divya Naidu,Mouse,Accessories,5,28097,North,UPI
+O11284,2023-06-25,C181,Deepak Johnson,Monitor,Accessories,5,74789,West,Debit Card
+O11285,2024-03-29,C423,Mia Naidu,Laptop,Electronics,1,38897,West,Cash
+O11286,2023-02-06,C548,Emma Malhotra,Laptop,Electronics,5,72354,South,Credit Card
+O11287,2023-11-12,C213,Ava Malhotra,Monitor,Electronics,3,33569,South,Net Banking
+O11288,2024-08-15,C356,Vijay Patel,Monitor,Accessories,5,40774,South,UPI
+O11289,2023-04-24,C157,Pooja Singh,Headphones,Electronics,1,74737,West,Credit Card
+O11290,2023-02-09,C253,Rohan Iyer,Monitor,Accessories,4,72998,North,Debit Card
+O11291,2023-10-28,C464,Emily Jackson,Mobile,Accessories,5,38697,South,UPI
+O11292,2023-08-12,C503,Meena Malhotra,Laptop,Accessories,3,49134,South,UPI
+O11293,2023-11-14,C215,David Patel,Laptop,Electronics,4,30541,West,Debit Card
+O11294,2023-12-15,C442,Ava Taylor,Keyboard,Accessories,3,7748,North,Debit Card
+O11295,2023-04-25,C365,David Menon,Monitor,Accessories,4,2703,East,Debit Card
+O11296,2023-11-19,C414,Emma Agarwal,Tablet,Accessories,3,52486,South,Credit Card
+O11297,2024-07-21,C302,Sneha Harris,Tablet,Accessories,5,25870,East,Credit Card
+O11298,2023-02-09,C140,Ananya Harris,Monitor,Accessories,5,35747,East,Credit Card
+O11299,2023-02-09,C204,Lakshmi Kumar,Mobile,Accessories,1,76422,South,Cash
+O11300,2023-10-16,C488,Mia Nair,Tablet,Accessories,4,934,West,UPI
+O11301,2023-09-19,C477,Mia Martin,Keyboard,Accessories,1,63482,South,Credit Card
+O11302,2023-08-04,C292,Aishwarya Patel,Mouse,Accessories,2,65680,North,Cash
+O11303,2023-05-27,C500,David Brown,Monitor,Accessories,5,34974,North,UPI
+O11304,2023-12-02,C377,Pooja Taylor,Mobile,Accessories,4,25144,South,Credit Card
+O11305,2023-06-17,C453,Neha Ghosh,Mobile,Accessories,1,38993,East,Debit Card
+O11306,2023-04-02,C336,Sneha Naidu,Headphones,Electronics,1,4459,North,Net Banking
+O11307,2023-12-19,C524,Grace Sharma,Mobile,Electronics,2,47789,North,Credit Card
+O11308,2024-07-24,C320,Grace Harris,Tablet,Accessories,1,11643,South,Net Banking
+O11309,2024-07-24,C167,Daniel Reddy,Mouse,Accessories,3,40093,South,Credit Card
+O11310,2023-12-29,C296,Deepak Naidu,Tablet,Accessories,5,39615,West,Debit Card
+O11311,2024-07-10,C355,Arjun Martin,Monitor,Electronics,1,23040,South,Net Banking
+O11312,2023-12-11,C238,John Anderson,Mouse,Electronics,1,35981,South,Cash
+O11313,2023-06-19,C411,Ananya Harris,Monitor,Electronics,2,77597,North,Debit Card
+O11314,2023-12-22,C534,Pooja Smith,Mobile,Accessories,3,23078,North,Net Banking
+O11315,2023-07-10,C248,Emma Kapoor,Keyboard,Accessories,1,13287,North,Net Banking
+O11316,2024-02-26,C198,Divya Sharma,Laptop,Accessories,5,72548,East,Debit Card
+O11317,2023-01-07,C175,Kavya Martin,Mouse,Accessories,5,53379,North,Debit Card
+O11318,2023-05-13,C381,Robert Anderson,Headphones,Electronics,1,11096,North,Debit Card
+O11319,2024-07-10,C470,Deepak Kapoor,Laptop,Accessories,3,61169,South,UPI
+O11320,2023-01-31,C502,Sneha Brown,Mobile,Electronics,5,20430,West,Cash
+O11321,2024-06-18,C208,Isabella Agarwal,Mobile,Electronics,5,48450,North,Credit Card
+O11322,2024-03-01,C287,Neha Naidu,Laptop,Accessories,3,19187,West,Net Banking
+O11323,2024-01-29,C298,Aarav Jackson,Headphones,Electronics,3,53333,North,Credit Card
+O11324,2023-12-29,C402,Thomas Gupta,Mouse,Electronics,1,36489,North,Debit Card
+O11325,2024-03-12,C426,John Verma,Mouse,Electronics,4,30683,West,Cash
+O11326,2024-07-04,C253,Emily Kapoor,Laptop,Electronics,2,21258,South,Cash
+O11327,2023-03-23,C139,Amit Menon,Monitor,Accessories,4,1582,North,UPI
+O11328,2023-12-22,C232,Pooja Kapoor,Tablet,Accessories,4,46391,West,Debit Card
+O11329,2023-09-15,C504,Arjun Das,Keyboard,Electronics,5,46310,North,Net Banking
+O11330,2024-08-11,C561,Amelia Menon,Monitor,Accessories,3,47401,East,UPI
+O11331,2024-06-07,C231,Amit Gupta,Mouse,Electronics,5,71562,East,Debit Card
+O11332,2023-10-22,C378,Meena Nair,Tablet,Accessories,2,22063,East,UPI
+O11333,2023-08-12,C461,Lakshmi Nair,Keyboard,Accessories,1,72508,East,Credit Card
+O11334,2024-06-08,C183,Deepak Verma,Keyboard,Accessories,2,3275,South,Debit Card
+O11335,2023-02-15,C498,Rahul Kapoor,Keyboard,Accessories,5,16328,East,Net Banking
+O11336,2023-04-23,C341,Grace Johnson,Mobile,Accessories,5,18474,West,Net Banking
+O11337,2023-08-21,C215,Deepak Gupta,Keyboard,Electronics,5,22888,North,Debit Card
+O11338,2023-01-17,C208,Amit Rao,Headphones,Accessories,5,19115,West,UPI
+O11339,2023-12-26,C320,Daniel Taylor,Laptop,Electronics,4,38386,East,Cash
+O11340,2023-08-11,C491,Arjun Smith,Mouse,Electronics,1,23338,South,Debit Card
+O11341,2024-03-23,C140,Daniel Das,Headphones,Accessories,4,41228,East,Net Banking
+O11342,2023-12-31,C467,Joseph Gupta,Laptop,Electronics,5,78500,East,Credit Card
+O11343,2023-11-22,C246,Deepak Gupta,Monitor,Accessories,3,53298,South,Net Banking
+O11344,2024-04-11,C211,Arjun Nair,Monitor,Electronics,4,73276,South,Cash
+O11345,2024-02-18,C202,Emma Brown,Laptop,Electronics,5,70978,South,Net Banking
+O11346,2024-03-30,C145,Vijay Verma,Headphones,Accessories,5,20122,South,Cash
+O11347,2024-08-08,C511,Charlotte Mehta,Laptop,Accessories,1,14036,South,Debit Card
+O11348,2023-08-21,C593,Olivia Nair,Keyboard,Accessories,2,67636,South,Net Banking
+O11349,2023-08-12,C574,Emily Agarwal,Mobile,Accessories,4,6200,North,UPI
+O11350,2024-02-16,C423,Emily Nair,Mouse,Electronics,4,39339,East,UPI
+O11351,2024-07-25,C477,Mia Martin,Monitor,Accessories,4,10748,East,Net Banking
+O11352,2023-12-01,C370,Chris Kumar,Mouse,Electronics,5,45791,South,Net Banking
+O11353,2023-08-10,C582,Joseph Kapoor,Mobile,Electronics,1,17677,West,Credit Card
+O11354,2023-02-06,C520,Suresh Johnson,Keyboard,Electronics,5,19983,South,Net Banking
+O11355,2023-10-05,C484,Rahul Sharma,Keyboard,Electronics,5,44315,North,Credit Card
+O11356,2023-07-15,C294,Anil Singh,Monitor,Electronics,3,39033,West,Credit Card
+O11357,2024-04-28,C466,Meena Jackson,Monitor,Electronics,1,526,North,Credit Card
+O11358,2023-08-30,C379,Sneha Brown,Keyboard,Accessories,4,61111,West,Credit Card
+O11359,2023-11-20,C382,Anil Reddy,Tablet,Electronics,2,25160,West,Debit Card
+O11360,2023-07-11,C139,Mia Reddy,Mouse,Electronics,4,55603,South,UPI
+O11361,2023-01-17,C546,Amelia Smith,Mobile,Electronics,5,52753,North,Credit Card
+O11362,2024-06-07,C288,Pooja Naidu,Mouse,Accessories,1,42582,West,UPI
+O11363,2024-02-05,C263,Karthik Johnson,Mobile,Accessories,1,16758,North,Credit Card
+O11364,2023-01-22,C581,Lakshmi Anderson,Tablet,Electronics,1,15889,South,UPI
+O11365,2024-04-18,C576,Olivia Menon,Headphones,Accessories,3,28185,South,Net Banking
+O11366,2023-04-30,C123,Amelia Johnson,Mobile,Electronics,4,59720,South,Net Banking
+O11367,2023-07-29,C123,Mia Banerjee,Mouse,Accessories,3,27695,South,UPI
+O11368,2023-11-02,C589,Deepak Jackson,Laptop,Electronics,2,22297,East,Credit Card
+O11369,2023-09-27,C103,Anil Chatterjee,Keyboard,Accessories,5,71810,West,Debit Card
+O11370,2023-10-12,C422,Karthik Nair,Keyboard,Accessories,3,66832,East,UPI
+O11371,2023-08-15,C389,Charlotte Nair,Tablet,Accessories,3,63407,South,Cash
+O11372,2024-01-16,C540,Karthik Reddy,Mobile,Electronics,5,7688,West,Debit Card
+O11373,2024-04-04,C532,Chris Singh,Headphones,Electronics,1,24196,West,Cash
+O11374,2023-01-07,C570,Rahul Singh,Mobile,Electronics,5,2524,North,UPI
+O11375,2023-01-29,C280,Anil Verma,Keyboard,Accessories,4,73702,South,Credit Card
+O11376,2023-02-02,C347,Chris Banerjee,Monitor,Accessories,5,36485,East,Cash
+O11377,2023-03-20,C215,James Ghosh,Laptop,Electronics,1,7084,North,UPI
+O11378,2024-04-03,C378,Sneha Reddy,Tablet,Accessories,5,27544,West,Debit Card
+O11379,2024-07-23,C464,Daniel Verma,Monitor,Electronics,3,5785,East,Credit Card
+O11380,2024-06-21,C168,Divya Verma,Mouse,Electronics,2,63615,South,Cash
+O11381,2024-04-26,C450,Daniel Kumar,Headphones,Electronics,3,7870,East,UPI
+O11382,2024-03-05,C353,Daniel Harris,Monitor,Electronics,2,18403,East,Credit Card
+O11383,2023-10-12,C280,Isabella Gupta,Mouse,Accessories,5,32999,East,Credit Card
+O11384,2024-05-30,C417,William Brown,Monitor,Accessories,4,23495,North,Net Banking
+O11385,2023-04-09,C268,Rahul Brown,Headphones,Accessories,5,35700,West,Credit Card
+O11386,2024-02-01,C412,Amelia Banerjee,Monitor,Electronics,1,70902,East,UPI
+O11387,2024-05-03,C348,Daniel Singh,Tablet,Accessories,5,14066,West,Debit Card
+O11388,2023-02-08,C287,Isabella Nair,Keyboard,Electronics,2,38322,North,Net Banking
+O11389,2023-09-28,C153,Rohan Rao,Mobile,Electronics,3,51722,South,UPI
+O11390,2023-06-06,C425,Joseph Singh,Monitor,Electronics,4,51168,South,UPI
+O11391,2023-03-16,C456,Sneha Singh,Tablet,Electronics,5,64353,East,UPI
+O11392,2023-05-10,C412,Thomas Taylor,Mobile,Electronics,5,55143,North,Cash
+O11393,2023-03-25,C237,Joseph Johnson,Mouse,Electronics,3,22833,South,Cash
+O11394,2023-01-22,C267,Isabella Verma,Mobile,Accessories,4,16458,North,Debit Card
+O11395,2024-04-03,C490,William Thomas,Mouse,Accessories,5,52942,North,UPI
+O11396,2024-06-22,C202,Isabella Verma,Monitor,Accessories,5,21454,East,Cash
+O11397,2024-01-17,C521,Thomas Brown,Tablet,Accessories,2,75674,East,Cash
+O11398,2024-03-15,C184,Chris Menon,Keyboard,Electronics,2,10175,North,Cash
+O11399,2023-01-21,C416,Grace Brown,Monitor,Electronics,1,32161,North,Debit Card
+O11400,2023-10-30,C311,Vijay Anderson,Mouse,Accessories,3,64789,East,Debit Card
+O11401,2023-03-25,C102,Mia Menon,Headphones,Accessories,4,17684,North,UPI
+O11402,2024-03-28,C483,Isabella Harris,Mobile,Accessories,5,48463,East,Net Banking
+O11403,2024-01-22,C278,Lakshmi Johnson,Monitor,Accessories,5,26322,West,UPI
+O11404,2024-05-21,C441,David Malhotra,Mouse,Accessories,1,62803,North,Cash
+O11405,2023-09-14,C402,Charlotte Patel,Mobile,Accessories,5,76965,East,Cash
+O11406,2024-07-23,C551,Olivia Chatterjee,Mouse,Accessories,3,5767,North,Credit Card
+O11407,2024-06-10,C575,Aishwarya White,Tablet,Accessories,1,53147,East,UPI
+O11408,2023-06-11,C431,Vijay Naidu,Laptop,Electronics,3,63314,North,Cash
+O11409,2023-06-12,C137,Aarav Harris,Monitor,Electronics,1,36525,South,Cash
+O11410,2024-06-07,C598,William Menon,Keyboard,Electronics,5,78105,South,Net Banking
+O11411,2023-09-28,C519,James Menon,Monitor,Electronics,1,1481,North,Credit Card
+O11412,2024-05-06,C338,Robert Nair,Mobile,Accessories,2,43936,South,UPI
+O11413,2023-07-27,C268,Robert Verma,Tablet,Electronics,4,18972,North,Debit Card
+O11414,2024-06-22,C552,Anil Sharma,Mouse,Accessories,5,19836,North,UPI
+O11415,2024-08-06,C496,Divya Iyer,Headphones,Electronics,4,26087,West,UPI
+O11416,2023-03-01,C442,Grace Kumar,Keyboard,Accessories,5,77692,West,Net Banking
+O11417,2024-03-05,C413,Deepak Mehta,Tablet,Accessories,4,53513,South,UPI
+O11418,2023-11-05,C405,Aishwarya Thomas,Monitor,Electronics,2,10165,West,Net Banking
+O11419,2024-06-03,C129,Aishwarya Singh,Headphones,Electronics,4,27597,West,Net Banking
+O11420,2024-08-13,C289,Meena Chatterjee,Tablet,Accessories,1,52974,North,Cash
+O11421,2023-01-27,C456,Rohan Reddy,Laptop,Accessories,4,72473,East,Debit Card
+O11422,2024-07-15,C124,Neha Menon,Keyboard,Accessories,5,25685,North,Net Banking
+O11423,2023-07-18,C211,Meena Nair,Mobile,Electronics,3,76411,West,Credit Card
+O11424,2024-01-22,C510,Vijay Sharma,Tablet,Electronics,4,30984,North,Credit Card
+O11425,2023-12-15,C534,Priya Smith,Tablet,Accessories,4,46110,South,Debit Card
+O11426,2024-06-19,C305,Kavya Verma,Laptop,Electronics,4,51307,East,Net Banking
+O11427,2024-01-13,C284,Lakshmi Anderson,Monitor,Accessories,5,51407,West,Debit Card
+O11428,2024-07-11,C481,Kavya Reddy,Mouse,Electronics,4,57889,West,Cash
+O11429,2024-06-10,C595,Charlotte Harris,Mouse,Electronics,5,26335,North,Credit Card
+O11430,2023-06-02,C478,Joseph Nair,Keyboard,Electronics,5,54290,North,UPI
+O11431,2023-07-25,C146,Grace Malhotra,Keyboard,Electronics,3,77460,North,Credit Card
+O11432,2024-03-30,C473,Amelia Naidu,Mobile,Electronics,1,10143,North,Net Banking
+O11433,2023-09-30,C327,Ananya Johnson,Tablet,Accessories,5,76346,West,Debit Card
+O11434,2023-08-24,C138,Grace Agarwal,Headphones,Accessories,2,19451,North,Credit Card
+O11435,2024-06-04,C115,Sophia Naidu,Tablet,Electronics,4,15733,West,UPI
+O11436,2024-05-15,C121,William Reddy,Mouse,Accessories,2,13700,North,UPI
+O11437,2023-04-27,C312,Rohan Verma,Mobile,Accessories,4,52775,East,Debit Card
+O11438,2024-01-21,C409,Michael Taylor,Tablet,Electronics,3,76568,East,Debit Card
+O11439,2023-12-10,C248,Deepak Martin,Laptop,Accessories,5,21791,North,Credit Card
+O11440,2024-08-06,C555,Aishwarya Kapoor,Mouse,Electronics,1,42948,North,Net Banking
+O11441,2024-01-30,C340,Karthik Brown,Tablet,Accessories,5,31080,South,Cash
+O11442,2023-03-05,C371,Ava Singh,Tablet,Accessories,4,21846,East,UPI
+O11443,2023-03-13,C158,David Menon,Mouse,Accessories,1,11119,West,Debit Card
+O11444,2023-10-01,C386,Charlotte Jackson,Headphones,Accessories,5,2266,East,Cash
+O11445,2023-11-16,C525,Olivia Nair,Mouse,Accessories,1,4049,West,Cash
+O11446,2023-12-04,C301,Sophia Smith,Laptop,Accessories,4,19193,North,Cash
+O11447,2024-01-01,C131,Ananya Mehta,Laptop,Accessories,3,62519,East,Net Banking
+O11448,2024-05-09,C542,Vijay Kumar,Tablet,Electronics,3,48828,East,Debit Card
+O11449,2023-06-15,C261,Daniel Banerjee,Keyboard,Electronics,5,78201,South,UPI
+O11450,2024-06-27,C354,Michael Brown,Headphones,Electronics,2,25801,South,Debit Card
+O11451,2023-01-11,C353,Chris Jackson,Tablet,Electronics,4,45263,East,Credit Card
+O11452,2023-10-28,C108,Amit Sharma,Mouse,Accessories,5,21265,East,UPI
+O11453,2023-04-12,C564,Aarav Iyer,Tablet,Accessories,5,45287,East,Debit Card
+O11454,2024-02-29,C238,Lakshmi Iyer,Mobile,Accessories,3,7925,West,UPI
+O11455,2024-01-27,C579,Isabella Thomas,Mobile,Electronics,1,13357,North,Credit Card
+O11456,2023-08-02,C109,Rohan Banerjee,Keyboard,Electronics,4,53271,South,UPI
+O11457,2023-03-29,C313,Karthik Chatterjee,Headphones,Electronics,1,22944,North,Cash
+O11458,2024-07-06,C372,Ava Johnson,Monitor,Accessories,4,41957,South,Net Banking
+O11459,2024-02-05,C423,Daniel Martin,Mobile,Electronics,2,1204,South,Credit Card
+O11460,2024-08-10,C147,John Malhotra,Monitor,Accessories,3,5952,South,UPI
+O11461,2023-02-15,C535,William Verma,Laptop,Electronics,2,39362,East,Credit Card
+O11462,2024-04-07,C210,Charlotte Martin,Mobile,Accessories,5,61971,South,Cash
+O11463,2024-08-14,C252,Emily Brown,Mobile,Electronics,3,69717,North,Net Banking
+O11464,2023-11-06,C222,Priya Thomas,Headphones,Accessories,5,18800,South,Credit Card
+O11465,2023-03-27,C504,Daniel Taylor,Keyboard,Electronics,2,10066,North,Cash
+O11466,2023-04-02,C456,Priya Chatterjee,Monitor,Electronics,4,8001,South,Cash
+O11467,2023-08-30,C201,Ava Das,Mouse,Accessories,5,2345,South,Cash
+O11468,2023-01-02,C340,Aishwarya Kumar,Mobile,Accessories,1,39681,East,UPI
+O11469,2023-08-13,C420,Arjun Smith,Mobile,Electronics,4,57763,North,Debit Card
+O11470,2024-08-11,C290,John Taylor,Headphones,Accessories,4,79266,South,Credit Card
+O11471,2023-04-26,C316,Meena Banerjee,Headphones,Electronics,2,63538,South,Debit Card
+O11472,2023-04-13,C150,Sneha Smith,Keyboard,Accessories,2,34904,North,Cash
+O11473,2023-07-13,C391,William Verma,Monitor,Electronics,3,23064,South,Debit Card
+O11474,2023-06-15,C180,Daniel Ghosh,Laptop,Accessories,3,57935,West,Cash
+O11475,2023-03-31,C588,Pooja Verma,Mouse,Electronics,1,18727,East,Cash
+O11476,2023-05-02,C482,Joseph White,Keyboard,Electronics,4,47975,North,Net Banking
+O11477,2023-05-23,C187,Karthik Smith,Laptop,Electronics,1,17715,East,Net Banking
+O11478,2023-04-16,C293,Sneha Rao,Tablet,Accessories,1,71574,West,Debit Card
+O11479,2024-03-03,C203,Emily Taylor,Mobile,Electronics,2,22199,West,Credit Card
+O11480,2023-11-01,C370,Ananya Agarwal,Monitor,Accessories,1,12954,West,Debit Card
+O11481,2023-11-13,C195,Sophia Reddy,Keyboard,Accessories,1,48717,North,Credit Card
+O11482,2023-01-09,C522,Ananya Rao,Mobile,Accessories,5,22211,West,Debit Card
+O11483,2023-03-14,C478,Robert Harris,Monitor,Electronics,3,15559,North,UPI
+O11484,2023-12-25,C297,Pooja Chatterjee,Monitor,Accessories,3,48898,North,UPI
+O11485,2023-08-11,C100,Aarav Brown,Monitor,Accessories,4,1786,South,Credit Card
+O11486,2024-02-20,C594,Isabella Martin,Mobile,Accessories,3,34797,North,Net Banking
+O11487,2024-07-06,C506,James Banerjee,Keyboard,Electronics,4,26985,West,Credit Card
+O11488,2024-01-05,C477,James Chatterjee,Mouse,Accessories,5,60467,North,Debit Card
+O11489,2023-09-21,C266,Olivia Reddy,Headphones,Accessories,3,55083,North,Cash
+O11490,2023-11-14,C225,Charlotte Harris,Mobile,Accessories,5,52130,East,UPI
+O11491,2023-03-25,C412,James Chatterjee,Monitor,Accessories,3,27586,West,Cash
+O11492,2023-11-14,C180,Suresh Anderson,Keyboard,Electronics,3,16984,North,UPI
+O11493,2023-04-21,C517,Ananya Anderson,Mouse,Electronics,5,69123,South,Debit Card
+O11494,2023-09-08,C350,Ananya Johnson,Tablet,Accessories,1,59763,North,UPI
+O11495,2024-01-18,C268,Lakshmi White,Laptop,Accessories,1,19175,North,Credit Card
+O11496,2023-01-07,C576,Aarav Verma,Monitor,Accessories,1,61164,East,Cash
+O11497,2024-04-03,C172,Chris White,Tablet,Accessories,1,25180,West,Cash
+O11498,2023-03-25,C240,Deepak Singh,Headphones,Electronics,3,17577,West,Debit Card
+O11499,2023-07-27,C169,Robert White,Mouse,Electronics,2,38674,South,Cash
+O11500,2024-01-25,C361,Amelia Kapoor,Mouse,Electronics,5,77468,South,Debit Card
+O11501,2023-11-10,C439,Suresh Ghosh,Monitor,Electronics,2,3991,South,Net Banking
+O11502,2023-01-22,C407,John Martin,Mouse,Accessories,2,46626,North,Credit Card
+O11503,2024-02-14,C344,Thomas Malhotra,Tablet,Accessories,4,3892,North,UPI
+O11504,2024-05-29,C102,Priya Kumar,Monitor,Electronics,1,62757,South,UPI
+O11505,2023-05-07,C436,Emily Rao,Mobile,Electronics,3,68304,West,UPI
+O11506,2023-01-14,C162,Arjun Smith,Keyboard,Accessories,1,38900,West,Net Banking
+O11507,2023-01-12,C148,Karthik Naidu,Tablet,Accessories,1,37051,South,Credit Card
+O11508,2023-03-28,C175,Kavya Brown,Keyboard,Accessories,2,28588,East,Cash
+O11509,2024-06-07,C467,Priya White,Mobile,Accessories,4,25965,West,Cash
+O11510,2024-06-20,C274,Thomas Chatterjee,Mobile,Accessories,1,48655,West,Credit Card
+O11511,2023-10-28,C208,Chris Ghosh,Keyboard,Electronics,5,6469,South,Credit Card
+O11512,2023-08-31,C282,Amit Banerjee,Tablet,Electronics,5,9481,West,UPI
+O11513,2023-05-02,C291,Sophia Kapoor,Keyboard,Accessories,1,21532,North,Cash
+O11514,2023-05-27,C164,James Das,Keyboard,Accessories,2,54591,North,Credit Card
+O11515,2024-07-20,C436,Ava Patel,Laptop,Electronics,2,24908,West,Cash
+O11516,2023-12-22,C550,Isabella Mehta,Tablet,Accessories,3,24741,North,Credit Card
+O11517,2023-11-05,C573,Deepak Nair,Laptop,Electronics,4,48440,East,Debit Card
+O11518,2023-10-15,C370,James Thomas,Monitor,Electronics,2,51605,West,UPI
+O11519,2023-11-03,C199,James Sharma,Mouse,Electronics,3,61550,South,Credit Card
+O11520,2024-08-16,C131,Amelia Thomas,Keyboard,Electronics,5,4157,North,Net Banking
+O11521,2024-07-02,C451,Pooja Nair,Monitor,Accessories,5,21730,East,Credit Card
+O11522,2023-12-18,C227,Neha Reddy,Tablet,Accessories,5,19180,East,Debit Card
+O11523,2023-11-08,C551,John Johnson,Keyboard,Electronics,1,42840,North,Net Banking
+O11524,2023-02-28,C501,Emma Thomas,Mouse,Accessories,4,36450,East,Net Banking
+O11525,2023-02-04,C468,Amit Harris,Monitor,Accessories,3,79015,West,Credit Card
+O11526,2024-03-20,C438,Emma Naidu,Headphones,Accessories,4,8367,East,Debit Card
+O11527,2023-04-03,C142,Karthik Kapoor,Mobile,Accessories,1,79042,North,Net Banking
+O11528,2023-07-26,C471,Daniel Menon,Keyboard,Electronics,3,4829,East,UPI
+O11529,2023-12-19,C518,Ananya Kapoor,Mouse,Accessories,3,36365,North,UPI
+O11530,2023-11-28,C587,Charlotte Verma,Mobile,Electronics,2,67440,North,Cash
+O11531,2023-06-08,C177,Vijay Smith,Laptop,Electronics,4,38369,East,Cash
+O11532,2023-01-24,C413,Isabella Brown,Monitor,Accessories,4,67405,North,Debit Card
+O11533,2024-02-08,C388,Aishwarya Martin,Laptop,Electronics,2,66752,North,Net Banking
+O11534,2024-05-30,C369,Priya Johnson,Mouse,Accessories,5,79886,South,UPI
+O11535,2023-12-30,C261,Arjun Harris,Keyboard,Accessories,1,2211,West,UPI
+O11536,2024-01-17,C288,Pooja Thomas,Mobile,Electronics,4,26301,North,Debit Card
+O11537,2024-06-15,C346,Sneha Menon,Mobile,Accessories,2,53770,West,Net Banking
+O11538,2023-06-01,C487,Mia Das,Monitor,Electronics,3,72122,South,Debit Card
+O11539,2024-07-15,C315,Charlotte Kumar,Keyboard,Electronics,2,56035,South,Credit Card
+O11540,2024-02-24,C414,Karthik Ghosh,Headphones,Accessories,5,77259,South,UPI
+O11541,2023-09-07,C512,Isabella Patel,Headphones,Accessories,1,16720,South,Debit Card
+O11542,2023-04-27,C438,Emma Harris,Monitor,Accessories,5,13892,West,Debit Card
+O11543,2024-05-26,C489,Anil White,Keyboard,Electronics,3,2746,East,Credit Card
+O11544,2024-07-31,C476,Divya Sharma,Monitor,Accessories,3,20510,East,Cash
+O11545,2023-12-01,C580,Daniel Jackson,Keyboard,Electronics,3,68858,West,UPI
+O11546,2024-02-22,C532,Amit Naidu,Mouse,Electronics,3,17734,North,Debit Card
+O11547,2023-10-22,C267,Suresh Singh,Mouse,Accessories,2,49951,West,UPI
+O11548,2024-01-06,C438,Isabella Smith,Laptop,Accessories,3,75705,North,Cash
+O11549,2023-07-05,C292,Grace Martin,Monitor,Accessories,3,22284,North,Debit Card
+O11550,2023-09-03,C552,Emily Sharma,Keyboard,Electronics,2,30172,East,Credit Card
+O11551,2023-09-25,C382,Aishwarya Nair,Headphones,Accessories,3,1582,South,UPI
+O11552,2023-08-25,C435,David Harris,Keyboard,Electronics,5,11648,East,Credit Card
+O11553,2024-06-13,C489,Deepak Johnson,Mouse,Accessories,5,27994,East,Cash
+O11554,2024-07-05,C587,Ava Rao,Keyboard,Accessories,4,75593,West,Cash
+O11555,2023-01-21,C112,Divya Thomas,Monitor,Electronics,5,52452,West,UPI
+O11556,2024-06-03,C339,Pooja Brown,Laptop,Electronics,1,37219,North,Cash
+O11557,2023-04-10,C419,William Taylor,Laptop,Accessories,1,49237,West,Net Banking
+O11558,2024-04-22,C545,Sophia Mehta,Laptop,Accessories,1,59953,North,UPI
+O11559,2024-08-21,C582,Amit Thomas,Laptop,Accessories,2,40036,North,Net Banking
+O11560,2023-10-25,C246,Michael Reddy,Mouse,Accessories,5,51104,South,Cash
+O11561,2024-06-09,C303,Divya Mehta,Tablet,Accessories,1,51333,South,UPI
+O11562,2023-11-30,C179,Karthik Smith,Monitor,Electronics,4,14539,East,Net Banking
+O11563,2023-01-02,C478,Karthik Agarwal,Mobile,Electronics,2,68339,South,Cash
+O11564,2024-01-10,C142,Charlotte Brown,Monitor,Electronics,4,48431,North,Debit Card
+O11565,2023-10-20,C557,Aishwarya Iyer,Tablet,Electronics,5,40425,West,Debit Card
+O11566,2024-07-06,C188,Pooja Mehta,Laptop,Accessories,3,51503,South,Credit Card
+O11567,2023-11-14,C247,Lakshmi Jackson,Tablet,Electronics,4,49397,South,Debit Card
+O11568,2024-05-16,C194,Sophia Smith,Headphones,Electronics,3,42787,South,Net Banking
+O11569,2024-01-16,C551,Aarav Brown,Headphones,Electronics,2,33512,South,Debit Card
+O11570,2023-01-14,C527,Thomas Anderson,Mouse,Accessories,4,42283,North,UPI
+O11571,2024-05-18,C250,Olivia Singh,Monitor,Electronics,4,68815,North,UPI
+O11572,2023-08-19,C101,Joseph Kapoor,Monitor,Accessories,2,46991,East,UPI
+O11573,2023-03-25,C475,Robert Taylor,Mobile,Electronics,2,59084,West,Debit Card
+O11574,2023-05-10,C121,Charlotte Iyer,Mouse,Accessories,1,13303,East,Debit Card
+O11575,2023-05-25,C470,Arjun Das,Mobile,Electronics,5,50125,East,Credit Card
+O11576,2023-01-28,C412,Sophia Taylor,Headphones,Accessories,4,14198,South,Cash
+O11577,2023-03-07,C584,Arjun Menon,Laptop,Electronics,4,35060,West,Credit Card
+O11578,2023-06-12,C427,Sophia Johnson,Tablet,Accessories,2,15876,South,Net Banking
+O11579,2023-08-17,C106,Karthik Jackson,Mobile,Accessories,2,13617,North,UPI
+O11580,2023-09-18,C305,Isabella Banerjee,Keyboard,Electronics,5,56881,East,Debit Card
+O11581,2024-03-24,C539,Kavya Harris,Mobile,Accessories,2,38456,West,Cash
+O11582,2024-02-28,C474,Michael Rao,Laptop,Accessories,3,49286,North,Cash
+O11583,2024-04-04,C550,Anil Taylor,Laptop,Electronics,3,66980,East,Debit Card
+O11584,2023-10-28,C213,Isabella Menon,Monitor,Electronics,3,32195,West,Credit Card
+O11585,2023-10-30,C371,Lakshmi Mehta,Tablet,Accessories,3,2011,East,Cash
+O11586,2023-10-14,C182,Emily Kapoor,Laptop,Electronics,5,53733,West,Credit Card
+O11587,2024-01-30,C278,Ava Singh,Mouse,Electronics,4,23002,East,Debit Card
+O11588,2023-01-10,C309,Emma Singh,Mobile,Electronics,3,50510,South,Credit Card
+O11589,2023-09-27,C599,Thomas Brown,Mobile,Accessories,2,74405,East,UPI
+O11590,2024-08-14,C563,Daniel Gupta,Headphones,Accessories,3,46989,East,Debit Card
+O11591,2023-12-27,C427,Mia Gupta,Laptop,Accessories,5,32449,West,Debit Card
+O11592,2023-09-14,C223,Mia Thomas,Keyboard,Accessories,2,68876,West,Cash
+O11593,2023-05-13,C580,Deepak Taylor,Monitor,Accessories,3,67810,South,Cash
+O11594,2023-10-03,C212,Deepak Jackson,Tablet,Accessories,4,79298,West,Cash
+O11595,2024-05-27,C111,Ava Gupta,Keyboard,Accessories,2,69907,East,UPI
+O11596,2023-11-09,C225,William Ghosh,Monitor,Electronics,2,74309,West,UPI
+O11597,2024-07-29,C152,Olivia Singh,Mobile,Accessories,4,17729,West,Net Banking
+O11598,2023-10-11,C430,Suresh Ghosh,Keyboard,Accessories,2,27885,West,Debit Card
+O11599,2023-05-01,C488,Kavya Das,Monitor,Electronics,3,42676,South,Cash
+O11600,2023-04-17,C382,Sneha Smith,Mobile,Electronics,2,3760,South,Debit Card
+O11601,2023-07-23,C239,Rahul Kapoor,Mobile,Electronics,3,3645,North,Credit Card
+O11602,2023-06-14,C500,Lakshmi Agarwal,Mobile,Accessories,4,8302,South,UPI
+O11603,2023-11-01,C489,Meena Taylor,Mobile,Electronics,1,2763,South,Net Banking
+O11604,2024-05-11,C196,Aarav Verma,Mouse,Accessories,4,27413,South,Credit Card
+O11605,2024-07-09,C104,Charlotte Harris,Mobile,Accessories,3,58288,East,Debit Card
+O11606,2023-06-05,C156,David Johnson,Headphones,Accessories,5,8655,North,UPI
+O11607,2024-01-02,C511,Emma Agarwal,Keyboard,Electronics,4,1422,East,Cash
+O11608,2023-09-08,C433,Arjun Brown,Monitor,Electronics,5,72731,South,Credit Card
+O11609,2023-11-30,C168,Karthik Taylor,Headphones,Accessories,5,21172,South,UPI
+O11610,2024-05-25,C217,Pooja Das,Mouse,Accessories,3,39026,North,Debit Card
+O11611,2023-10-20,C475,Vijay Reddy,Headphones,Accessories,3,45844,North,Debit Card
+O11612,2023-01-20,C158,Aarav Jackson,Laptop,Electronics,1,19514,West,Credit Card
+O11613,2023-10-09,C132,Karthik Kapoor,Laptop,Accessories,2,73852,South,Credit Card
+O11614,2023-01-01,C417,Daniel Martin,Laptop,Electronics,4,40824,South,Credit Card
+O11615,2023-04-29,C149,Priya Banerjee,Tablet,Accessories,3,39198,East,Net Banking
+O11616,2023-02-04,C467,Mia Thomas,Laptop,Electronics,4,77669,West,Cash
+O11617,2023-07-17,C588,Sneha Jackson,Monitor,Accessories,5,23884,South,UPI
+O11618,2024-04-29,C118,Anil Chatterjee,Headphones,Electronics,2,4012,East,Debit Card
+O11619,2023-02-28,C313,Sneha Banerjee,Monitor,Electronics,1,6566,North,Debit Card
+O11620,2023-06-10,C296,Ava Chatterjee,Keyboard,Electronics,4,32000,East,Cash
+O11621,2023-07-25,C478,James Das,Laptop,Electronics,2,79243,South,Credit Card
+O11622,2023-01-12,C549,Emily Singh,Mouse,Electronics,1,55300,East,Credit Card
+O11623,2024-05-04,C577,Joseph Mehta,Tablet,Electronics,4,63640,East,Debit Card
+O11624,2023-10-03,C146,Lakshmi Malhotra,Keyboard,Accessories,2,2887,West,Cash
+O11625,2023-08-30,C266,Rahul Smith,Mouse,Accessories,3,56660,West,Debit Card
+O11626,2023-08-04,C551,Suresh Malhotra,Tablet,Accessories,4,59741,North,Credit Card
+O11627,2023-09-08,C388,Aarav Johnson,Keyboard,Accessories,2,74067,West,UPI
+O11628,2023-05-06,C240,Thomas Mehta,Headphones,Electronics,1,2299,East,Credit Card
+O11629,2023-08-05,C183,Charlotte Naidu,Monitor,Accessories,2,36048,West,UPI
+O11630,2023-11-02,C281,Emma Malhotra,Mobile,Electronics,3,34395,South,Net Banking
+O11631,2023-07-04,C490,David Taylor,Monitor,Electronics,4,40879,East,Cash
+O11632,2023-02-08,C178,Divya Banerjee,Laptop,Electronics,4,45914,East,Net Banking
+O11633,2023-08-11,C314,Mia Jackson,Mouse,Accessories,4,73571,East,Credit Card
+O11634,2023-07-03,C113,Grace Gupta,Mobile,Electronics,3,68844,South,Cash
+O11635,2024-05-09,C314,Meena Chatterjee,Tablet,Accessories,1,79091,East,Credit Card
+O11636,2024-03-02,C502,Isabella Jackson,Headphones,Accessories,4,4797,West,Cash
+O11637,2023-06-27,C227,Joseph Harris,Headphones,Accessories,1,5508,South,Cash
+O11638,2024-03-03,C409,Neha Malhotra,Tablet,Accessories,2,17320,East,Credit Card
+O11639,2023-10-21,C576,James Anderson,Laptop,Accessories,1,72048,West,Credit Card
+O11640,2023-05-31,C347,Ava Menon,Tablet,Electronics,1,22753,West,Cash
+O11641,2024-01-19,C503,Arjun Gupta,Keyboard,Electronics,4,29702,North,Cash
+O11642,2023-11-04,C128,Aarav Rao,Mouse,Accessories,5,29736,West,Credit Card
+O11643,2023-12-02,C379,Rahul Brown,Mouse,Electronics,5,67656,West,Credit Card
+O11644,2024-01-10,C437,Sophia Reddy,Laptop,Accessories,3,60763,North,Debit Card
+O11645,2023-01-08,C418,Pooja Agarwal,Mobile,Electronics,3,75355,North,Debit Card
+O11646,2023-12-07,C301,Sneha Sharma,Tablet,Electronics,5,17075,South,Debit Card
+O11647,2023-05-09,C460,Michael White,Laptop,Electronics,2,12704,West,Net Banking
+O11648,2023-12-18,C156,Aarav Nair,Mouse,Electronics,4,12452,South,Cash
+O11649,2023-12-24,C491,Rohan Chatterjee,Mobile,Electronics,4,51642,South,UPI
+O11650,2024-05-31,C317,Pooja Menon,Tablet,Electronics,2,34372,East,Net Banking
+O11651,2024-05-09,C161,Ananya Harris,Headphones,Electronics,2,29876,South,Cash
+O11652,2023-03-27,C256,David Harris,Tablet,Electronics,5,66584,South,UPI
+O11653,2023-06-24,C301,Deepak White,Monitor,Electronics,3,12140,South,Debit Card
+O11654,2023-07-12,C116,Michael Anderson,Tablet,Electronics,2,26937,South,UPI
+O11655,2023-11-07,C421,Sneha White,Monitor,Electronics,3,8403,North,Credit Card
+O11656,2023-04-29,C105,Aishwarya Banerjee,Mobile,Electronics,1,27363,West,Credit Card
+O11657,2023-08-06,C157,Vijay Rao,Tablet,Electronics,4,43881,East,Cash
+O11658,2024-03-02,C424,Kavya Taylor,Mobile,Accessories,5,29048,North,Net Banking
+O11659,2024-02-18,C511,Aishwarya Martin,Mobile,Electronics,4,50456,East,Debit Card
+O11660,2023-04-24,C417,Aishwarya Gupta,Mouse,Electronics,5,75026,East,Cash
+O11661,2023-05-25,C268,Kavya Jackson,Laptop,Electronics,1,11967,North,Debit Card
+O11662,2024-06-21,C552,Olivia Das,Mobile,Electronics,4,58454,South,Credit Card
+O11663,2023-10-30,C181,William Malhotra,Mobile,Electronics,1,24401,North,Net Banking
+O11664,2024-08-10,C573,Sophia Ghosh,Mouse,Electronics,5,56483,East,Net Banking
+O11665,2023-12-11,C567,Divya Rao,Mouse,Accessories,2,23801,East,Credit Card
+O11666,2023-01-01,C524,Olivia Patel,Tablet,Accessories,4,70403,South,UPI
+O11667,2023-05-27,C532,Divya Johnson,Mouse,Accessories,1,16704,North,Net Banking
+O11668,2023-10-14,C318,William Reddy,Tablet,Electronics,4,20255,West,UPI
+O11669,2023-02-22,C276,Daniel Ghosh,Headphones,Electronics,4,60317,East,Debit Card
+O11670,2023-10-31,C303,Chris Das,Mouse,Electronics,4,2593,North,Net Banking
+O11671,2023-03-10,C170,Charlotte Anderson,Laptop,Accessories,3,70037,South,Credit Card
+O11672,2023-12-27,C486,Neha Martin,Mobile,Electronics,1,23440,South,UPI
+O11673,2023-08-08,C365,Amelia Rao,Laptop,Electronics,1,73846,West,Debit Card
+O11674,2024-07-28,C197,Emma Agarwal,Monitor,Accessories,4,44540,East,Debit Card
+O11675,2024-08-07,C444,Grace Menon,Mouse,Accessories,2,37822,West,Net Banking
+O11676,2023-06-10,C390,Karthik Gupta,Mobile,Electronics,4,9736,West,Net Banking
+O11677,2023-03-30,C307,James Nair,Laptop,Electronics,3,73097,West,Cash
+O11678,2024-08-07,C101,Lakshmi Nair,Mouse,Electronics,5,4402,West,Cash
+O11679,2024-08-11,C223,Aarav Harris,Mouse,Electronics,3,34864,South,Net Banking
+O11680,2023-06-08,C379,Ananya Ghosh,Headphones,Accessories,2,20596,East,Cash
+O11681,2024-05-03,C173,Vijay Patel,Headphones,Electronics,4,12520,West,Credit Card
+O11682,2023-11-20,C265,Priya Martin,Mobile,Electronics,1,58973,East,Credit Card
+O11683,2024-01-16,C121,Meena Sharma,Monitor,Accessories,4,44653,South,Cash
+O11684,2023-04-12,C253,John Nair,Headphones,Electronics,2,41777,South,Net Banking
+O11685,2024-05-08,C526,Meena Das,Headphones,Electronics,1,39002,North,Credit Card
+O11686,2023-01-19,C538,Vijay Brown,Monitor,Accessories,3,16175,North,Debit Card
+O11687,2024-03-29,C394,Olivia Naidu,Laptop,Accessories,5,24865,East,Net Banking
+O11688,2024-04-26,C318,Ananya Johnson,Headphones,Electronics,5,78729,North,UPI
+O11689,2024-08-16,C256,Vijay Brown,Tablet,Accessories,4,52648,West,UPI
+O11690,2024-02-01,C594,William Mehta,Keyboard,Accessories,3,68578,East,Net Banking
+O11691,2023-10-06,C329,James Mehta,Keyboard,Electronics,2,71402,South,Cash
+O11692,2023-12-31,C119,Ava Ghosh,Headphones,Accessories,5,26965,South,Credit Card
+O11693,2023-11-27,C574,Daniel Anderson,Laptop,Electronics,3,32786,West,Credit Card
+O11694,2023-12-10,C140,Aishwarya Taylor,Mouse,Electronics,4,55295,North,Net Banking
+O11695,2024-03-30,C537,Suresh Martin,Laptop,Electronics,1,40678,East,Debit Card
+O11696,2023-03-06,C247,Rohan Verma,Mobile,Electronics,4,79683,East,Cash
+O11697,2023-03-17,C207,Arjun Taylor,Tablet,Accessories,4,50486,West,Debit Card
+O11698,2023-05-23,C502,Ananya Banerjee,Laptop,Electronics,3,43701,North,Net Banking
+O11699,2024-04-17,C183,Ava White,Monitor,Electronics,5,43815,East,Net Banking
+O11700,2024-02-21,C582,Olivia Das,Tablet,Electronics,3,75896,West,Debit Card
+O11701,2023-11-01,C466,Olivia Brown,Keyboard,Electronics,1,55678,East,UPI
+O11702,2024-05-11,C421,Neha Thomas,Tablet,Accessories,3,11245,South,Net Banking
+O11703,2023-10-18,C513,Suresh Reddy,Monitor,Accessories,2,72854,East,Cash
+O11704,2023-04-12,C408,Mia Reddy,Headphones,Accessories,4,5528,East,Debit Card
+O11705,2023-09-24,C389,Suresh Jackson,Monitor,Electronics,5,49066,East,UPI
+O11706,2023-01-03,C505,Emily Chatterjee,Monitor,Accessories,1,44222,North,Debit Card
+O11707,2023-03-26,C422,Aishwarya Das,Headphones,Accessories,4,75474,North,UPI
+O11708,2023-11-24,C233,Rohan Iyer,Headphones,Electronics,3,40379,West,UPI
+O11709,2024-03-25,C306,Priya Agarwal,Headphones,Accessories,2,25267,North,Cash
+O11710,2024-03-29,C382,Robert Anderson,Headphones,Electronics,3,68599,East,Net Banking
+O11711,2023-08-09,C365,Grace Harris,Headphones,Accessories,4,49157,East,UPI
+O11712,2023-06-03,C172,Isabella Agarwal,Monitor,Accessories,1,8998,North,Net Banking
+O11713,2023-01-12,C580,Ava Singh,Mobile,Accessories,5,74167,North,Cash
+O11714,2023-05-13,C451,Pooja White,Mobile,Accessories,4,25607,East,Net Banking
+O11715,2023-10-31,C147,Grace Malhotra,Laptop,Electronics,1,29293,East,Credit Card
+O11716,2023-10-20,C425,Mia Gupta,Mobile,Electronics,4,3196,South,UPI
+O11717,2023-10-27,C332,Neha Naidu,Keyboard,Accessories,2,54339,West,Cash
+O11718,2023-02-12,C542,Sneha Patel,Mobile,Electronics,3,23897,North,Debit Card
+O11719,2023-12-09,C199,Meena Singh,Monitor,Accessories,5,8204,West,Cash
+O11720,2023-11-22,C158,Pooja Verma,Headphones,Accessories,1,16942,East,UPI
+O11721,2024-05-12,C357,Isabella Johnson,Headphones,Accessories,5,64288,West,Cash
+O11722,2023-12-30,C512,Sophia Kumar,Mouse,Accessories,5,10265,North,Debit Card
+O11723,2024-03-02,C551,Anil Harris,Mouse,Accessories,5,10502,North,Credit Card
+O11724,2023-01-21,C164,Sophia Harris,Mouse,Accessories,1,11890,West,UPI
+O11725,2024-02-11,C182,William Anderson,Monitor,Electronics,1,44936,North,UPI
+O11726,2023-12-02,C253,John Banerjee,Keyboard,Electronics,5,7141,South,Cash
+O11727,2023-04-27,C572,John Banerjee,Mobile,Accessories,3,34209,East,Net Banking
+O11728,2023-05-04,C365,Lakshmi Taylor,Monitor,Electronics,4,39809,East,Net Banking
+O11729,2024-02-03,C408,Michael Kumar,Laptop,Accessories,5,16124,North,Debit Card
+O11730,2023-02-20,C178,Priya Reddy,Headphones,Electronics,2,10466,East,Credit Card
+O11731,2023-11-20,C414,Deepak Iyer,Mouse,Electronics,5,34689,South,Credit Card
+O11732,2023-05-21,C249,Rahul Iyer,Tablet,Electronics,1,71801,North,Cash
+O11733,2024-04-14,C534,Emma Harris,Laptop,Accessories,4,17723,South,Cash
+O11734,2023-11-30,C147,Amit Jackson,Mouse,Electronics,2,78683,South,Net Banking
+O11735,2024-01-08,C504,William Sharma,Keyboard,Accessories,4,5459,East,Credit Card
+O11736,2024-07-17,C478,Emma Taylor,Laptop,Accessories,4,27757,East,Credit Card
+O11737,2024-05-08,C347,William Singh,Monitor,Accessories,2,51302,West,Credit Card
+O11738,2024-06-22,C377,Rahul Patel,Mobile,Electronics,5,27715,South,Debit Card
+O11739,2023-06-05,C455,Arjun White,Headphones,Electronics,5,55546,East,Debit Card
+O11740,2023-10-18,C197,Robert Smith,Keyboard,Electronics,5,34594,South,Cash
+O11741,2023-05-24,C513,Chris White,Keyboard,Accessories,3,39169,West,Net Banking
+O11742,2023-04-16,C124,Aarav Johnson,Tablet,Accessories,5,36626,South,UPI
+O11743,2024-02-24,C592,Amelia Menon,Laptop,Electronics,2,79536,North,Net Banking
+O11744,2023-01-02,C383,Ananya Verma,Tablet,Accessories,3,17272,West,Debit Card
+O11745,2024-08-11,C548,Suresh Nair,Mobile,Electronics,5,49086,West,Debit Card
+O11746,2023-03-31,C468,Amelia Sharma,Mouse,Electronics,3,52443,South,Cash
+O11747,2023-12-11,C400,Robert Anderson,Mobile,Electronics,2,69368,South,UPI
+O11748,2023-12-16,C167,Rohan Patel,Mouse,Electronics,5,50355,East,Credit Card
+O11749,2024-04-03,C106,John Reddy,Tablet,Accessories,1,22718,North,UPI
+O11750,2023-09-20,C404,Meena Ghosh,Headphones,Electronics,2,57705,West,UPI
+O11751,2023-12-17,C236,Mia Reddy,Mobile,Electronics,4,5459,West,UPI
+O11752,2023-04-18,C263,James Verma,Tablet,Electronics,4,45634,West,Cash
+O11753,2024-08-08,C182,Deepak Naidu,Laptop,Electronics,2,26374,East,Debit Card
+O11754,2023-02-08,C484,James Anderson,Tablet,Electronics,4,1801,North,Credit Card
+O11755,2023-06-08,C237,Ananya Banerjee,Tablet,Electronics,2,58517,West,UPI
+O11756,2024-08-05,C519,Daniel Mehta,Monitor,Electronics,1,43819,West,Credit Card
+O11757,2023-11-08,C172,Joseph Jackson,Mobile,Accessories,2,22955,East,UPI
+O11758,2023-08-29,C336,Ananya White,Headphones,Accessories,5,4612,South,Debit Card
+O11759,2024-03-20,C145,Sneha Reddy,Headphones,Accessories,5,57533,West,Credit Card
+O11760,2023-10-25,C205,William Naidu,Monitor,Accessories,3,58860,North,Net Banking
+O11761,2023-02-05,C515,John Johnson,Mouse,Electronics,4,32645,North,Debit Card
+O11762,2023-03-25,C387,Rohan Agarwal,Keyboard,Accessories,4,33235,North,Credit Card
+O11763,2024-03-27,C361,Sneha Gupta,Mouse,Accessories,2,73281,North,UPI
+O11764,2024-01-20,C275,Mia Chatterjee,Headphones,Accessories,4,68141,East,UPI
+O11765,2023-06-21,C265,William Menon,Tablet,Electronics,5,22211,West,Debit Card
+O11766,2024-01-11,C244,Vijay Naidu,Monitor,Accessories,1,6130,East,Debit Card
+O11767,2023-12-28,C429,Michael Jackson,Laptop,Accessories,2,65988,North,UPI
+O11768,2024-07-12,C469,Joseph Jackson,Mobile,Electronics,4,3706,North,Credit Card
+O11769,2023-05-21,C382,Amit Naidu,Mobile,Accessories,5,56789,North,Net Banking
+O11770,2023-04-28,C153,Arjun Singh,Mobile,Electronics,3,19453,East,Cash
+O11771,2023-10-04,C277,Amelia Harris,Tablet,Accessories,4,10568,North,Debit Card
+O11772,2023-08-08,C518,Emily Banerjee,Laptop,Electronics,1,79430,West,UPI
+O11773,2023-01-26,C343,Rohan Naidu,Monitor,Accessories,1,56416,North,Credit Card
+O11774,2024-06-04,C440,Rahul Kapoor,Monitor,Accessories,4,1567,West,Debit Card
+O11775,2023-01-10,C226,Deepak Patel,Mobile,Accessories,4,51158,West,Credit Card
+O11776,2024-01-13,C508,Daniel Ghosh,Laptop,Electronics,5,52665,North,Debit Card
+O11777,2024-08-06,C511,Ananya Chatterjee,Laptop,Accessories,4,10359,East,UPI
+O11778,2023-06-01,C466,Sophia Taylor,Laptop,Electronics,3,29664,South,Credit Card
+O11779,2023-02-18,C370,Karthik Kumar,Headphones,Electronics,5,21273,South,UPI
+O11780,2023-06-03,C231,Robert Kumar,Headphones,Electronics,2,57795,West,Credit Card
+O11781,2023-10-20,C192,Grace Singh,Mobile,Electronics,3,34439,East,Debit Card
+O11782,2024-08-02,C478,Deepak White,Laptop,Accessories,5,49099,South,Cash
+O11783,2023-02-19,C172,Divya Kumar,Keyboard,Accessories,5,6614,North,Cash
+O11784,2024-06-14,C510,Michael Gupta,Laptop,Accessories,1,13318,North,Net Banking
+O11785,2023-03-01,C509,Daniel Brown,Monitor,Electronics,5,9835,West,Net Banking
+O11786,2023-06-16,C502,Joseph Chatterjee,Monitor,Accessories,3,55508,East,UPI
+O11787,2023-07-21,C347,Anil Singh,Mobile,Electronics,4,72245,East,Credit Card
+O11788,2023-05-26,C447,Emily Naidu,Keyboard,Electronics,3,43648,South,Net Banking
+O11789,2024-03-14,C372,Kavya Harris,Laptop,Electronics,2,4077,South,Debit Card
+O11790,2023-08-30,C142,Charlotte Johnson,Mouse,Accessories,5,74416,North,Cash
+O11791,2024-08-03,C476,James Thomas,Keyboard,Accessories,5,4576,West,Credit Card
+O11792,2024-07-14,C140,Emily Agarwal,Mobile,Electronics,5,33425,East,Cash
+O11793,2024-04-27,C269,Sneha Brown,Monitor,Accessories,5,52369,South,Credit Card
+O11794,2023-04-18,C533,Ananya Jackson,Mouse,Accessories,1,59814,South,Net Banking
+O11795,2023-08-14,C311,Thomas Nair,Monitor,Electronics,1,41705,West,Net Banking
+O11796,2024-03-07,C592,Lakshmi Kumar,Headphones,Electronics,4,11595,West,UPI
+O11797,2024-02-23,C267,Ava Chatterjee,Mobile,Accessories,5,57180,North,Credit Card
+O11798,2024-03-30,C138,Ananya Kumar,Mobile,Electronics,2,28900,West,Debit Card
+O11799,2023-06-09,C468,Rahul Nair,Laptop,Electronics,4,67846,North,Net Banking
+O11800,2024-06-06,C344,Rohan Chatterjee,Laptop,Accessories,5,29062,North,UPI
+O11801,2024-08-12,C250,Suresh Nair,Headphones,Accessories,1,41163,West,Net Banking
+O11802,2023-03-18,C210,Sneha Kumar,Mouse,Electronics,2,19010,West,Cash
+O11803,2024-05-23,C579,Thomas Smith,Tablet,Accessories,4,62108,West,Net Banking
+O11804,2024-03-16,C535,Thomas Mehta,Keyboard,Electronics,2,72989,West,Credit Card
+O11805,2023-09-11,C146,Charlotte Gupta,Tablet,Electronics,5,52682,West,UPI
+O11806,2023-11-16,C162,Rahul Chatterjee,Tablet,Accessories,3,27383,North,Credit Card
+O11807,2023-09-20,C324,Grace Nair,Mobile,Electronics,2,71927,South,Debit Card
+O11808,2024-08-19,C465,Grace Sharma,Keyboard,Electronics,2,36344,East,Debit Card
+O11809,2024-07-07,C168,Sneha Gupta,Mobile,Electronics,1,19228,East,Net Banking
+O11810,2024-01-09,C398,Meena Iyer,Keyboard,Accessories,5,11594,North,UPI
+O11811,2023-06-16,C531,Robert Malhotra,Monitor,Accessories,2,2907,North,UPI
+O11812,2024-04-03,C389,James Gupta,Mobile,Accessories,5,55912,South,UPI
+O11813,2023-10-07,C395,Emily Das,Mobile,Electronics,1,13144,West,UPI
+O11814,2023-10-29,C302,James Banerjee,Mobile,Electronics,5,61246,North,Net Banking
+O11815,2024-06-14,C160,Deepak Patel,Mouse,Accessories,1,53248,East,Credit Card
+O11816,2024-08-02,C533,Isabella Patel,Headphones,Accessories,1,59521,West,Net Banking
+O11817,2023-08-06,C550,Priya Anderson,Mobile,Accessories,4,63151,North,Credit Card
+O11818,2023-04-12,C417,Thomas White,Laptop,Electronics,5,37307,West,Cash
+O11819,2024-07-07,C413,Anil Chatterjee,Laptop,Accessories,3,34572,East,Cash
+O11820,2023-10-15,C260,Amelia White,Keyboard,Electronics,4,38898,West,Credit Card
+O11821,2023-06-16,C430,David Kumar,Monitor,Accessories,1,29169,North,Net Banking
+O11822,2023-02-05,C115,Ananya Verma,Headphones,Electronics,3,30661,North,Debit Card
+O11823,2023-12-19,C437,Vijay Menon,Mouse,Electronics,2,7782,East,Net Banking
+O11824,2023-03-14,C193,Anil Harris,Keyboard,Accessories,2,27039,South,Debit Card
+O11825,2023-12-19,C403,Kavya Singh,Laptop,Electronics,4,3807,South,Net Banking
+O11826,2023-03-11,C237,Charlotte Rao,Headphones,Accessories,3,18245,West,UPI
+O11827,2024-02-29,C437,Sneha Jackson,Headphones,Electronics,5,39933,North,UPI
+O11828,2024-07-14,C137,Arjun Naidu,Monitor,Electronics,3,35055,North,Cash
+O11829,2024-05-31,C226,Aarav Harris,Headphones,Accessories,4,1573,East,Cash
+O11830,2024-03-03,C374,Sophia Kapoor,Mobile,Electronics,5,33183,East,Credit Card
+O11831,2024-06-22,C263,Karthik Iyer,Headphones,Accessories,5,26241,North,Debit Card
+O11832,2023-06-09,C542,Sophia Singh,Monitor,Accessories,2,22786,East,UPI
+O11833,2023-05-29,C418,Arjun Chatterjee,Keyboard,Accessories,3,4099,South,Net Banking
+O11834,2023-08-18,C176,Amelia Malhotra,Monitor,Electronics,5,27793,South,Credit Card
+O11835,2024-07-15,C273,Divya White,Mouse,Electronics,4,15889,West,Net Banking
+O11836,2023-03-08,C486,Ananya White,Monitor,Electronics,2,12818,East,UPI
+O11837,2024-01-16,C557,Aishwarya Smith,Laptop,Accessories,5,49375,West,UPI
+O11838,2023-02-27,C457,Isabella Reddy,Mobile,Accessories,3,3555,East,UPI
+O11839,2023-09-16,C420,Robert Anderson,Laptop,Electronics,2,6820,East,UPI
+O11840,2023-12-08,C475,Sophia Reddy,Keyboard,Electronics,3,5142,South,Net Banking
+O11841,2023-05-10,C190,James Banerjee,Tablet,Accessories,3,9821,North,Credit Card
+O11842,2023-06-21,C337,Pooja Sharma,Keyboard,Electronics,3,60118,East,UPI
+O11843,2023-07-28,C363,Robert Naidu,Mobile,Accessories,2,26544,East,Cash
+O11844,2023-12-20,C278,Aarav Ghosh,Headphones,Electronics,5,22471,East,Credit Card
+O11845,2024-04-15,C593,Neha Mehta,Monitor,Accessories,1,26227,North,Cash
+O11846,2023-04-26,C589,William Martin,Tablet,Electronics,5,23059,West,Net Banking
+O11847,2023-09-21,C308,Lakshmi Jackson,Mobile,Electronics,2,74320,West,UPI
+O11848,2024-03-17,C172,Mia Ghosh,Laptop,Accessories,1,27976,East,Credit Card
+O11849,2024-07-01,C489,Aarav Ghosh,Monitor,Accessories,1,63183,East,UPI
+O11850,2024-03-28,C206,Robert Ghosh,Keyboard,Accessories,1,11491,West,UPI
+O11851,2024-04-21,C444,Robert Chatterjee,Laptop,Electronics,4,70547,West,Credit Card
+O11852,2023-10-14,C394,Pooja Nair,Mobile,Accessories,2,11296,South,UPI
+O11853,2023-10-30,C468,Isabella Thomas,Mobile,Accessories,4,4381,East,UPI
+O11854,2023-11-07,C543,Karthik Ghosh,Keyboard,Electronics,1,16168,West,Debit Card
+O11855,2023-07-27,C383,Divya Thomas,Tablet,Accessories,4,34812,South,Debit Card
+O11856,2024-03-21,C452,Suresh White,Keyboard,Accessories,4,28606,North,Credit Card
+O11857,2023-02-24,C281,Michael Brown,Headphones,Accessories,2,16229,East,Credit Card
+O11858,2023-01-12,C136,Divya Martin,Laptop,Electronics,3,70820,West,UPI
+O11859,2024-02-04,C236,Rahul Malhotra,Tablet,Electronics,4,55413,East,Cash
+O11860,2024-05-29,C437,Robert Gupta,Monitor,Electronics,4,57526,South,Credit Card
+O11861,2024-06-25,C155,Neha Nair,Mouse,Accessories,1,59902,West,UPI
+O11862,2023-08-25,C286,Isabella Iyer,Headphones,Electronics,1,37782,North,Cash
+O11863,2023-10-06,C440,William Anderson,Tablet,Accessories,1,75138,North,Debit Card
+O11864,2023-12-14,C357,Sophia Jackson,Mouse,Accessories,5,38718,South,Credit Card
+O11865,2023-04-14,C544,Arjun Kapoor,Mouse,Accessories,4,18450,North,UPI
+O11866,2024-05-31,C157,Sophia Taylor,Laptop,Electronics,1,60239,North,Debit Card
+O11867,2023-09-05,C462,Grace Jackson,Mobile,Electronics,2,5007,North,Net Banking
+O11868,2023-12-30,C222,Amit Agarwal,Monitor,Accessories,5,46803,North,Debit Card
+O11869,2023-11-17,C287,Priya Gupta,Keyboard,Accessories,3,79559,North,UPI
+O11870,2023-10-13,C329,Mia Martin,Laptop,Electronics,4,25167,North,Cash
+O11871,2023-05-29,C267,Rahul Brown,Headphones,Electronics,4,4492,North,Net Banking
+O11872,2023-03-25,C519,Meena Banerjee,Mouse,Electronics,2,74063,West,Net Banking
+O11873,2024-02-10,C213,Suresh Mehta,Headphones,Accessories,3,26030,North,Net Banking
+O11874,2024-03-31,C351,Daniel Sharma,Mouse,Electronics,3,15805,West,Credit Card
+O11875,2023-06-10,C206,Rohan Malhotra,Mobile,Electronics,5,52629,East,UPI
+O11876,2024-04-04,C136,Ananya Mehta,Mobile,Electronics,4,52544,South,Net Banking
+O11877,2024-07-03,C434,Grace Naidu,Monitor,Accessories,1,59317,North,Debit Card
+O11878,2024-05-14,C191,Olivia Nair,Keyboard,Electronics,2,47166,South,Cash
+O11879,2024-05-23,C117,John Thomas,Monitor,Accessories,2,26673,North,UPI
+O11880,2024-04-25,C453,Olivia Patel,Mobile,Accessories,2,19409,West,Debit Card
+O11881,2023-04-24,C162,Chris Harris,Mobile,Accessories,2,64467,North,Credit Card
+O11882,2024-07-31,C249,Suresh Patel,Headphones,Electronics,1,31507,East,Net Banking
+O11883,2023-12-27,C238,Mia Sharma,Mobile,Electronics,1,13485,South,Debit Card
+O11884,2023-12-07,C285,William Singh,Tablet,Electronics,5,23025,South,UPI
+O11885,2024-03-24,C284,Suresh Rao,Mouse,Accessories,4,37903,East,Debit Card
+O11886,2023-06-29,C304,Thomas Nair,Laptop,Electronics,1,37693,West,Credit Card
+O11887,2024-02-11,C359,John Jackson,Mobile,Accessories,5,4330,West,Cash
+O11888,2023-07-15,C313,Olivia Iyer,Monitor,Electronics,3,56644,East,Net Banking
+O11889,2024-04-10,C355,William Gupta,Keyboard,Electronics,4,1033,South,UPI
+O11890,2023-11-07,C234,Emily Reddy,Mouse,Electronics,1,21446,North,Net Banking
+O11891,2023-09-19,C160,Suresh Jackson,Mouse,Electronics,3,24004,West,Net Banking
+O11892,2024-02-23,C462,Meena Johnson,Keyboard,Accessories,5,56215,North,Net Banking
+O11893,2024-02-10,C409,Priya Sharma,Keyboard,Accessories,1,28755,South,Debit Card
+O11894,2023-05-23,C187,John Sharma,Mouse,Accessories,1,56941,North,Debit Card
+O11895,2023-12-08,C423,Amelia Singh,Tablet,Accessories,3,37355,East,Cash
+O11896,2023-11-12,C575,Lakshmi Menon,Monitor,Electronics,1,42221,West,Credit Card
+O11897,2023-04-11,C306,David Thomas,Tablet,Accessories,2,42350,West,UPI
+O11898,2023-09-01,C228,Kavya Anderson,Mobile,Accessories,1,35223,East,Debit Card
+O11899,2024-05-04,C410,Neha Verma,Laptop,Accessories,4,36239,East,Net Banking
+O11900,2023-01-12,C102,Charlotte Gupta,Keyboard,Electronics,3,6039,West,Credit Card
+O11901,2023-08-27,C561,Daniel Martin,Monitor,Accessories,4,73529,West,UPI
+O11902,2024-07-14,C521,Ava Martin,Keyboard,Accessories,5,65009,West,UPI
+O11903,2023-02-11,C341,James Harris,Tablet,Electronics,4,21811,South,UPI
+O11904,2024-08-16,C220,Emma Sharma,Headphones,Electronics,2,69680,South,UPI
+O11905,2024-03-04,C484,James Malhotra,Mobile,Accessories,2,36434,South,Cash
+O11906,2023-06-07,C201,Emily Verma,Laptop,Accessories,4,10011,North,UPI
+O11907,2023-08-04,C137,Robert Patel,Mobile,Electronics,5,683,South,Credit Card
+O11908,2024-04-06,C440,Sneha Martin,Headphones,Accessories,1,9975,West,Debit Card
+O11909,2023-05-14,C595,Michael Jackson,Laptop,Electronics,2,63630,South,Credit Card
+O11910,2023-03-08,C512,Deepak Jackson,Headphones,Accessories,4,60077,West,Net Banking
+O11911,2023-01-07,C232,Michael Rao,Mobile,Accessories,4,26508,East,Cash
+O11912,2024-06-09,C596,Aarav Brown,Tablet,Accessories,4,77368,North,Cash
+O11913,2023-03-14,C301,Divya Johnson,Mouse,Accessories,1,48441,North,Net Banking
+O11914,2024-02-03,C447,Lakshmi Mehta,Mobile,Accessories,3,43256,East,Credit Card
+O11915,2024-02-09,C120,Karthik Thomas,Mobile,Electronics,5,70758,West,Credit Card
+O11916,2024-07-31,C341,Sophia Brown,Mobile,Electronics,3,28412,North,Net Banking
+O11917,2023-05-10,C554,Grace Agarwal,Monitor,Accessories,5,51159,South,UPI
+O11918,2024-04-10,C550,Anil Johnson,Headphones,Accessories,5,47340,West,UPI
+O11919,2023-07-25,C208,Sophia Patel,Headphones,Accessories,4,39123,North,Debit Card
+O11920,2023-09-23,C402,William Banerjee,Keyboard,Electronics,2,63803,East,Credit Card
+O11921,2024-06-20,C183,John Das,Headphones,Electronics,4,46562,West,Credit Card
+O11922,2023-09-10,C182,Meena Chatterjee,Keyboard,Electronics,1,57190,North,Net Banking
+O11923,2023-10-16,C390,Arjun Thomas,Monitor,Electronics,5,78082,East,Net Banking
+O11924,2023-06-13,C551,Michael Mehta,Tablet,Electronics,2,24134,West,UPI
+O11925,2023-04-05,C168,Emily Thomas,Keyboard,Electronics,5,4590,South,Credit Card
+O11926,2023-04-20,C228,Meena Anderson,Mobile,Electronics,5,45766,West,Credit Card
+O11927,2023-12-02,C295,Deepak Singh,Tablet,Electronics,4,30508,South,Cash
+O11928,2023-08-26,C239,Neha Reddy,Mouse,Accessories,2,59204,West,Debit Card
+O11929,2024-01-16,C543,Mia Agarwal,Monitor,Electronics,2,63366,East,Debit Card
+O11930,2024-03-11,C382,Daniel Thomas,Headphones,Electronics,5,8882,South,UPI
+O11931,2024-04-27,C411,Amit Reddy,Keyboard,Electronics,2,48274,South,Credit Card
+O11932,2023-01-25,C333,Sneha Malhotra,Mobile,Electronics,2,75070,West,Cash
+O11933,2023-04-27,C122,Daniel Anderson,Laptop,Accessories,4,74562,North,Credit Card
+O11934,2024-04-26,C252,Chris Ghosh,Mouse,Electronics,3,47198,South,Net Banking
+O11935,2024-01-27,C376,Olivia Das,Laptop,Accessories,1,1610,West,UPI
+O11936,2024-06-20,C160,Charlotte Banerjee,Tablet,Accessories,3,886,East,Debit Card
+O11937,2023-03-20,C418,Daniel Anderson,Headphones,Accessories,2,59013,West,Credit Card
+O11938,2024-08-02,C477,Mia Iyer,Laptop,Electronics,5,48301,West,UPI
+O11939,2023-06-22,C151,Amelia Anderson,Tablet,Electronics,1,72357,South,Debit Card
+O11940,2023-01-12,C443,Sneha Thomas,Monitor,Electronics,1,32066,North,Credit Card
+O11941,2023-05-08,C252,Amelia Rao,Tablet,Accessories,5,33021,East,Cash
+O11942,2023-04-02,C336,Karthik Kumar,Mouse,Accessories,1,24298,South,UPI
+O11943,2024-06-26,C410,Karthik Johnson,Tablet,Accessories,5,14065,South,Credit Card
+O11944,2024-06-15,C401,Lakshmi Naidu,Mouse,Accessories,1,23527,South,Debit Card
+O11945,2024-03-22,C131,Michael Malhotra,Tablet,Electronics,3,6131,East,Debit Card
+O11946,2024-01-25,C154,Amit Jackson,Mobile,Electronics,1,57378,North,Cash
+O11947,2023-02-12,C451,Sophia Martin,Tablet,Electronics,4,45706,East,UPI
+O11948,2023-09-11,C488,Isabella Menon,Keyboard,Accessories,5,59082,East,UPI
+O11949,2023-05-10,C135,Aishwarya Rao,Tablet,Accessories,1,58834,North,Credit Card
+O11950,2023-03-01,C209,Rohan Brown,Mobile,Electronics,5,72823,East,Debit Card
+O11951,2024-04-11,C589,Anil Reddy,Mobile,Electronics,4,54119,West,Debit Card
+O11952,2023-10-14,C276,William Smith,Monitor,Accessories,1,27375,East,Cash
+O11953,2024-05-31,C461,John White,Mouse,Electronics,1,25014,South,Cash
+O11954,2024-04-11,C413,Grace Sharma,Headphones,Electronics,4,23080,East,UPI
+O11955,2023-12-11,C394,Chris Mehta,Laptop,Accessories,4,4788,South,Debit Card
+O11956,2024-01-17,C435,David Mehta,Laptop,Accessories,4,7234,East,Credit Card
+O11957,2023-09-10,C196,John Rao,Tablet,Accessories,5,39508,South,Net Banking
+O11958,2023-02-25,C468,Daniel Smith,Monitor,Electronics,4,49849,South,Credit Card
+O11959,2024-04-07,C312,Vijay Thomas,Tablet,Accessories,5,8314,South,Cash
+O11960,2024-04-01,C416,Thomas Jackson,Laptop,Electronics,3,43654,North,Credit Card
+O11961,2023-03-24,C236,Sophia Anderson,Mouse,Electronics,1,8351,East,Debit Card
+O11962,2023-04-09,C105,Vijay Brown,Mouse,Accessories,1,2100,East,UPI
+O11963,2023-05-29,C598,David Jackson,Mouse,Electronics,2,57114,West,Net Banking
+O11964,2023-11-25,C208,Lakshmi Mehta,Mobile,Accessories,3,72902,West,UPI
+O11965,2023-06-05,C134,Divya Verma,Headphones,Accessories,4,4192,West,Net Banking
+O11966,2023-07-09,C138,Ava Kumar,Monitor,Electronics,4,58527,East,Net Banking
+O11967,2024-05-08,C249,Suresh Naidu,Mobile,Electronics,3,20873,North,Debit Card
+O11968,2023-09-20,C524,Aarav Chatterjee,Headphones,Accessories,4,63305,South,Debit Card
+O11969,2023-03-21,C217,Grace Anderson,Monitor,Accessories,2,15007,East,Cash
+O11970,2024-02-04,C360,Suresh Gupta,Monitor,Accessories,5,63431,North,Cash
+O11971,2023-09-17,C525,Meena Naidu,Laptop,Accessories,1,75999,North,Net Banking
+O11972,2024-07-05,C186,Ananya Chatterjee,Mobile,Accessories,3,72142,East,Cash
+O11973,2023-04-11,C564,Grace White,Monitor,Accessories,1,73369,South,Debit Card
+O11974,2023-12-25,C175,Ava Patel,Keyboard,Electronics,5,39923,North,Cash
+O11975,2024-01-15,C570,Amit Kumar,Mouse,Electronics,3,67100,East,Net Banking
+O11976,2023-08-09,C563,Isabella Das,Monitor,Electronics,5,42348,South,UPI
+O11977,2024-02-24,C550,John Taylor,Headphones,Electronics,4,7320,West,Credit Card
+O11978,2023-05-04,C513,Divya Mehta,Laptop,Accessories,4,9012,North,Cash
+O11979,2024-02-26,C412,Priya Gupta,Tablet,Electronics,4,37225,North,Debit Card
+O11980,2023-08-19,C482,Arjun Jackson,Mouse,Electronics,5,52034,East,UPI
+O11981,2023-03-04,C313,Kavya Singh,Laptop,Accessories,5,40276,East,Debit Card
+O11982,2024-04-29,C556,Robert White,Tablet,Electronics,5,61445,South,Cash
+O11983,2024-07-27,C384,Thomas Kapoor,Mobile,Accessories,1,47955,West,Net Banking
+O11984,2024-04-27,C338,Rohan Brown,Mobile,Accessories,5,52933,West,Credit Card
+O11985,2024-06-02,C264,Chris Anderson,Monitor,Accessories,4,10211,East,Credit Card
+O11986,2023-06-04,C186,Sophia Gupta,Keyboard,Accessories,2,59762,East,UPI
+O11987,2023-04-02,C240,Suresh White,Mobile,Accessories,5,10097,South,Credit Card
+O11988,2024-06-09,C259,Rohan Naidu,Monitor,Electronics,2,60567,East,Net Banking
+O11989,2024-03-30,C145,Rahul Smith,Mouse,Electronics,4,48522,South,Debit Card
+O11990,2024-08-20,C471,Robert Chatterjee,Laptop,Electronics,5,19282,South,Net Banking
+O11991,2024-05-24,C594,Aarav Chatterjee,Mobile,Accessories,1,52282,West,UPI
+O11992,2023-07-02,C211,Grace Naidu,Laptop,Electronics,1,72644,South,UPI
+O11993,2024-01-21,C506,Sneha Das,Laptop,Electronics,2,55513,West,Credit Card
+O11994,2024-07-27,C144,Rahul Sharma,Keyboard,Electronics,1,72536,West,Net Banking
+O11995,2024-02-09,C500,Pooja Malhotra,Mobile,Electronics,1,35842,West,Debit Card
+O11996,2023-09-03,C346,William Taylor,Laptop,Accessories,1,21477,East,Net Banking
+O11997,2024-08-13,C203,Aishwarya Johnson,Keyboard,Electronics,4,57896,West,Debit Card
+O11998,2024-04-15,C184,Rohan Naidu,Keyboard,Accessories,1,50521,South,Debit Card
+O11999,2024-02-27,C549,Amit Taylor,Mobile,Accessories,3,69557,East,Net Banking
+O12000,2023-03-06,C584,Amit Agarwal,Keyboard,Electronics,5,67336,South,Cash
+O12001,2023-01-13,C233,Aishwarya Verma,Mobile,Accessories,1,27575,East,Net Banking
+O12002,2023-08-01,C207,David Gupta,Mobile,Accessories,1,31302,South,Debit Card
+O12003,2023-08-30,C117,Emma Banerjee,Tablet,Accessories,1,78261,North,UPI
+O12004,2024-05-07,C193,Lakshmi Nair,Laptop,Accessories,3,77517,North,UPI
+O12005,2023-08-01,C249,Olivia Nair,Headphones,Accessories,1,56322,North,Credit Card
+O12006,2023-12-04,C345,Charlotte Malhotra,Mobile,Accessories,1,52103,South,UPI
+O12007,2023-06-22,C388,Divya Thomas,Laptop,Accessories,5,36092,East,Cash
+O12008,2023-06-13,C513,Mia Sharma,Mouse,Electronics,3,56506,West,Debit Card
+O12009,2024-04-09,C308,Charlotte Kapoor,Keyboard,Electronics,3,26769,West,Net Banking
+O12010,2024-05-11,C225,Daniel Patel,Monitor,Accessories,1,50638,South,Net Banking
+O12011,2024-01-30,C334,Daniel Malhotra,Mobile,Accessories,3,62898,South,Cash
+O12012,2023-11-04,C515,Robert White,Keyboard,Electronics,2,20374,South,UPI
+O12013,2023-07-02,C525,Grace Iyer,Keyboard,Electronics,3,57728,South,Debit Card
+O12014,2024-05-24,C598,Isabella Gupta,Keyboard,Electronics,3,63170,West,UPI
+O12015,2024-06-29,C561,Suresh Brown,Keyboard,Electronics,3,8425,East,Credit Card
+O12016,2024-07-17,C221,Chris Mehta,Keyboard,Accessories,4,3607,West,UPI
+O12017,2024-08-16,C237,Vijay Rao,Mobile,Accessories,4,28117,South,Credit Card
+O12018,2023-08-15,C594,Arjun Brown,Mouse,Electronics,4,74758,North,Net Banking
+O12019,2024-03-11,C214,Joseph Menon,Headphones,Electronics,3,50575,West,Debit Card
+O12020,2024-02-26,C519,Anil Kapoor,Tablet,Electronics,2,23131,North,Credit Card
+O12021,2024-07-07,C261,Emily Patel,Keyboard,Electronics,3,62944,North,UPI
+O12022,2023-01-21,C300,Kavya Iyer,Keyboard,Accessories,1,8383,South,UPI
+O12023,2024-07-07,C333,Olivia Jackson,Tablet,Electronics,2,20208,West,Net Banking
+O12024,2024-02-01,C127,Suresh Menon,Mouse,Electronics,4,46721,East,Cash
+O12025,2023-04-15,C110,Charlotte Menon,Mouse,Electronics,5,17697,West,Cash
+O12026,2023-07-11,C305,David Agarwal,Mobile,Accessories,2,21634,East,UPI
+O12027,2023-01-17,C266,Anil Ghosh,Laptop,Accessories,4,34050,East,Cash
+O12028,2023-04-30,C346,William Kapoor,Monitor,Accessories,2,15142,South,Debit Card
+O12029,2024-01-28,C146,Aarav Chatterjee,Monitor,Electronics,2,20939,East,Cash
+O12030,2024-02-29,C345,Amelia Reddy,Laptop,Electronics,3,25083,West,Debit Card
+O12031,2023-05-09,C226,Deepak Thomas,Mobile,Electronics,1,62514,West,UPI
+O12032,2023-05-10,C246,Kavya Agarwal,Monitor,Accessories,5,20023,North,UPI
+O12033,2024-07-25,C217,James Smith,Mouse,Accessories,4,71043,East,UPI
+O12034,2024-07-13,C498,Daniel Das,Tablet,Electronics,2,77330,South,Net Banking
+O12035,2023-01-29,C481,Robert Ghosh,Laptop,Electronics,5,46038,South,Cash
+O12036,2023-04-07,C511,Rohan Sharma,Mouse,Accessories,2,47810,West,Credit Card
+O12037,2023-01-10,C251,Thomas Singh,Headphones,Electronics,1,11408,East,Credit Card
+O12038,2023-08-30,C171,James Rao,Mobile,Electronics,5,57790,South,UPI
+O12039,2023-08-20,C462,Arjun Iyer,Laptop,Electronics,4,54134,East,Cash
+O12040,2023-10-11,C236,Divya Kapoor,Monitor,Accessories,2,13199,East,Debit Card
+O12041,2023-07-19,C274,Kavya Verma,Mobile,Electronics,1,67412,North,Credit Card
+O12042,2023-03-20,C388,Karthik Iyer,Tablet,Electronics,5,14755,South,UPI
+O12043,2023-06-22,C545,Karthik Martin,Mobile,Electronics,2,79683,North,Credit Card
+O12044,2024-04-11,C580,Pooja Johnson,Mobile,Electronics,2,60782,South,Credit Card
+O12045,2024-08-03,C118,Amelia Thomas,Tablet,Accessories,4,58749,East,Credit Card
+O12046,2024-02-20,C294,Neha Banerjee,Keyboard,Accessories,1,38676,South,UPI
+O12047,2024-03-24,C429,John Harris,Tablet,Accessories,3,8663,West,UPI
+O12048,2023-03-28,C523,Sophia Smith,Mouse,Electronics,2,54710,East,Net Banking
+O12049,2023-04-11,C274,Robert Mehta,Mobile,Accessories,5,72479,South,Net Banking
+O12050,2023-01-08,C589,Karthik Anderson,Tablet,Electronics,4,79360,North,Net Banking
+O12051,2023-07-19,C548,Amelia Reddy,Keyboard,Accessories,4,21643,North,Credit Card
+O12052,2024-05-19,C512,Sneha Martin,Mouse,Electronics,2,5420,East,Cash
+O12053,2023-03-28,C533,John Kapoor,Laptop,Accessories,2,38496,North,UPI
+O12054,2023-02-12,C453,Olivia Verma,Tablet,Accessories,2,12248,East,Net Banking
+O12055,2024-01-20,C598,Amit Reddy,Tablet,Accessories,3,47752,East,Cash
+O12056,2024-03-10,C240,Karthik Verma,Mobile,Electronics,2,63679,East,Net Banking
+O12057,2024-02-12,C345,Isabella Johnson,Mouse,Electronics,1,6950,South,Net Banking
+O12058,2024-04-27,C484,Pooja Menon,Laptop,Electronics,5,53256,East,Cash
+O12059,2023-01-17,C517,Suresh Reddy,Headphones,Accessories,2,50735,North,Net Banking
+O12060,2023-05-28,C192,Deepak Ghosh,Headphones,Electronics,3,520,West,Credit Card
+O12061,2023-10-04,C531,Robert Kumar,Monitor,Electronics,5,10164,South,Credit Card
+O12062,2023-08-20,C338,Kavya Brown,Tablet,Electronics,4,67135,North,Credit Card
+O12063,2024-01-01,C304,Ava Agarwal,Tablet,Electronics,2,23725,East,Debit Card
+O12064,2023-08-16,C147,Sneha Kapoor,Laptop,Electronics,5,68673,East,Net Banking
+O12065,2024-03-11,C532,Ananya Kumar,Keyboard,Electronics,4,40725,West,Debit Card
+O12066,2024-02-03,C344,Rahul Das,Headphones,Accessories,3,11307,North,UPI
+O12067,2023-07-30,C419,Lakshmi Taylor,Monitor,Accessories,1,6902,South,Cash
+O12068,2024-01-26,C416,Olivia Johnson,Laptop,Electronics,2,5021,North,UPI
+O12069,2024-05-13,C512,Aishwarya Menon,Tablet,Accessories,1,63665,East,Debit Card
+O12070,2024-06-23,C394,David Kumar,Headphones,Accessories,3,8882,South,Credit Card
+O12071,2024-07-16,C227,Anil Menon,Mouse,Electronics,5,15565,East,Net Banking
+O12072,2024-05-05,C443,Anil Jackson,Monitor,Electronics,5,14925,East,Net Banking
+O12073,2024-03-17,C381,Chris Sharma,Mobile,Accessories,3,13611,North,Credit Card
+O12074,2023-09-18,C116,Michael Iyer,Headphones,Electronics,3,41299,West,Net Banking
+O12075,2023-12-16,C170,Karthik Sharma,Monitor,Accessories,2,53757,East,Cash
+O12076,2023-12-18,C368,Deepak Martin,Laptop,Accessories,4,61677,North,Cash
+O12077,2024-06-03,C424,Karthik Chatterjee,Mobile,Accessories,1,38351,South,Cash
+O12078,2023-11-16,C381,Sneha Malhotra,Monitor,Electronics,1,9316,West,UPI
+O12079,2023-05-18,C404,Amelia White,Monitor,Accessories,5,78353,East,Credit Card
+O12080,2024-07-03,C550,Emily Gupta,Tablet,Electronics,5,2675,East,Cash
+O12081,2024-01-03,C106,Anil Menon,Keyboard,Electronics,2,11841,South,Debit Card
+O12082,2023-08-08,C413,Lakshmi Taylor,Headphones,Electronics,3,64408,North,Cash
+O12083,2023-12-03,C404,Priya Johnson,Tablet,Electronics,1,26154,East,UPI
+O12084,2023-08-11,C202,Amit Verma,Mouse,Electronics,2,61395,South,Debit Card
+O12085,2023-12-26,C408,Deepak White,Mobile,Accessories,5,60196,East,Credit Card
+O12086,2023-11-25,C292,Thomas Smith,Keyboard,Electronics,5,58389,North,Credit Card
+O12087,2024-04-07,C340,Kavya Banerjee,Monitor,Electronics,1,30694,West,Cash
+O12088,2024-07-14,C161,Neha Ghosh,Tablet,Electronics,5,35337,North,Debit Card
+O12089,2024-01-17,C116,Aarav White,Keyboard,Electronics,5,69394,North,Debit Card
+O12090,2024-08-12,C270,Aishwarya Menon,Mouse,Electronics,4,42076,North,Cash
+O12091,2023-06-18,C124,Karthik Chatterjee,Headphones,Accessories,3,20227,South,Cash
+O12092,2023-08-05,C350,Ava Das,Mouse,Electronics,5,35079,East,Net Banking
+O12093,2024-01-13,C352,Anil Das,Mobile,Electronics,4,17055,West,Net Banking
+O12094,2023-04-29,C486,Rohan Naidu,Laptop,Accessories,2,53794,South,Cash
+O12095,2023-07-09,C306,Michael Verma,Tablet,Electronics,5,50277,North,UPI
+O12096,2024-01-05,C128,John Sharma,Mobile,Accessories,2,6406,West,Net Banking
+O12097,2023-05-29,C216,Isabella Martin,Laptop,Accessories,5,41251,North,Cash
+O12098,2024-05-02,C590,Olivia Martin,Tablet,Accessories,1,70099,North,Debit Card
+O12099,2024-01-09,C515,Suresh Mehta,Mobile,Accessories,4,74680,North,Net Banking
+O12100,2023-06-09,C381,Sophia Das,Mouse,Electronics,4,74178,West,UPI
+O12101,2023-12-17,C479,Ava Reddy,Mobile,Electronics,1,32144,East,Credit Card
+O12102,2023-10-15,C243,Amelia Nair,Keyboard,Accessories,3,34021,North,Debit Card
+O12103,2023-10-15,C124,Mia Taylor,Mouse,Accessories,4,12064,East,UPI
+O12104,2023-08-14,C409,Joseph Brown,Tablet,Electronics,2,71140,West,UPI
+O12105,2024-06-06,C255,Meena Malhotra,Mobile,Accessories,4,27799,West,UPI
+O12106,2024-06-05,C172,James Patel,Monitor,Accessories,3,48458,North,Debit Card
+O12107,2023-09-30,C219,Neha Naidu,Tablet,Accessories,2,56578,East,UPI
+O12108,2024-02-06,C411,Rahul Martin,Mobile,Electronics,2,13921,East,Credit Card
+O12109,2023-07-02,C420,Deepak Gupta,Keyboard,Accessories,1,11702,North,Net Banking
+O12110,2024-05-02,C192,Lakshmi Das,Laptop,Electronics,5,42685,South,Debit Card
+O12111,2023-05-04,C185,Ava Rao,Laptop,Electronics,1,4185,South,UPI
+O12112,2024-02-18,C435,Anil Reddy,Monitor,Electronics,5,43137,West,Cash
+O12113,2023-06-21,C524,Sneha Chatterjee,Tablet,Accessories,1,18866,West,Net Banking
+O12114,2023-10-15,C598,Arjun Rao,Keyboard,Accessories,5,24776,South,Debit Card
+O12115,2024-03-10,C463,Arjun Johnson,Mobile,Electronics,4,48739,South,Cash
+O12116,2023-04-23,C534,Sophia Ghosh,Mobile,Electronics,2,75714,South,Cash
+O12117,2023-05-02,C217,Michael White,Laptop,Electronics,5,25075,North,UPI
+O12118,2024-06-27,C332,Sophia Jackson,Keyboard,Accessories,4,41901,North,Debit Card
+O12119,2023-08-10,C298,Anil Singh,Mouse,Accessories,3,41730,North,UPI
+O12120,2023-02-08,C305,Mia Iyer,Monitor,Electronics,1,79924,North,Credit Card
+O12121,2024-05-11,C512,Isabella Agarwal,Laptop,Electronics,3,69117,North,Cash
+O12122,2023-08-21,C438,Olivia Taylor,Laptop,Accessories,4,23521,North,Credit Card
+O12123,2024-06-13,C246,Amelia Kumar,Monitor,Electronics,3,9949,West,UPI
+O12124,2023-05-29,C549,Arjun Chatterjee,Tablet,Accessories,3,16157,East,Net Banking
+O12125,2024-02-01,C524,Sneha Mehta,Mobile,Accessories,4,35559,West,Cash
+O12126,2023-10-29,C528,Amit White,Tablet,Electronics,2,2032,East,Net Banking
+O12127,2023-12-26,C370,Sneha Chatterjee,Keyboard,Electronics,5,51305,West,Debit Card
+O12128,2023-08-26,C486,Lakshmi Anderson,Mouse,Accessories,1,38256,West,Cash
+O12129,2023-08-24,C238,Kavya Nair,Headphones,Accessories,5,72380,North,Credit Card
+O12130,2023-07-22,C280,Karthik Mehta,Headphones,Accessories,1,75142,North,Net Banking
+O12131,2023-09-13,C529,Sneha Rao,Headphones,Accessories,5,34706,East,Debit Card
+O12132,2024-08-20,C129,William Das,Monitor,Accessories,3,52668,East,Cash
+O12133,2023-08-23,C156,Deepak Brown,Laptop,Electronics,2,75688,North,Debit Card
+O12134,2023-12-11,C331,Suresh Menon,Mouse,Accessories,3,25050,West,Credit Card
+O12135,2024-06-17,C245,William Verma,Tablet,Accessories,2,6889,East,Cash
+O12136,2024-04-10,C534,Amit Reddy,Mobile,Accessories,4,36347,South,Debit Card
+O12137,2024-06-24,C483,Karthik Jackson,Headphones,Electronics,1,79739,South,UPI
+O12138,2023-08-01,C147,Robert Anderson,Tablet,Electronics,1,19142,South,Cash
+O12139,2024-04-07,C293,Deepak Martin,Headphones,Accessories,4,37009,East,Cash
+O12140,2024-03-11,C323,Chris Ghosh,Mouse,Accessories,5,79917,North,Cash
+O12141,2023-10-10,C235,Charlotte Singh,Headphones,Electronics,4,49737,North,Cash
+O12142,2024-07-15,C121,Deepak Jackson,Mobile,Electronics,4,15914,North,UPI
+O12143,2024-04-07,C105,Ananya Malhotra,Keyboard,Electronics,2,63676,East,Credit Card
+O12144,2024-02-11,C303,Amelia Taylor,Keyboard,Electronics,4,62559,East,UPI
+O12145,2023-03-29,C338,Karthik Banerjee,Mouse,Accessories,1,49650,South,UPI
+O12146,2023-02-13,C284,Thomas Singh,Keyboard,Electronics,3,41591,East,Debit Card
+O12147,2024-04-05,C459,Isabella Smith,Monitor,Accessories,2,73624,South,Net Banking
+O12148,2023-10-05,C391,Kavya Banerjee,Laptop,Accessories,2,1403,South,Net Banking
+O12149,2024-02-25,C434,James White,Monitor,Electronics,5,54735,North,Debit Card
+O12150,2023-12-19,C319,Emily Chatterjee,Tablet,Electronics,3,59065,East,UPI
+O12151,2024-05-29,C215,Suresh Kumar,Monitor,Electronics,2,55842,North,Debit Card
+O12152,2023-01-19,C412,Grace Mehta,Tablet,Electronics,4,43223,North,Cash
+O12153,2023-01-23,C148,Suresh Ghosh,Tablet,Accessories,2,36072,East,Debit Card
+O12154,2024-02-17,C272,Priya Smith,Laptop,Accessories,2,18110,East,Debit Card
+O12155,2023-01-30,C181,Priya Agarwal,Mobile,Accessories,2,34552,West,Cash
+O12156,2023-04-18,C421,Deepak Verma,Mouse,Electronics,5,38050,South,Net Banking
+O12157,2024-01-02,C432,Karthik Mehta,Laptop,Accessories,2,54533,West,Cash
+O12158,2023-10-08,C144,Kavya Agarwal,Mouse,Electronics,2,29511,South,Credit Card
+O12159,2023-05-08,C434,Thomas Menon,Keyboard,Accessories,5,35264,South,Debit Card
+O12160,2023-08-17,C119,Priya Kapoor,Keyboard,Electronics,3,54033,South,Debit Card
+O12161,2023-04-21,C547,Charlotte Rao,Monitor,Accessories,1,24564,North,Net Banking
+O12162,2023-05-16,C320,Ananya Johnson,Tablet,Accessories,5,50081,North,UPI
+O12163,2023-12-28,C222,Rohan Malhotra,Headphones,Electronics,5,29202,East,Cash
+O12164,2023-07-05,C333,Rohan Singh,Headphones,Accessories,2,9131,South,UPI
+O12165,2024-08-06,C320,Kavya Menon,Mouse,Accessories,2,70543,South,Credit Card
+O12166,2023-05-09,C422,Ananya Malhotra,Tablet,Electronics,1,66563,South,Cash
+O12167,2023-09-18,C438,Daniel Nair,Mouse,Electronics,2,29481,North,Credit Card
+O12168,2024-05-29,C102,Amelia Brown,Laptop,Electronics,4,36264,East,Credit Card
+O12169,2024-03-24,C281,Mia Malhotra,Mobile,Electronics,2,51013,North,Credit Card
+O12170,2023-04-14,C305,Vijay Kumar,Laptop,Electronics,2,66698,West,Cash
+O12171,2024-04-27,C419,Emma Iyer,Tablet,Accessories,4,25440,West,Cash
+O12172,2023-08-12,C139,Lakshmi Banerjee,Tablet,Electronics,1,72292,West,Net Banking
+O12173,2024-05-05,C158,Emma Harris,Mobile,Accessories,4,28932,East,Debit Card
+O12174,2024-04-17,C538,Sophia Reddy,Mouse,Accessories,5,8867,West,UPI
+O12175,2023-01-10,C161,Pooja Sharma,Monitor,Electronics,4,26011,East,UPI
+O12176,2024-02-09,C231,Rahul Iyer,Monitor,Accessories,3,9073,North,Credit Card
+O12177,2023-10-29,C159,Pooja Thomas,Mobile,Accessories,5,16082,North,Cash
+O12178,2023-08-19,C471,Deepak Martin,Monitor,Electronics,2,5878,East,Cash
+O12179,2023-03-07,C430,Daniel Verma,Headphones,Accessories,5,65796,North,Credit Card
+O12180,2023-04-22,C221,Sophia Jackson,Monitor,Electronics,1,14000,North,Debit Card
+O12181,2023-01-13,C578,Meena Banerjee,Monitor,Electronics,1,66341,East,UPI
+O12182,2024-01-28,C206,Grace Agarwal,Monitor,Electronics,4,22381,West,Net Banking
+O12183,2024-05-14,C195,Michael Patel,Headphones,Accessories,5,70733,East,Debit Card
+O12184,2024-08-20,C446,Joseph Martin,Mouse,Accessories,2,52042,South,Cash
+O12185,2023-08-22,C513,Amelia Kumar,Monitor,Accessories,1,65785,North,Credit Card
+O12186,2023-11-10,C334,Mia Brown,Keyboard,Accessories,2,60047,East,UPI
+O12187,2024-07-19,C485,Deepak Sharma,Headphones,Electronics,3,62651,North,Credit Card
+O12188,2023-01-12,C161,Grace Johnson,Mobile,Accessories,1,7722,West,Cash
+O12189,2023-07-28,C355,Sophia Patel,Laptop,Electronics,4,8433,North,Credit Card
+O12190,2023-01-14,C148,Amit Das,Mobile,Accessories,3,78937,East,UPI
+O12191,2024-02-22,C492,Ava Harris,Laptop,Accessories,5,7440,West,Credit Card
+O12192,2024-03-12,C447,Emily Sharma,Mobile,Accessories,2,59645,West,UPI
+O12193,2024-01-12,C258,Deepak White,Keyboard,Accessories,1,44110,West,Credit Card
+O12194,2023-01-20,C223,Priya Patel,Laptop,Accessories,3,58020,South,Credit Card
+O12195,2024-08-09,C581,Anil Kapoor,Laptop,Electronics,3,5044,East,UPI
+O12196,2023-03-11,C416,Lakshmi Reddy,Tablet,Accessories,1,55312,East,Credit Card
+O12197,2023-07-30,C306,Sophia Harris,Laptop,Accessories,5,72110,West,Debit Card
+O12198,2023-04-11,C147,Rohan Malhotra,Laptop,Accessories,5,52000,North,Net Banking
+O12199,2023-05-12,C508,Neha Thomas,Tablet,Accessories,4,40118,West,Debit Card
+O12200,2024-01-16,C519,Mia Mehta,Monitor,Electronics,5,25944,South,Net Banking
+O12201,2023-05-12,C235,Arjun Rao,Monitor,Accessories,4,57086,West,Debit Card
+O12202,2023-01-20,C300,Michael Gupta,Tablet,Electronics,3,25289,East,Net Banking
+O12203,2024-06-19,C349,Aishwarya Nair,Headphones,Accessories,1,2117,West,Credit Card
+O12204,2023-08-15,C413,Charlotte Taylor,Laptop,Electronics,5,3833,North,UPI
+O12205,2023-06-03,C456,Olivia Kapoor,Laptop,Electronics,4,40502,East,UPI
+O12206,2024-04-13,C467,Chris Ghosh,Tablet,Electronics,3,64120,North,Cash
+O12207,2024-02-09,C528,Emily Ghosh,Tablet,Electronics,5,1011,West,Net Banking
+O12208,2023-07-21,C417,Pooja Smith,Headphones,Electronics,2,38350,East,Cash
+O12209,2023-02-07,C394,Sophia Thomas,Keyboard,Accessories,3,32286,South,Cash
+O12210,2023-07-07,C579,Olivia Menon,Monitor,Electronics,5,74856,East,Net Banking
+O12211,2023-02-26,C413,Vijay Harris,Mobile,Accessories,3,36744,North,UPI
+O12212,2023-01-20,C599,James Anderson,Keyboard,Electronics,1,75214,East,Net Banking
+O12213,2023-09-30,C308,Pooja Kumar,Mouse,Electronics,1,67761,South,Credit Card
+O12214,2023-04-29,C454,Anil Jackson,Monitor,Accessories,1,18977,South,Cash
+O12215,2024-08-05,C584,Grace Verma,Laptop,Electronics,2,47033,South,Cash
+O12216,2024-05-30,C310,Divya Taylor,Mouse,Electronics,1,34969,South,Net Banking
+O12217,2023-08-09,C291,Michael Agarwal,Keyboard,Electronics,2,8996,North,Cash
+O12218,2024-06-09,C143,Emily Iyer,Tablet,Electronics,1,12770,East,UPI
+O12219,2024-05-29,C128,Divya Verma,Headphones,Accessories,3,76508,West,Cash
+O12220,2023-12-02,C158,Suresh Smith,Monitor,Electronics,5,21224,South,Net Banking
+O12221,2023-02-24,C170,Ava Brown,Headphones,Electronics,5,30916,West,UPI
+O12222,2024-05-14,C191,Rohan Patel,Mouse,Accessories,1,36075,West,UPI
+O12223,2024-06-19,C364,Isabella Verma,Monitor,Accessories,5,77114,East,Cash
+O12224,2023-06-11,C482,William Kumar,Keyboard,Electronics,1,73608,West,Net Banking
+O12225,2024-08-16,C319,David Banerjee,Laptop,Electronics,1,17908,West,Cash
+O12226,2023-06-08,C489,Meena Mehta,Mobile,Accessories,4,19859,North,Credit Card
+O12227,2023-07-07,C512,Meena Johnson,Headphones,Electronics,4,9198,West,Credit Card
+O12228,2023-03-01,C541,Michael Verma,Headphones,Accessories,4,70892,East,UPI
+O12229,2023-11-15,C500,Anil Smith,Mobile,Electronics,2,39992,West,Cash
+O12230,2023-07-30,C499,Isabella Taylor,Headphones,Accessories,4,75281,East,Credit Card
+O12231,2024-02-10,C314,Joseph Malhotra,Headphones,Accessories,1,44134,South,Debit Card
+O12232,2023-04-19,C578,Anil Naidu,Monitor,Accessories,3,43364,West,Credit Card
+O12233,2023-03-17,C486,Amelia Nair,Monitor,Electronics,4,37855,West,Cash
+O12234,2024-06-25,C376,Robert Brown,Mobile,Electronics,4,38190,West,Cash
+O12235,2023-11-10,C163,Priya Kumar,Mouse,Electronics,3,38314,South,Credit Card
+O12236,2023-04-27,C445,Neha Malhotra,Laptop,Electronics,1,32145,North,Cash
+O12237,2023-01-19,C391,Emma Iyer,Keyboard,Accessories,2,73239,West,Cash
+O12238,2024-03-07,C589,Aishwarya Harris,Keyboard,Accessories,4,57130,East,Debit Card
+O12239,2023-12-16,C584,Divya Das,Mouse,Accessories,3,48671,North,UPI
+O12240,2023-07-02,C344,Emily Smith,Headphones,Electronics,1,22158,North,Cash
+O12241,2023-04-23,C569,Charlotte Taylor,Laptop,Electronics,5,16297,North,Net Banking
+O12242,2023-07-02,C161,Amelia Naidu,Mobile,Electronics,2,59299,West,UPI
+O12243,2024-04-25,C525,Chris Nair,Mouse,Accessories,3,52736,South,UPI
+O12244,2023-05-26,C431,Meena Anderson,Mobile,Electronics,3,6765,South,Net Banking
+O12245,2023-04-23,C269,John Singh,Monitor,Electronics,3,72634,West,Credit Card
+O12246,2024-04-20,C544,Charlotte White,Headphones,Accessories,4,53994,East,Debit Card
+O12247,2023-10-30,C368,Amelia Banerjee,Tablet,Accessories,5,52768,East,Cash
+O12248,2023-04-28,C366,Divya Anderson,Mobile,Electronics,2,27498,East,Credit Card
+O12249,2023-06-10,C153,Divya Rao,Mouse,Accessories,1,61839,West,Net Banking
+O12250,2024-02-05,C115,Karthik Gupta,Headphones,Electronics,1,14806,South,Debit Card
+O12251,2023-07-17,C107,Deepak Harris,Laptop,Accessories,5,64506,West,Debit Card
+O12252,2023-09-17,C203,Suresh Patel,Mouse,Accessories,3,47845,South,Debit Card
+O12253,2023-02-16,C158,Thomas Malhotra,Monitor,Accessories,3,12385,North,Net Banking
+O12254,2024-02-03,C412,Amit Gupta,Keyboard,Electronics,3,44326,West,Credit Card
+O12255,2024-07-12,C139,Isabella Iyer,Laptop,Electronics,3,56097,South,Cash
+O12256,2023-03-19,C336,Suresh Iyer,Mobile,Electronics,3,7943,North,Debit Card
+O12257,2023-05-04,C542,Chris Reddy,Mobile,Accessories,5,17584,North,Debit Card
+O12258,2023-03-16,C485,Rahul Iyer,Laptop,Accessories,4,4883,West,Credit Card
+O12259,2023-05-17,C193,Karthik Reddy,Mobile,Accessories,2,34861,South,Debit Card
+O12260,2024-02-04,C321,William Patel,Mouse,Accessories,3,61831,North,Debit Card
+O12261,2024-05-19,C303,Michael Menon,Headphones,Electronics,4,21029,West,Net Banking
+O12262,2024-05-14,C237,John Kapoor,Mobile,Electronics,1,59074,North,UPI
+O12263,2024-07-26,C399,Suresh Menon,Monitor,Electronics,5,31432,East,Credit Card
+O12264,2023-05-18,C494,Neha White,Headphones,Accessories,4,2408,West,Credit Card
+O12265,2023-02-19,C306,William Menon,Mouse,Accessories,3,30858,North,Credit Card
+O12266,2023-09-11,C435,Mia Verma,Tablet,Electronics,3,30912,West,Net Banking
+O12267,2024-07-16,C180,Amelia Rao,Mobile,Accessories,3,3428,West,Net Banking
+O12268,2024-03-01,C317,Emma White,Mobile,Electronics,4,65658,South,Cash
+O12269,2024-06-30,C101,Arjun Johnson,Monitor,Accessories,3,31132,South,Net Banking
+O12270,2023-10-29,C277,Meena Iyer,Mouse,Accessories,4,32809,North,Credit Card
+O12271,2024-08-03,C495,Meena Gupta,Monitor,Electronics,3,9780,West,Cash
+O12272,2023-12-15,C470,Thomas Martin,Keyboard,Electronics,1,40949,West,UPI
+O12273,2023-02-18,C445,William Chatterjee,Mouse,Accessories,1,27457,East,Debit Card
+O12274,2023-03-15,C378,Lakshmi White,Laptop,Electronics,2,37395,West,Debit Card
+O12275,2023-09-18,C245,Aishwarya Kumar,Laptop,Electronics,3,70999,South,Cash
+O12276,2023-12-22,C417,Meena Kapoor,Laptop,Accessories,3,22195,West,UPI
+O12277,2024-08-04,C323,Sophia Gupta,Monitor,Accessories,4,75393,South,Debit Card
+O12278,2023-09-17,C468,William Naidu,Laptop,Accessories,4,63623,East,Cash
+O12279,2023-10-22,C483,James Menon,Mouse,Electronics,3,25676,North,Net Banking
+O12280,2023-11-09,C161,Lakshmi Ghosh,Laptop,Accessories,2,18909,South,Credit Card
+O12281,2023-07-01,C393,Ava Rao,Tablet,Accessories,3,57467,North,UPI
+O12282,2023-12-30,C338,Aishwarya Singh,Laptop,Accessories,4,1487,North,Debit Card
+O12283,2023-07-07,C294,Priya Ghosh,Mobile,Accessories,3,54962,North,Credit Card
+O12284,2024-07-22,C265,Pooja Martin,Keyboard,Accessories,4,68001,North,Cash
+O12285,2024-06-26,C550,Suresh Jackson,Monitor,Electronics,3,26515,South,Debit Card
+O12286,2024-08-18,C321,Sophia Malhotra,Headphones,Accessories,5,66904,East,Credit Card
+O12287,2024-07-01,C160,John Brown,Keyboard,Accessories,4,50781,West,Net Banking
+O12288,2024-02-12,C228,Robert Martin,Tablet,Electronics,2,37646,South,UPI
+O12289,2024-02-18,C577,Rahul Das,Monitor,Accessories,5,48731,East,Cash
+O12290,2023-12-08,C272,Chris Chatterjee,Mouse,Accessories,3,29532,West,Debit Card
+O12291,2023-08-08,C579,Karthik Chatterjee,Monitor,Electronics,4,28805,North,Net Banking
+O12292,2023-06-12,C255,Neha Ghosh,Mobile,Accessories,5,54806,West,UPI
+O12293,2023-08-08,C504,Amit Sharma,Mouse,Electronics,2,18818,West,UPI
+O12294,2023-09-27,C477,Aishwarya Das,Keyboard,Accessories,4,13746,East,Net Banking
+O12295,2024-02-04,C209,Robert Anderson,Keyboard,Electronics,5,34344,West,Debit Card
+O12296,2023-07-01,C368,Robert Nair,Laptop,Electronics,5,33102,North,UPI
+O12297,2023-07-24,C510,Grace Malhotra,Mouse,Accessories,5,22084,South,Cash
+O12298,2024-08-04,C455,Charlotte Naidu,Mobile,Electronics,1,15669,South,Credit Card
+O12299,2024-07-09,C490,Anil Kapoor,Laptop,Electronics,3,26468,East,Cash
+O12300,2023-08-16,C377,Lakshmi Harris,Laptop,Accessories,4,6885,North,UPI
+O12301,2024-08-18,C173,Sophia Martin,Monitor,Accessories,4,74258,North,Credit Card
+O12302,2023-09-07,C586,Thomas Jackson,Keyboard,Electronics,4,25944,West,Net Banking
+O12303,2024-03-16,C536,James Kumar,Laptop,Accessories,5,62997,East,Credit Card
+O12304,2024-06-16,C562,William Ghosh,Tablet,Electronics,3,5862,North,Credit Card
+O12305,2023-07-15,C306,Robert Johnson,Tablet,Electronics,2,8750,North,Credit Card
+O12306,2024-06-02,C487,James Jackson,Keyboard,Accessories,4,68854,North,UPI
+O12307,2023-03-11,C579,Robert Taylor,Tablet,Accessories,3,36868,South,Debit Card
+O12308,2024-02-03,C378,Anil Iyer,Monitor,Electronics,3,44609,South,UPI
+O12309,2023-07-22,C474,Ananya Anderson,Mobile,Accessories,1,58145,South,Debit Card
+O12310,2023-05-28,C425,William Smith,Headphones,Accessories,4,57497,West,Net Banking
+O12311,2024-04-16,C571,Emma Martin,Laptop,Electronics,5,27926,West,Net Banking
+O12312,2023-07-18,C439,Lakshmi Gupta,Headphones,Electronics,3,39523,West,Net Banking
+O12313,2024-03-01,C456,Vijay Iyer,Mobile,Electronics,3,59767,North,Net Banking
+O12314,2024-05-06,C439,Ananya Johnson,Mobile,Electronics,2,25392,South,Net Banking
+O12315,2023-05-22,C303,Chris Kumar,Monitor,Electronics,1,59732,North,Cash
+O12316,2023-11-09,C260,Chris Malhotra,Tablet,Electronics,3,59725,North,UPI
+O12317,2023-06-14,C127,Robert Smith,Tablet,Accessories,3,16507,East,Debit Card
+O12318,2023-11-10,C491,Rohan Agarwal,Mobile,Electronics,5,45358,North,Net Banking
+O12319,2023-01-21,C356,Michael Chatterjee,Monitor,Accessories,5,45573,West,Cash
+O12320,2023-03-23,C264,Divya Gupta,Monitor,Accessories,2,20739,South,Cash
+O12321,2024-08-03,C162,Meena Anderson,Keyboard,Electronics,2,63469,South,Cash
+O12322,2023-05-11,C121,Amelia Nair,Mouse,Accessories,2,13565,North,UPI
+O12323,2024-08-21,C169,Neha Gupta,Laptop,Electronics,5,41791,West,Net Banking
+O12324,2023-11-01,C480,Suresh Nair,Mouse,Accessories,5,39305,West,Cash
+O12325,2024-01-06,C504,Sophia Johnson,Tablet,Electronics,1,18943,West,Cash
+O12326,2024-01-19,C195,Kavya Das,Mobile,Electronics,4,9790,South,Net Banking
+O12327,2024-03-20,C262,David Malhotra,Keyboard,Electronics,4,711,West,UPI
+O12328,2024-02-29,C178,Thomas Chatterjee,Headphones,Electronics,1,19572,West,Cash
+O12329,2023-06-10,C104,Amelia Jackson,Tablet,Accessories,4,43790,North,Debit Card
+O12330,2023-06-27,C415,John Taylor,Laptop,Accessories,5,15615,East,Credit Card
+O12331,2024-05-04,C219,Chris Harris,Monitor,Accessories,4,5649,West,Credit Card
+O12332,2023-11-23,C401,Sneha Rao,Mobile,Accessories,5,42492,North,Credit Card
+O12333,2024-08-20,C277,William Anderson,Tablet,Accessories,1,18216,North,UPI
+O12334,2023-10-16,C275,Ava Johnson,Headphones,Electronics,2,14121,West,Cash
+O12335,2024-08-15,C489,Aishwarya Brown,Laptop,Electronics,1,7320,East,Credit Card
+O12336,2024-07-26,C316,Karthik Harris,Laptop,Electronics,4,43300,South,Credit Card
+O12337,2024-07-26,C155,Charlotte White,Keyboard,Electronics,5,55543,East,Net Banking
+O12338,2023-12-20,C465,Kavya Das,Tablet,Electronics,4,30899,West,Cash
+O12339,2023-01-28,C286,Sophia Gupta,Headphones,Accessories,4,14502,East,Cash
+O12340,2023-02-12,C331,Anil Rao,Laptop,Electronics,2,43598,North,Net Banking
+O12341,2024-02-27,C354,Isabella Agarwal,Mobile,Electronics,4,46011,North,Cash
+O12342,2024-08-20,C512,Michael Rao,Laptop,Accessories,2,53743,East,Debit Card
+O12343,2023-06-26,C554,Meena Banerjee,Headphones,Accessories,5,29250,South,UPI
+O12344,2024-06-12,C203,John Brown,Monitor,Electronics,5,17810,East,Net Banking
+O12345,2024-05-08,C176,Robert Naidu,Monitor,Electronics,2,55898,West,Credit Card
+O12346,2023-07-17,C329,Mia Agarwal,Keyboard,Accessories,1,75707,South,Cash
+O12347,2024-07-30,C501,Grace Kapoor,Tablet,Electronics,5,44845,East,Debit Card
+O12348,2024-05-31,C357,Aishwarya Anderson,Headphones,Electronics,1,52343,East,Debit Card
+O12349,2024-05-28,C363,Amelia Jackson,Keyboard,Electronics,5,10722,South,UPI
+O12350,2023-01-22,C430,Suresh White,Mouse,Accessories,5,32009,East,Debit Card
+O12351,2023-04-22,C580,Thomas Naidu,Laptop,Electronics,3,886,West,Cash
+O12352,2023-02-26,C281,Robert Gupta,Mouse,Electronics,4,64834,North,Cash
+O12353,2023-03-07,C480,James Kapoor,Laptop,Accessories,4,67670,West,Debit Card
+O12354,2023-04-08,C355,Emily Agarwal,Monitor,Accessories,1,41378,East,Cash
+O12355,2023-05-24,C137,Divya Nair,Keyboard,Accessories,4,70169,North,Cash
+O12356,2024-03-10,C275,Emma Taylor,Monitor,Electronics,1,38849,South,Credit Card
+O12357,2023-03-27,C126,Kavya Taylor,Mobile,Accessories,5,22452,West,Net Banking
+O12358,2024-08-10,C375,Meena Nair,Mouse,Electronics,3,22029,South,Cash
+O12359,2023-12-10,C239,Meena Harris,Mouse,Accessories,3,71803,North,Cash
+O12360,2023-10-21,C398,William Chatterjee,Monitor,Electronics,5,42021,East,UPI
+O12361,2024-07-24,C544,Pooja Taylor,Mobile,Accessories,2,18883,North,Net Banking
+O12362,2023-08-31,C386,Aishwarya Kumar,Laptop,Electronics,2,5401,North,Net Banking
+O12363,2024-07-14,C190,Emily Das,Keyboard,Electronics,4,43389,South,Net Banking
+O12364,2023-02-01,C579,Olivia Thomas,Mobile,Accessories,1,15133,West,Debit Card
+O12365,2024-01-26,C160,Neha Iyer,Keyboard,Accessories,3,62744,North,Credit Card
+O12366,2023-10-04,C557,Neha Rao,Mouse,Electronics,4,19663,East,Credit Card
+O12367,2024-06-15,C550,Suresh Gupta,Keyboard,Accessories,5,59519,North,UPI
+O12368,2023-06-03,C464,Isabella Ghosh,Mouse,Electronics,3,11207,South,Net Banking
+O12369,2024-01-18,C446,Arjun Brown,Mobile,Accessories,1,45601,West,Net Banking
+O12370,2023-03-09,C262,Olivia White,Mouse,Accessories,1,45206,East,Cash
+O12371,2023-08-02,C450,Aishwarya Malhotra,Tablet,Electronics,2,77584,South,Debit Card
+O12372,2024-01-11,C242,Emily Reddy,Mouse,Accessories,4,15615,North,Debit Card
+O12373,2023-08-01,C499,Priya Harris,Monitor,Accessories,5,75879,North,UPI
+O12374,2023-03-20,C352,Divya Mehta,Mobile,Electronics,3,40479,West,Credit Card
+O12375,2024-01-16,C368,Kavya Menon,Laptop,Electronics,1,41141,South,Net Banking
+O12376,2023-02-27,C468,Mia Malhotra,Keyboard,Accessories,3,69877,South,UPI
+O12377,2023-01-26,C390,Deepak Jackson,Headphones,Electronics,5,6916,West,Debit Card
+O12378,2024-03-22,C599,Isabella Singh,Mobile,Accessories,3,11133,East,Debit Card
+O12379,2023-03-07,C558,Ava Kumar,Monitor,Accessories,4,1094,South,Debit Card
+O12380,2023-09-11,C286,Michael Taylor,Mouse,Electronics,2,14893,West,Net Banking
+O12381,2023-02-13,C504,Ava Mehta,Keyboard,Electronics,3,35880,South,Net Banking
+O12382,2023-04-07,C598,Pooja Patel,Tablet,Electronics,2,45556,West,Net Banking
+O12383,2024-07-07,C537,Aishwarya Brown,Laptop,Electronics,5,5361,North,Cash
+O12384,2023-08-15,C558,Chris Verma,Tablet,Electronics,2,36626,North,Credit Card
+O12385,2024-03-11,C513,Robert Malhotra,Headphones,Electronics,3,34182,South,Debit Card
+O12386,2024-01-14,C403,David Verma,Mobile,Accessories,3,18728,South,Debit Card
+O12387,2023-06-27,C390,Ananya Chatterjee,Keyboard,Accessories,1,24509,North,Cash
+O12388,2024-03-02,C185,Lakshmi Kumar,Mobile,Electronics,3,594,East,Debit Card
+O12389,2023-11-03,C265,Priya White,Monitor,Accessories,2,52721,West,Debit Card
+O12390,2024-05-18,C514,Ananya Jackson,Mobile,Accessories,1,17930,East,Net Banking
+O12391,2023-09-25,C561,Ananya Anderson,Laptop,Accessories,3,36071,East,Net Banking
+O12392,2024-08-08,C507,Divya Sharma,Headphones,Accessories,3,54986,East,Credit Card
+O12393,2023-01-08,C213,Pooja Agarwal,Tablet,Electronics,5,62794,North,Debit Card
+O12394,2024-05-22,C532,Mia Martin,Headphones,Accessories,1,21360,South,UPI
+O12395,2024-04-20,C579,Chris Mehta,Keyboard,Accessories,5,73312,East,Debit Card
+O12396,2023-10-24,C455,Priya Patel,Mobile,Electronics,5,66587,North,Debit Card
+O12397,2023-06-13,C515,Mia Ghosh,Keyboard,Electronics,5,8986,West,Credit Card
+O12398,2024-04-29,C282,Sneha Sharma,Tablet,Electronics,4,50107,South,UPI
+O12399,2024-08-19,C306,Sneha White,Keyboard,Electronics,5,10245,West,Debit Card
+O12400,2023-03-13,C355,David Kumar,Monitor,Accessories,2,79033,East,UPI
+O12401,2024-07-20,C334,Joseph Kapoor,Headphones,Electronics,3,18830,South,Net Banking
+O12402,2024-07-12,C541,James Rao,Tablet,Accessories,4,40578,East,Net Banking
+O12403,2023-08-26,C454,Meena Ghosh,Tablet,Accessories,5,55832,South,UPI
+O12404,2023-04-14,C102,Chris Ghosh,Mouse,Electronics,3,55032,East,Debit Card
+O12405,2023-07-29,C307,Deepak Rao,Tablet,Electronics,1,43836,West,UPI
+O12406,2024-07-07,C296,Amelia Ghosh,Mouse,Electronics,1,8570,West,UPI
+O12407,2024-04-12,C440,Neha Kapoor,Laptop,Electronics,3,1820,East,Net Banking
+O12408,2024-03-29,C224,Thomas Kapoor,Mouse,Electronics,2,39421,South,UPI
+O12409,2023-09-25,C237,David Taylor,Headphones,Electronics,3,7089,West,Cash
+O12410,2024-01-21,C438,Aishwarya Brown,Keyboard,Accessories,3,64909,South,Cash
+O12411,2024-01-22,C124,Emily Thomas,Mouse,Accessories,4,16089,South,Net Banking
+O12412,2023-09-16,C167,Divya Chatterjee,Tablet,Accessories,1,36875,West,Debit Card
+O12413,2023-10-10,C160,Aarav Nair,Headphones,Accessories,1,43585,North,Debit Card
+O12414,2023-02-09,C128,John Harris,Mouse,Electronics,5,61340,North,Net Banking
+O12415,2024-04-30,C482,Neha Malhotra,Mouse,Electronics,3,43700,South,Debit Card
+O12416,2023-08-08,C118,Emily Singh,Tablet,Accessories,3,27232,West,Credit Card
+O12417,2023-05-09,C270,James Ghosh,Monitor,Accessories,2,22926,North,Cash
+O12418,2024-06-03,C549,Charlotte Rao,Monitor,Accessories,1,31482,East,Credit Card
+O12419,2023-09-17,C173,Joseph Agarwal,Mouse,Electronics,2,60220,South,Credit Card
+O12420,2024-01-01,C160,Isabella Harris,Monitor,Electronics,4,17246,North,Credit Card
+O12421,2024-06-27,C526,David Thomas,Mobile,Electronics,5,29014,West,Net Banking
+O12422,2024-06-07,C252,John Menon,Tablet,Accessories,2,65389,West,Credit Card
+O12423,2023-01-16,C375,Ananya Kapoor,Mobile,Accessories,1,4351,South,UPI
+O12424,2023-05-09,C147,Deepak Verma,Headphones,Electronics,4,20296,West,Debit Card
+O12425,2024-07-28,C310,Emma Smith,Mobile,Electronics,3,76534,East,Net Banking
+O12426,2023-04-19,C442,Meena Jackson,Headphones,Accessories,4,63298,East,UPI
+O12427,2024-06-16,C507,Pooja Johnson,Mouse,Accessories,2,63485,North,UPI
+O12428,2023-09-26,C238,Daniel Verma,Headphones,Electronics,1,35092,West,Cash
+O12429,2023-06-11,C209,Deepak Brown,Headphones,Accessories,2,45345,East,Cash
+O12430,2023-09-17,C581,John Malhotra,Keyboard,Electronics,3,16430,South,UPI
+O12431,2023-04-12,C282,David Reddy,Mobile,Electronics,3,21659,West,Cash
+O12432,2024-05-20,C127,Deepak Brown,Keyboard,Accessories,1,24503,North,Debit Card
+O12433,2024-07-24,C296,Amit Naidu,Mouse,Accessories,5,35639,South,Debit Card
+O12434,2023-09-04,C290,Ava Kapoor,Tablet,Accessories,4,52952,South,Cash
+O12435,2024-06-20,C414,Charlotte White,Mobile,Electronics,4,22705,South,Credit Card
+O12436,2023-05-11,C488,Vijay Reddy,Tablet,Accessories,3,57455,East,UPI
+O12437,2023-12-19,C150,Pooja Das,Tablet,Accessories,2,7964,South,Debit Card
+O12438,2023-07-15,C248,Ava Martin,Headphones,Electronics,2,73157,East,Cash
+O12439,2024-01-17,C367,Vijay Menon,Mobile,Electronics,5,10340,South,Cash
+O12440,2023-08-15,C149,Vijay Jackson,Tablet,Accessories,2,41268,East,Debit Card
+O12441,2024-04-20,C487,Sneha Singh,Monitor,Electronics,4,9961,West,Debit Card
+O12442,2024-04-21,C345,Kavya Malhotra,Tablet,Electronics,2,21427,East,Credit Card
+O12443,2023-09-22,C212,Olivia Chatterjee,Monitor,Electronics,5,15829,East,Cash
+O12444,2024-01-07,C269,Divya Taylor,Mobile,Accessories,4,16291,West,Cash
+O12445,2024-04-30,C567,Deepak Chatterjee,Mouse,Accessories,2,53127,South,Net Banking
+O12446,2024-03-09,C265,Isabella Kumar,Keyboard,Electronics,4,14872,West,Credit Card
+O12447,2023-07-30,C508,Olivia Mehta,Mobile,Electronics,3,48969,South,Debit Card
+O12448,2024-07-25,C113,Anil Johnson,Keyboard,Electronics,3,34870,East,Debit Card
+O12449,2024-01-12,C302,David Malhotra,Keyboard,Accessories,3,51908,South,UPI
+O12450,2024-01-30,C387,Sophia Chatterjee,Mobile,Electronics,2,24203,East,Debit Card
+O12451,2024-03-25,C494,Kavya Jackson,Tablet,Electronics,5,15734,South,Cash
+O12452,2023-12-30,C288,Priya Martin,Laptop,Accessories,4,8032,East,Debit Card
+O12453,2024-04-01,C501,Olivia White,Tablet,Electronics,1,35916,East,Cash
+O12454,2023-08-14,C254,Lakshmi Agarwal,Tablet,Accessories,3,72939,North,Cash
+O12455,2023-05-11,C154,Chris Naidu,Mouse,Accessories,3,18742,South,Credit Card
+O12456,2024-08-10,C281,Aarav Mehta,Headphones,Accessories,1,50754,South,Debit Card
+O12457,2024-04-20,C309,Daniel Menon,Headphones,Electronics,1,79824,North,Credit Card
+O12458,2023-10-04,C475,Emma Jackson,Tablet,Electronics,2,35749,East,Cash
+O12459,2023-06-05,C570,Meena Kapoor,Monitor,Accessories,4,32794,East,Debit Card
+O12460,2023-08-06,C174,Priya Johnson,Mouse,Electronics,3,60284,North,Debit Card
+O12461,2023-07-09,C376,Arjun White,Keyboard,Accessories,5,4184,North,Credit Card
+O12462,2024-02-21,C527,Aarav White,Headphones,Electronics,2,24295,West,Credit Card
+O12463,2024-06-29,C232,Neha Agarwal,Tablet,Accessories,2,60801,East,Cash
+O12464,2023-02-10,C442,Rohan Johnson,Mouse,Accessories,5,69687,West,Cash
+O12465,2023-11-03,C524,Amelia Banerjee,Laptop,Electronics,5,10931,South,Debit Card
+O12466,2023-12-04,C158,Divya Mehta,Monitor,Electronics,5,76167,West,Debit Card
+O12467,2023-11-10,C444,Vijay Kumar,Mobile,Electronics,1,55872,North,Net Banking
+O12468,2023-03-16,C588,John Chatterjee,Tablet,Electronics,3,70866,North,Net Banking
+O12469,2023-10-06,C281,Sophia Sharma,Mouse,Accessories,1,73370,North,UPI
+O12470,2023-06-25,C557,Priya Brown,Tablet,Accessories,3,47887,North,Cash
+O12471,2023-09-30,C505,Joseph Singh,Keyboard,Electronics,1,53427,West,UPI
+O12472,2023-10-16,C438,William Kapoor,Monitor,Electronics,4,9804,West,UPI
+O12473,2023-09-29,C420,Daniel Smith,Headphones,Accessories,3,17532,West,Credit Card
+O12474,2023-03-07,C163,Thomas Verma,Headphones,Electronics,2,59986,North,Credit Card
+O12475,2024-04-27,C426,Lakshmi Agarwal,Headphones,Electronics,3,66052,North,Net Banking
+O12476,2023-09-05,C359,Pooja Chatterjee,Mobile,Electronics,3,74344,East,UPI
+O12477,2023-06-05,C292,Chris Smith,Mouse,Electronics,3,30154,East,Net Banking
+O12478,2023-02-16,C242,Daniel Smith,Monitor,Accessories,4,39744,North,Cash
+O12479,2024-03-29,C203,Sneha Smith,Monitor,Accessories,1,6442,East,Debit Card
+O12480,2023-07-20,C559,Chris Brown,Headphones,Electronics,2,51197,South,Credit Card
+O12481,2023-05-04,C505,Aishwarya Patel,Headphones,Accessories,1,3193,South,Cash
+O12482,2023-01-01,C313,Suresh Brown,Keyboard,Electronics,1,57251,North,Cash
+O12483,2023-07-10,C341,Robert Chatterjee,Laptop,Electronics,5,6759,West,Credit Card
+O12484,2024-08-01,C530,Thomas Jackson,Laptop,Electronics,4,5442,South,Credit Card
+O12485,2024-05-30,C308,Arjun Singh,Tablet,Accessories,5,47919,South,UPI
+O12486,2024-03-17,C192,Ananya Jackson,Tablet,Accessories,4,56605,West,Net Banking
+O12487,2023-05-23,C529,Rohan Rao,Monitor,Accessories,1,66407,East,Cash
+O12488,2023-07-10,C241,Deepak Kumar,Monitor,Accessories,1,27883,West,UPI
+O12489,2024-06-16,C533,Sophia Kapoor,Mobile,Accessories,4,23904,East,UPI
+O12490,2023-08-15,C503,James Brown,Mobile,Electronics,1,73156,East,Cash
+O12491,2023-11-09,C533,Divya Singh,Laptop,Electronics,1,6202,West,Cash
+O12492,2023-10-29,C211,Suresh Kumar,Tablet,Accessories,2,74383,East,Debit Card
+O12493,2024-04-04,C516,Isabella Chatterjee,Laptop,Accessories,5,56832,South,Net Banking
+O12494,2024-02-05,C474,Kavya Nair,Laptop,Accessories,5,39919,North,Cash
+O12495,2024-07-04,C158,Emily Chatterjee,Tablet,Electronics,5,74344,East,Credit Card
+O12496,2024-01-28,C142,Sophia Brown,Mouse,Accessories,3,39742,South,Debit Card
+O12497,2023-07-26,C306,Chris Mehta,Mobile,Electronics,2,34642,West,Net Banking
+O12498,2023-07-29,C367,Amelia Anderson,Keyboard,Electronics,5,7893,East,Credit Card
+O12499,2023-04-25,C395,Sophia Jackson,Keyboard,Accessories,5,70439,South,Credit Card
